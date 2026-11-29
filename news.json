@@ -1,149 +1,149 @@
 {
-  "updated_at": "2026년 11월 29일 09:11",
+  "updated_at": "2026년 11월 30일 06:44",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "인공지능 시대, 이제 공부하는 방법도 싹 바뀌어요!",
+      "easy_title": "AI 비서가 내 용돈 정리와 통장 관리까지 똑똑하게 도와줘요!",
       "summary_3lines": [
-        "인공지능(AI) 기술이 빠르게 발전하면서 미래 교육의 모습이 달라지고 있어요.",
-        "이제 단순히 지식을 달달 외우는 공부보다는 AI를 잘 활용하는 능력이 중요해집니다.",
-        "전문가들은 앞으로 단순 암기 대신 제대로 질문하고 문제를 해결하는 힘을 기르는 교육이 펼쳐질 것이라 내다봤어요."
+        "행사에서 인공지능(AI)이 사람 대신 돈을 관리해 주는 첨단 기술들이 다양하게 공개되었어요.",
+        "AI가 어디에 용돈을 얼마나 썼는지 분석하고 가장 유리한 저축 방법도 알아서 추천해 줘요.",
+        "앞으로는 사람이 직접 은행에 가지 않아도 AI 비서가 안전하게 금융 거래를 도와줄 전망이에요."
       ],
-      "why_important": "계산기가 처음 나온 뒤 사람이 복잡한 암산을 직접 하지 않아도 되었던 것과 비슷해요. 미래에는 내가 지식을 얼마나 외우고 있느냐보다 AI에게 어떤 질문을 던지고 어떻게 협력하느냐가 진짜 실력이 되는 세상이 온답니다.",
-      "affected_sectors": "에듀테크 기업 및 학교·교육 기관 — 학생 개개인에게 맞춘 AI 학습 서비스를 만드는 교육 기술 기업들의 역할이 더욱 커지고 있어요.",
+      "why_important": "우리가 매일 쓰는 용돈이나 저축을 똑똑한 챗봇 친구가 24시간 관리해 주는 것과 같아요. 실수로 돈을 낭비하는 일을 막아주고 금융 생활이 훨씬 쉽고 편리해집니다.",
+      "affected_sectors": "토스, 카카오뱅크, 시중은행 — 인공지능을 활용해 더 편리한 서비스를 제공하려는 금융 및 IT 기업들이 크게 성장할 수 있어요.",
       "glossary": [
         {
-          "term": "AI(인공지능)",
-          "meaning": "사람처럼 생각하고 판단하여 스스로 학습하는 스마트한 컴퓨터 프로그램"
+          "term": "핀테크",
+          "meaning": "'금융(Finance)'과 '기술(Technology)'을 합친 말로, 스마트폰이나 AI를 활용해 돈을 편리하게 거래하는 기술이에요."
         },
         {
+          "term": "금융거래",
+          "meaning": "은행에서 돈을 저금하거나 찾고, 물건값을 치르는 등 돈을 주고받는 모든 활동을 뜻해요."
+        }
+      ],
+      "original_title": "AI가 내 돈까지 관리한다고? '코리아 핀테크 위크 2026'에서 확인 - 대한민국 정책브리핑",
+      "source": "대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wNnBhb3hieVJMa1Rja0syaFB6UXpuYTZmSnRxS0tCems4RUtZMzBSb3hIeENYX0NvdWtCYmtMRWNTLVdaQ2pCbVJSR3BBeklTc0lseHNmOEFjSC1fQUpJOVY3WjRhdFYyenc?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "단순 암기 공부는 끝! AI 시대에 진짜 필요한 공부는 무엇일까요?",
+      "summary_3lines": [
+        "유명한 AI 과학자가 앞으로 단순히 지식을 외우는 공부 방식은 사라질 것이라고 예측했어요.",
+        "복잡한 계산이나 단순 문제 풀이는 이미 AI가 사람보다 훨씬 빠르고 정확하게 잘해내기 때문이에요.",
+        "따라서 앞으로는 AI를 지혜롭게 활용하고 새로운 아이디어를 내는 '창의력'이 가장 중요해져요."
+      ],
+      "why_important": "시험 문제를 달달 외우는 것보다 AI와 협력해 새로운 문제를 해결하는 능력이 핵심이 된다는 뜻이에요. 마치 계산기가 생긴 후 긴 계산을 손으로 외우기보다 더 멋진 건물을 설계하는 데 집중하는 것과 비슷해요.",
+      "affected_sectors": "에듀테크(교육 기술) 기업, 학교 및 학원 — 단순 암기식 교육 서비스보다는 AI를 활용한 맞춤형 창의력 학습 플랫폼이 큰 주목을 받게 돼요.",
+      "glossary": [
+        {
           "term": "에듀테크",
-          "meaning": "교육(Education)과 기술(Technology)을 합친 말로, 첨단 정보기술을 활용해 더 재미있고 효과적으로 공부하도록 돕는 것"
+          "meaning": "'교육(Education)'과 '기술(Technology)'을 합친 말로, 첨단 기술을 활용해 더 효과적으로 공부하도록 돕는 서비스예요."
+        },
+        {
+          "term": "인공지능(AI)",
+          "meaning": "사람이 생각하고 학습하는 과정을 컴퓨터 프로그램으로 만들어낸 똑똑한 기술이에요."
         }
       ],
       "original_title": "“대다수에 공부의 종말 올 겁니다”…AI 과학자가 내다본 교육의 미래 - 한겨레",
       "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE88QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmN0N0eHkY2ZmN2NT..."
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84QUZPT2ZaX1lhR245bDVTRGtGQjJZRklqdGRFM1V6MTJPcTZqR1JvZnhyS0tlMEhnNnBDdHp5WTZmTjJUOWVyT1U0T1J4cGoxVWdkb05pTjdUenpvem8yMWZTRQ?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "똑똑한 AI 비서가 내 마음에 쏙 드는 선물도 골라줘요!",
+      "easy_title": "인공지능이 아픈 사람을 치료하는 새 약을 척척 만들어 내요!",
       "summary_3lines": [
-        "연말 쇼핑철을 맞아 세계적인 IT 기업들이 'AI 쇼핑 서비스' 경쟁을 펼치고 있어요.",
-        "AI가 나의 취향을 미리 분석해 꼭 필요한 물건을 추천해 주고 결제까지 알아서 도와줍니다.",
-        "덕분에 오랫동안 쇼핑몰을 헤매지 않아도 마음에 드는 상품을 쉽게 찾아 구매할 수 있어요."
+        "글로벌 대형 IT 기업들이 AI 기술을 활용해 신약을 개발하는 바이오 사업에 뛰어들고 있어요.",
+        "원래 새 약 하나를 만드는 데는 10년이 넘는 시간과 엄청난 비용이 들었어요.",
+        "하지만 AI를 활용하면 수억 개의 재료를 순식간에 분석해 훨씬 빠르고 정확하게 약을 설계할 수 있어요."
       ],
-      "why_important": "마트에 갈 때 훌륭한 개인 조수가 따라다니며 마음에 쏙 드는 물건만 알아서 장바구니에 담아주는 것과 같아요. 우리가 물건을 고르고 구매하는 quotidienne(일상)의 모습이 AI로 인해 점점 더 편리해지고 있답니다.",
-      "affected_sectors": "전자상거래(쇼핑몰) 및 IT 빅테크 기업 — 네이버, 쿠팡, 구글 등 쇼핑 서비스를 제공하는 기업들이 AI 비서 도입에 경쟁적으로 나서고 있어요.",
+      "why_important": "그동안 치료하기 힘들었던 희귀한 병을 치료하는 약을 훨씬 빠르게 개발할 수 있게 돼요. 마치 수천 조각의 어려운 퍼즐을 AI가 몇 초 만에 맞추어 사람들의 목숨을 구하는 것과 같아요.",
+      "affected_sectors": "제약·바이오 회사, IT 빅테크 기업 — 새로운 약을 개발하려는 제약 회사와 AI 기술을 가진 IT 기업 간의 협력이 크게 늘어납니다.",
       "glossary": [
         {
           "term": "빅테크",
-          "meaning": "구글, 메타, 네이버처럼 인터넷 시장에서 엄청나게 큰 영향력을 가진 IT 기술 기업"
+          "meaning": "인터넷이나 소프트웨어 분야에서 엄청나게 큰 규모와 영향력을 가진 대표 IT 기업들을 뜻해요."
         },
         {
-          "term": "전자상거래",
-          "meaning": "인터넷이나 스마트폰 앱을 이용해 물건이나 서비스를 사고파는 일"
+          "term": "신약 개발",
+          "meaning": "병을 치료하거나 예방하기 위해 세상에 없던 새로운 약을 연구해서 만들어 내는 과정이에요."
         }
       ],
-      "original_title": "[AI는 지금] 연말 대목 잡아라…빅테크 'AI 쇼핑' 전쟁 - 지디넷코리아",
-      "source": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96RWVWeURvWVgzVTdsbEJ2N1lCRktRRnVZTDNWak9FV1RfRVRrZ2JmMkw1VW80blNwclZjaHk4d0FlbERDNEdTRVRBMnBlVGJ2Tnc2b3dn?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "비가 올까 눈이 올까? AI가 날씨와 기후를 정확하게 맞춰요!",
-      "summary_3lines": [
-        "날씨 데이터와 AI 기술이 만나 이상 기후 현상에 더 똑똑하게 대처할 수 있게 됐어요.",
-        "AI가 엄청난 양의 기상 정보를 순식간에 분석해 폭우나 태풍을 훨씬 정확히 예측해 줍니다.",
-        "덕분에 농사일이나 야외 행사 준비는 물론, 위험한 재난을 미리 막는 데 큰 도움을 주고 있어요."
-      ],
-      "why_important": "슈퍼영웅이 돋보기 시력으로 저 멀리서 다가오는 먹구름과 폭풍을 미리 알아채고 알려주는 것과 같아요. 갑작스러운 자연재해로부터 우리 동네와 가족의 안전을 지키는 데 첨단 기술이 핵심 역할을 한답니다.",
-      "affected_sectors": "기상 예보 기업, 농업 및 재난 안전 산업 — 날씨 정보를 받아 움직이는 농장이나 재난 대비 기관들이 AI 덕분에 더 빠르게 대처할 수 있어요.",
-      "glossary": [
-        {
-          "term": "기후테크",
-          "meaning": "지구 온난화나 급격한 날씨 변화 같은 환경 문제를 해결하기 위해 활용하는 첨단 기술"
-        },
-        {
-          "term": "빅데이터",
-          "meaning": "사람이 일일이 정리하기 어려울 정도로 엄청나게 많은 방대한 양의 수치나 정보"
-        }
-      ],
-      "original_title": "기상기후데이터와 AI·기후테크 결합, 기상산업 새 성장 동력 찾았다 - https://www.2news.co.kr/",
-      "source": "https://www.2news.co.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKakplTnYxZUZZWlc1WnN2WkpjUkxmWEg3R3dJVElVazgxTjNWQzE3Y2hDSjhuQzJVSW9pUmw3c0d4Zk5VQk9DX1E1WXp2V3ZLaXVyZEQtNWNjNGdCV0VhNHNmOUsxTlFu?oc=5"
+      "original_title": "\"AI 다음은 신약이다\"…中 빅테크, 바이오 전쟁 - 한국경제",
+      "source": "한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MVTM2UU82dlpELVV2RENMdnpHTmJkbFFNV2xNVDhwM2pQdW1fNkp0OW1ob0lpcmNwdFdNaUIzcWpCbmRscmlmbGtpRks2QjA4VVJINjlGYllPZw?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "미국 사람들의 재산 중 주식 비중이 역사상 가장 높아졌어요!",
+      "easy_title": "미국 사람들의 전체 돈 중에서 주식 비중이 역대 가장 높대요!",
       "summary_3lines": [
-        "미국 가정이 가지고 있는 전체 재산 중 주식이 차지하는 금액이 역대 최고치를 기록했어요.",
-        "주식 가격이 오른 덕분에 재산은 늘었지만, 만약 주식이 크게 떨어지면 소비가 줄어들 수 있어요.",
-        "주식 가격이 흔들리면 사람들이 불안해져서 돈을 잘 쓰지 않게 될 수 있다는 우려가 나와요."
+        "미국 소비자들이 가지고 있는 전체 자산 중에서 주식이 차지하는 비율이 역대 최대를 기록했어요.",
+        "집을 사거나 통장에 저축해 둘 돈까지 주식 시장에 많이 투자되어 있다는 뜻이에요.",
+        "만약 주식 가격이 크게 떨어지면 사람들이 불안해져서 장보기나 여행 등 돈 쓰는 것을 줄일 수 있어요."
       ],
-      "why_important": "돼지저금통에 들어있는 돈 대부분을 '주식'이라는 저금통으로 옮겨 담은 상황과 같아요. 주식 가격이 떨어지면 용돈이 줄어든 기분이 들어 물건을 안 사게 되고, 결국 장사하는 동네 가게들까지 어려워질 수 있답니다.",
-      "affected_sectors": "미국 증시 및 글로벌 유통·소비재 기업 — 사람들이 주가 하락으로 돈을 아끼기 시작하면 물건을 만드는 기업들의 매출도 줄어들게 돼요.",
+      "why_important": "주식 값이 내려가서 사람들이 돈을 쓰지 않으면 마트나 공장의 물건이 안 팔려서 전체 경제가 어려워질 수 있어요. 마치 용돈이 줄어들면 좋아하는 간식이나 장난감을 사지 못하는 것과 같아요.",
+      "affected_sectors": "유통 및 소비재 기업 — 주식 시장이 흔들려 소비자들이 지갑을 닫으면 마트, 백화점, 가전제품 판매 기업들의 실적이 떨어질 수 있어요.",
       "glossary": [
         {
-          "term": "증시(주식시장)",
-          "meaning": "회사들이 발행한 주식을 사고파는 장소나 전체적인 주식 거래 상황"
+          "term": "증시",
+          "meaning": "주식을 사고파는 '주식 시장'을 줄여 부르는 말이에요."
         },
         {
           "term": "소비 위축",
-          "meaning": "미래가 불안하거나 돈이 부족해서 사람들이 물건을 사거나 돈을 쓰는 일을 줄이는 현상"
+          "meaning": "사람들이 돈을 아끼고 물건을 잘 사지 않아 시장에 돈이 돌지 않는 상태를 말해요."
         }
       ],
       "original_title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
       "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SWkRQOFI4QjByNU1OdTN6N3B5WHRfenFrX1JnWW4tR3R1eWVLcVZ1Y1JaZlhQbmZTRFlickoxMDBLMmhLaFJLcGpoa1JUbFlJNGx4LXl6dDdVbkZ3NUQ1RnhIdk0yNHNLa3pMRk1pMA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "중국 주식 시장의 변화로 개인 투자자들이 속상해해요",
+      "easy_title": "돈을 많이 가진 부자들이 주식 대신 다른 곳으로 눈을 돌리고 있어요!",
       "summary_3lines": [
-        "중국에서 집을 사는 대신 주식을 사라고 유도했던 정책 때문에 많은 개인 투자자들이 주식을 샀어요.",
-        "하지만 주식 시장이 기대만큼 오르지 않거나 상황이 나빠지면서 소액 투자자들이 불만을 느끼고 있어요.",
-        "남들의 말이나 분위기만 믿고 무작정 투자하면 큰 위험이 따른다는 점을 보여주고 있습니다."
+        "주식 시장의 변화가 심해지자 큰돈을 투자하는 부자들이 주식을 팔고 안전한 곳을 찾기 시작했어요.",
+        "위험 가능성이 있는 주식 대신 이자를 안정적으로 주는 채권이나 부동산 등으로 돈을 옮기고 있어요.",
+        "경제 상황에 따라 투자 전문가들이 돈을 지키기 위해 어떻게 움직이는지 잘 보여줘요."
       ],
-      "why_important": "친구 말만 믿고 귀한 장난감을 바꾸었다가 나중에 후회하는 상황과 비슷해요. 돈을 투자할 때는 국가 정책이나 남들의 추천만 따르기보다 위험 요소가 없는지 스스로 꼼꼼히 살펴봐야 한다는 훈훈한 교훈을 줍니다.",
-      "affected_sectors": "중국 증시 관련 금융사 및 개인 투자자 — 주식 가격이 떨어지면 소액 투자자들의 마음이 불안해지고 시장에 대한 신뢰가 낮아질 수 있어요.",
+      "why_important": "경제 시장이 불안할 때 현명한 투자가들이 위험을 피하려고 돈을 어떻게 나누어 관리하는지 알 수 있어요. 갑자기 비가 올 것 같을 때 미리 우산을 준비해서 옷이 젖지 않게 대비하는 것과 같아요.",
+      "affected_sectors": "증권사 및 자산관리 회사 — 주식 거래 수수료 수익은 줄어들 수 있지만, 채권 등 안전한 금융상품을 판매하는 부서의 역할이 커져요.",
       "glossary": [
-        {
-          "term": "개미 투자자",
-          "meaning": "엄청나게 큰 돈을 굴리는 전문 기관이 아니라, 소소한 자기 돈으로 주식에 투자하는 일반 개인"
-        },
         {
           "term": "투자",
-          "meaning": "나중에 더 큰 이익을 얻기 위해서 돈이나 시간, 정성을 어떤 일이나 주식에 넣는 것"
+          "meaning": "나중에 더 큰 이익을 얻기 위해 자신의 돈이나 자산을 어떤 사업이나 상품에 맡기는 행동이에요."
+        },
+        {
+          "term": "채권",
+          "meaning": "정부나 큰 회사가 돈을 빌리면서 언제까지 이자와 함께 갚겠다고 약속하며 주는 서류로, 주식보다 비교적 안전해요."
         }
       ],
-      "original_title": "\"집 대신 주식 사라더니\"…정부에 뒤통수 맞은 中 개미 '분노' [차이나 워치] - 한국경제",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOExyTHZjYVJDU3AtX0ZvOUpmVXdCRm5iMzllSlpKbWZpWkdFd3BmLXc3aG9hNkVScVZxV243VzY4UVp2S2JUVDZUZl9jVkNxcDBXcERTa2YyZw?oc=5"
+      "original_title": "반포 큰손들이 먼저 움직인다…주식 접고 택한 투자법 - 중앙일보",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55d1BpcmUwZXVONEJ1MHhYSWd6RVdNZ2Y1c1NkS0ttSEd4V0VRaTRpWm8ySlJRU0JRbEdsNEZ5QXp3SkQtQkTUbGZiMVB0X2tta2xtWDlB?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "시장이 불안할 땐? 돈을 지키는 '안전한 투자'가 인기예요!",
+      "easy_title": "미래를 이끌어갈 훌륭한 회사의 주식은 꾸준히 모으는 게 좋대요!",
       "summary_3lines": [
-        "최근 주식 시장이 오르락내리락 출렁이자 안전을 최우선으로 생각하는 사람들이 많아졌어요.",
-        "큰 돈을 벌려고 위험을 무릅쓰기보다는 내 소중한 재산을 잃지 않는 안전한 예금이나 채권으로 돈이 모입니다.",
-        "경제 상황이 불안해질수록 사람들은 조심스럽고 안정적인 재테크 방법을 찾아 떠나요."
+        "전문가들은 주식 가격이 잠시 오르내리더라도 시대의 중심이 되는 좋은 기업의 주식은 꾸준히 모아야 한다고 조언해요.",
+        "대표적으로 AI 시대에 반드시 필요한 반도체를 만드는 우리나라의 '삼성전자'와 'SK하이닉스'가 언급되었어요.",
+        "당장 내일의 주가 변화에 걱정하기보다는 회사의 장기적인 성장 가능성을 믿는 것이 중요해요."
       ],
-      "why_important": "밖에 거센 바람이 불고 비가 내릴 때는 위험한 밖에서 놀기보다 튼튼한 집 안에서 따뜻하게 지내는 것과 같아요. 경제가 불안할 때 무리하게 돈을 쓰거나 투자하기보다 지키는 지혜가 필요하다는 것을 일깨워줍니다.",
-      "affected_sectors": "은행 및 금융 기관 — 위험한 주식 대신 원금이 보장되는 예금, 적금이나 국채 상품으로 사람들의 돈이 몰리게 돼요.",
+      "why_important": "매일 달라지는 주식 가격 변동에 마음 졸이기보다, 튼튼하고 열매를 잘 맺는 나무를 심듯 오래 투자하는 지혜가 필요하다는 점을 배울 수 있어요.",
+      "affected_sectors": "삼성전자, SK하이닉스 — AI 기기와 데이터센터에 필수적인 반도체를 만드는 한국의 대표 첨단 기업들이 지속적인 관심을 받게 돼요.",
       "glossary": [
         {
-          "term": "재테크",
-          "meaning": "가지고 있는 돈을 지혜롭게 관리하여 재산을 안전하게 지키거나 조금씩 늘려가는 방법"
+          "term": "주식",
+          "meaning": "회사의 주인이 되기 위해 돈을 보태고 받는 증서예요. 회사가 돈을 잘 벌면 주식의 가치도 올라가요."
         },
         {
-          "term": "안전 자산",
-          "meaning": "주식처럼 가격이 갑자기 크게 떨어질 위험이 적고, 원금을 안전하게 보존할 수 있는 금융 상품(예: 은행 예금, 금 등)"
+          "term": "반도체",
+          "meaning": "컴퓨터, 스마트폰, AI 장치 등에 들어가는 핵심 전자 부품으로 '전자 산업의 쌀'이라고 불려요."
         }
       ],
-      "original_title": "불안한 증시에 '안전 우선'...재테크도 자산 지키기 - 전라일보",
-      "source": "전라일보",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hWTBLQ0dBR29EQk8yeGNmanJOLUk5eEUzMUNiRVJsMGNyYWNxdUZMSmRLOW04VW1OSkpmT2s3QkRRUWRSWHM1RDZNVmNVT3lxQUQweFpVZzhkUzlMY0gxZWItLWEzQi1OOXYtM9IBcEFVX3lxTFB4V19qYWg4aGpheld3clRmRk1xQnJPU1A0cXJtOVlZQmRsTkZ6VXFXcmpEQ1lpVXV5SUJGa2xxZlNiNWFYT280V0dhQUROWXNRRW1FWUs5WHl6Vm5LNC1zTG01RU1uYjJmaEFSZTdSOTg?oc=5"
+      "original_title": "빈센트 \"시대의 주식 꾸준히 모아야\"...삼성전자·SK하이닉스 지목 - 매일일보",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iSkk0RFRFYjdpdUdqM1RoTndYMnFMWUthelBUZU5JSmZDWHltMXpoMzkxWjV3NTFjQTRLdzdTcDFHUUl1UVFDcHYxYjYtbzhxT3k1eC1tYUNWZllQV3UzSDVnUWk?oc=5"
     }
   ]
 }
