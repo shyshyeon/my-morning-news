@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오늘 아침 쉬운 뉴스 대시보드</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --ai-color: #4f46e5;
+      --ai-bg: #eef2ff;
+      --econ-color: #059669;
+      --econ-bg: #ecfdf5;
+      --border: #e2e8f0;
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 24px 16px 60px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: var(--text-sub);
+      font-size: 0.95rem;
+    }
+
+    .update-badge {
+      display: inline-block;
+      margin-top: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* 카테고리 필터 버튼 */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text-sub);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover {
+      background: #f8fafc;
+    }
+
+    .tab-btn.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+
+    /* 뉴스 카드 목록 */
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+
+    .badge-ai {
+      background: var(--ai-bg);
+      color: var(--ai-color);
+    }
+
+    .badge-econ {
+      background: var(--econ-bg);
+      color: var(--econ-color);
+    }
+
+    .source-tag {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* ① 쉬운 제목 */
+    .easy-title {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+
+    .section-box {
+      background: #f8fafc;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+    .section-label {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: #334155;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ② 3줄 요약 */
+    .summary-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .summary-list li {
+      font-size: 0.96rem;
+      color: var(--text-main);
+      padding-left: 22px;
+      position: relative;
+    }
+
+    .summary-list li::before {
+      content: attr(data-num);
+      position: absolute;
+      left: 0;
+      top: 2px;
+      width: 16px;
+      height: 16px;
+      background: #cbd5e1;
+      color: #0f172a;
+      border-radius: 50%;
+      font-size: 0.72rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ③ 중요성 & 영향받는 기업 */
+    .impact-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+    }
+
+    .impact-text {
+      font-size: 0.94rem;
+      color: #1e293b;
+      margin-bottom: 8px;
+    }
+
+    .sector-pill {
+      background: #ffffff;
+      border: 1px solid #fcd34d;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      color: #92400e;
+      font-weight: 600;
+    }
+
+    /* ④ 어려운 용어 뜻풀이 */
+    .glossary-box {
+      background: #f0f9ff;
+      border: 1px solid #bae6fd;
+    }
+
+    .glossary-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .glossary-item {
+      font-size: 0.92rem;
+      color: #1e293b;
+    }
+
+    .glossary-term {
+      font-weight: 800;
+      color: #0369a1;
+    }
+
+    /* 원문 보기 링크 */
+    .card-footer {
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    .original-title {
+      max-width: 72%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-btn {
+      text-decoration: none;
+      color: #2563eb;
+      font-weight: 700;
+    }
+
+    .link-btn:hover {
+      text-decoration: underline;
+    }
+
+    .status-msg {
+      text-align: center;
+      padding: 50px 20px;
+      color: var(--text-sub);
+      font-size: 1rem;
+      background: #ffffff;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.45rem;
+      }
+      .card {
+        padding: 18px;
+      }
+      .original-title {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>☀️ 오늘 아침 쉬운 뉴스 대시보드</h1>
+      <p>AI·테크 & 경제·증시 핵심 뉴스 6개를 알기 쉽게 풀어드려요</p>
+      <div class="update-badge" id="updated-at">업데이트 시간 불러오는 중...</div>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-filter="ALL">전체 뉴스 (6)</button>
+      <button class="tab-btn" data-filter="AI·테크">🤖 AI·테크 (3)</button>
+      <button class="tab-btn" data-filter="경제·증시">📈 경제·증시 (3)</button>
+    </div>
+
+    <main id="news-container" class="news-grid">
+      <div class="status-msg">오늘의 뉴스를 불러오고 있어요... ⏳</div>
+    </main>
+  </div>
+
+  <script>
+    let allArticles = [];
+
+    // 글자 깨짐이나 보안 문제를 막아주는 안전 변환 함수
+    function escapeHtml(text) {
+      if (!text) return "";
+      return String(text)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function isSafeUrl(url) {
+      return typeof url === "string" && /^https?:\/\//i.test(url.trim());
+    }
+
+    function renderCards(filterCategory) {
+      const container = document.getElementById("news-container");
+      const filtered =
+        filterCategory === "ALL"
+          ? allArticles
+          : allArticles.filter((item) => item.category === filterCategory);
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="status-msg">해당 분야의 뉴스가 아직 없어요.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered
+        .map((article) => {
+          const isAI = article.category === "AI·테크";
+          const badgeClass = isAI ? "badge-ai" : "badge-econ";
+          const badgeIcon = isAI ? "🤖" : "📈";
+
+          const summaries = Array.isArray(article.summary_3lines)
+            ? article.summary_3lines
+            : [];
+          const summaryHtml = summaries
+            .map(
+              (line, idx) =>
+                `<li data-num="${idx + 1}">${escapeHtml(line)}</li>`
+            )
+            .join("");
+
+          const glossary = Array.isArray(article.glossary)
+            ? article.glossary
+            : [];
+          const glossaryHtml = glossary
+            .map(
+              (g) => `
+              <div class="glossary-item">
+                <span class="glossary-term">📖 ${escapeHtml(g.term)}:</span>
+                <span>${escapeHtml(g.meaning)}</span>
+              </div>
+            `
+            )
+            .join("");
+
+          const safeLink = isSafeUrl(article.link) ? article.link.trim() : "#";
+
+          return `
+            <article class="card">
+              <div class="card-top">
+                <span class="badge ${badgeClass}">${badgeIcon} ${escapeHtml(article.category)}</span>
+                <span class="source-tag">${escapeHtml(article.source || "뉴스")}</span>
+              </div>
+
+              <h2 class="easy-title">${escapeHtml(article.easy_title)}</h2>
+
+              <div class="section-box">
+                <div class="section-label">📌 초간단 3줄 요약</div>
+                <ul class="summary-list">${summaryHtml}</ul>
+              </div>
+
+              <div class="section-box impact-box">
+                <div class="section-label">💡 왜 중요할까? & 영향받는 기업·산업</div>
+                <p class="impact-text">${escapeHtml(article.why_important)}</p>
+                <div class="sector-pill">🏢 ${escapeHtml(article.affected_sectors)}</div>
+              </div>
+
+              <div class="section-box glossary-box">
+                <div class="section-label">📚 어려운 용어 뜻풀이</div>
+                <div class="glossary-list">${glossaryHtml}</div>
+              </div>
+
+              <div class="card-footer">
+                <span class="original-title" title="${escapeHtml(article.original_title)}">
+                  원문: ${escapeHtml(article.original_title)}
+                </span>
+                <a class="link-btn" href="${safeLink}" target="_blank" rel="noopener noreferrer">
+                  기사 원문 보기 →
+                </a>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    // 탭 버튼 클릭 이벤트 연결
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderCards(btn.dataset.filter);
+      });
+    });
+
+    // news.json 파일 불러오기
+    async function loadNews() {
+      try {
+        const response = await fetch("./news.json?t=" + Date.now());
+        if (!response.ok) {
+          throw new Error("news.json 파일을 찾을 수 없습니다.");
+        }
+        const data = await response.json();
+
+        document.getElementById("updated-at").textContent =
+          "🕒 마지막 업데이트: " + (data.updated_at || "방금 전");
+
+        allArticles = Array.isArray(data.articles) ? data.articles : [];
+        renderCards("ALL");
+      } catch (error) {
+        document.getElementById("news-container").innerHTML = `
+          <div class="status-msg">
+            뉴스 데이터를 불러오지 못했어요.<br/>
+            잠시 후 새로고침해 주세요!
+          </div>
+        `;
+      }
+    }
+
+    loadNews();
+  </script>
+</body>
+</html>
