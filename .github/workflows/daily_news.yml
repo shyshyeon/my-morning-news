@@ -1,6 +1,9 @@
 name: Morning News Bot
 
 on:
+  schedule:
+    # 세계 표준시(UTC) 21:00 = 한국 시간(KST) 매일 아침 06:00
+    - cron: "0 21 * * *"
   workflow_dispatch:
 
 permissions:
