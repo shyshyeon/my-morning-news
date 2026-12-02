@@ -1,149 +1,145 @@
 {
-  "updated_at": "2026년 12월 02일 07:38",
+  "updated_at": "2026년 12월 03일 07:43",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "지구를 지키는 인공지능! AI와 기후 기술의 만남",
+      "easy_title": "스마트폰 다음은 안경? AI 안경을 차지하기 위한 빅테크 기업들의 경쟁!",
       "summary_3lines": [
-        "아마존(AWS)과 유네스코 AI 센터가 지구 환경을 구하는 벤처기업 10곳을 뽑아 돕기로 했어요.",
-        "이 기업들은 AI를 써서 날씨 변화를 미리 맞히거나 에너지를 아끼는 멋진 기술을 만들어요.",
-        "세계적인 기업들이 힘을 합쳐 기술로 지구 온난화를 막는 노력을 하고 있어요."
+        "우리가 매일 쓰는 스마트폰의 뒤를 이을 차세대 기기로 'AI 안경'이 떠오르고 있어요.",
+        "전 세계의 거대 기술 기업들이 이 AI 안경 시장을 먼저 차지하기 위해 치열한 3파전을 벌이고 있답니다.",
+        "안경을 쓰기만 해도 인공지능이 눈앞에서 필요한 정보를 척척 보여주는 세상이 오고 있어요."
       ],
-      "why_important": "마치 지구에 전용 슈퍼컴퓨터 의사를 붙여주는 것과 같아요. AI가 지구 환경이 어디가 아픈지 빨리 알아내면 우리가 더 깨끗하고 안전한 환경에서 살 수 있게 돼요.",
-      "affected_sectors": "클라우드 IT 기업, 친환경 에너지 기업 — AI 클라우드 인프라를 제공하는 빅테크와 친환경 기술을 개발하는 스타트업이 함께 성장할 수 있어요.",
+      "why_important": "마치 영화 속 주인공처럼 안경 하나로 길을 찾고 번역도 하는 세상이 다가오고 있어요. 손에 들고 다니는 스마트폰에서 벗어나 우리 몸에 착용하는 '웨어러블' 기기가 생활의 중심이 되는 큰 변화예요.",
+      "affected_sectors": "메타, 구글, 애플 등 빅테크 기업 — 새로운 하드웨어 시장을 선점하기 위해 대규모 투자를 진행하고 있어요.",
       "glossary": [
-        {
-          "term": "스타트업",
-          "meaning": "새롭고 혁신적인 아이디어로 시작하는 신생 벤처기업을 말해요."
-        },
-        {
-          "term": "기후테크",
-          "meaning": "지구 온난화나 환경 문제를 해결하기 위해 사용하는 첨단 기술이에요."
-        }
-      ],
-      "original_title": "AWS·유네스코 산하 AI센터, '기후테크' 스타트업 10곳 지원 - 이데일리",
-      "source": "이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcllXZXF1ZVY5aEk3TUtzSEZYMXVlWWI5czJuSGk0TnhidUFTMXFNOEJydk1UQ1B5UXFzQ005amM3SVl5Y1A0dDhtSnpLOVZicHhEZjM2MkdFMnVVdkpUb3g4WEpIZEl1R0puSERhYzByVm02eTBMUEtzN2VlMlpVMA?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "AI로 쓴 숙제 다 걸린다고? AI 꼼수 잡는 새로운 기술!",
-      "summary_3lines": [
-        "인공지능을 사용해서 시험이나 숙제 편법을 쓰려는 것을 잡아내는 기술들이 등장했어요.",
-        "빅테크 기업들은 글 뒤에 숨겨진 기록(메타데이터)을 분석해 AI가 쓴 글인지 확인해요.",
-        "통신 회사들도 데이터를 주고받은 시간을 확인해서 똑똑하게 부정행위를 막아내요."
-      ],
-      "why_important": "마치 탐정이 돋보기로 숨은 지문을 찾는 것처럼, 스스로 공부하는 진짜 실력을 지키기 위한 규칙이 만들어지고 있는 거예요. 정직하게 노력하는 친구들이 손해 보지 않는 세상을 만들 수 있어요.",
-      "affected_sectors": "통신사, 에듀테크 기업 — 공정한 시험 관리를 돕거나 인터넷 데이터 기록을 안전하게 분석하는 데이터·보안 기업의 역할이 중요해져요.",
-      "glossary": [
-        {
-          "term": "메타데이터",
-          "meaning": "사진이나 글 뒤에 몰래 저장되는 생성 날짜, 만든 도구 같은 숨은 데이터 정보예요."
-        },
         {
           "term": "빅테크",
-          "meaning": "구글, 메타처럼 인터넷과 정보기술 분야를 이끄는 거대한 대표 기업들이에요."
+          "meaning": "인공지능, 인터넷, 스마트폰 등 첨단 기술을 바탕으로 전 세계를 움직이는 거대한 IT 기업들을 말해요."
+        },
+        {
+          "term": "웨어러블",
+          "meaning": "안경, 시계처럼 몸에 착용하고 다니는 전자기기를 뜻해요."
         }
       ],
-      "original_title": "\"AI 커닝, 꼼짝 마\"…빅테크는 메타데이터, 이통사는 통신사실확인자료 있다 - 머니투데이",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tYUFaOENqY0RNekk0YlA3ZzlqbFdneTU3ckdxdVVHYk52a2s2M3pUYXU1SUFQWFUzUjV3RkRKekF2dzJYU0xJbk5ZcE5OY3FtTGRxY2dCZ3VRX3dLZEUwNEJWQ3k4VmPSAWxBVV95cUxNUmdwWHhndTZYcTRSSlJoSXN6bjRiQm9DbjlQRjlaOUJORHlJa0p4VkRBNFNCSDdXdDdpQjJaME5xWmFhM1JxMmY2bDNsUmtUUnM2NzI1cE9fdmU0NVRKWm9ZNE12eFJBdXJ4U1A?oc=5"
+      "original_title": "'포스트 스마트폰' AI 안경 시장 놓고 빅테크 3파전 - YTN",
+      "source": "YTN",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vc1N0YUlwdkpQblpub2c5MHhrTmk3R25iUnBIeG45WWpVN3JNVHVtQjRhclctMk5BMVJEOUFNVUIxWU1KM1VmUU9PRmlpa3Ftc0R2b0VTVTdjNmhjREE?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "AI의 똑똑한 두뇌를 도와주는 슈퍼 메모리 반도체 HBM!",
+      "easy_title": "병원 일손 부족 해결사! AI가 서류 정리하고 교대 근무도 도와줘요",
       "summary_3lines": [
-        "인공지능이 복잡한 생각을 아주 빠르게 하려면 엄청난 양의 정보를 다루는 반도체가 필요해요.",
-        "HBM은 반도체를 아파트처럼 층층이 쌓아서 신호를 엄청 빠르게 주고받는 특별한 메모리예요.",
-        "우리나라 반도체 회사가 이 특별한 HBM 분야에서 세계 최고의 기술을 보여주고 있어요."
+        "영국의 한 헬스테크 기업이 병원 업무를 도와주는 인공지능 시스템을 도입했어요.",
+        "이 AI는 의사와 간호사 대신 복잡한 서류 작업을 자동으로 척척 처리해 준대요.",
+        "의료진이 덜 지치고 환자 치료에만 집중할 수 있도록 돕는 든든한 조력자랍니다."
       ],
-      "why_important": "아무리 똑똑한 로봇이라도 생각 속도가 느리면 아무것도 못 하는 것처럼, HBM은 AI라는 자동차에 붙이는 초고속 엔진과 같아요. 이 기술 덕분에 우리가 쓰는 AI 앱들이 순식간에 답을 줄 수 있어요.",
-      "affected_sectors": "삼성전자, SK하이닉스 — AI 기기 시장이 커질수록 이에 필수적인 고성능 HBM 메모리를 만들어 파는 우리나라 반도체 기업들이 큰 혜택을 받아요.",
+      "why_important": "사람을 살리는 병원에서 일하는 의사와 간호사들이 너무 바빠서 지치면 큰일 나겠죠? AI가 귀찮고 힘든 서류 업무를 대신해 주면, 의료진이 환자를 더 안전하고 빠르게 돌볼 수 있게 도와주는 고마운 기술이에요.",
+      "affected_sectors": "헬스테크 기업 및 병원 — 의료 서비스의 효율을 높이고 의료진의 피로를 줄여주는 기술 도입이 늘어날 거예요.",
       "glossary": [
         {
-          "term": "AI 칩",
-          "meaning": "인공지능의 복잡한 계산만을 빠르게 처리하기 위해 만들어진 전용 컴퓨터 두뇌예요."
+          "term": "헬스테크",
+          "meaning": "건강(Health)과 기술(Technology)의 합성어로, 의료와 건강 관리에 IT 기술을 더한 산업이에요."
         },
         {
-          "term": "HBM",
-          "meaning": "메모리를 여러 층으로 높게 쌓아 많은 데이터를 한 번에 빨리 보낼 수 있게 만든 고급 메모리 반도체예요."
+          "term": "번아웃",
+          "meaning": "너무 열심히 일한 나머지 몸과 마음의 에너지가 모두 바닥나서 멍해지는 상태를 뜻해요."
         }
       ],
-      "original_title": "1편: 인공지능의 발전과 AI Chip, 이를 뒷받침하는 HBM - samsung.com",
-      "source": "samsung.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdlRCanU4aGwtVy1oX0dBUE1NY09yLVBVb2kzNGxuaDJ6UmY5aW5GUGpyVjAzSWJYbnhMQWdLdlJNYW1QdVlqek8wb3VBZGF6SE1sWU5haWRLNGhteGl5eXpWSVh0QlVRdld5RWNCV0RtU1M1bm54VFZrNnNwRmlWTExKYW9Zd2FkNEJtempPZVhvNHg1NVRSdWhucENmcEFkYTV4dy1rQ3piYWJKLWFqZ3hrNGRxdmRreVBQWG1kUjVHN3I2RWhv?oc=5"
+      "original_title": "英 헬스테크 기업, 병원 AI 교대·서류 자동화 도입…의료진 번아웃 막는다 - 글로벌이코노믹",
+      "source": "글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQay1vOEhad0RwMkl2VXBZYmRudEV4TWVuSGNPWFI5dmpHZlpMUndiV0ZuME93cnZXMmJWT1ZTbXdTRzVBSE9IV2ZzdDhqNkMtRGhuanhIelMwOGZQbFN2RlFlX0ppMEhMNlpCU0Y5cm9tMTBaY2NhYXJvdnhmN29tdmNwSE56SGVt?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "미래의 집에는 AI 로봇이 산다! 모듈러 주택에 등장한 ‘레미’",
+      "summary_3lines": [
+        "AI 로봇이 사람이 사는 집에 쏙 들어가 미래의 편리한 주거 생활을 보여주었어요.",
+        "신성델타테크의 AI 로봇 '레미'가 LH가 만든 특별한 미래 주택에 나타났답니다.",
+        "공장에서 미리 지어 조립하는 스마트한 집에 AI 로봇까지 더해져 멋진 일상이 펼쳐져요."
+      ],
+      "why_important": "마치 만화 영화처럼 집 안의 로봇이 내 생활을 도와주는 미래가 점점 현실이 되고 있어요. 집을 짓는 방식도 똑똑해지고, 그 안에서 로봇과 함께 살아가는 새로운 삶의 방식을 미리 엿볼 수 있어요.",
+      "affected_sectors": "신성델타테크 및 로봇·건설 관련 기업 — 스마트 홈과 AI 로봇 기술을 합친 새로운 시장이 커지고 있어요.",
+      "glossary": [
+        {
+          "term": "모듈러 홈",
+          "meaning": "집의 뼈대와 벽 등을 공장에서 레고 블록처럼 미리 만들어 둔 뒤, 현장에 와서 뚝딱 조립해 완성하는 집이에요."
+        },
+        {
+          "term": "AI 로봇",
+          "meaning": "스스로 생각하고 판단하는 인공지능 두뇌를 가지고 사람처럼 움직이거나 일하는 로봇을 말해요."
+        }
+      ],
+      "original_title": "AI 로봇이 바꾸는 주거의 미래…신성델타테크 ‘레미’, LH AI 모듈러 홈서 미래 일상 제시 - 디지틀조선일보",
+      "source": "디지틀조선일보",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTNwUFNnaDl6OG05VjFkNEhCVVFDMjQxeTBlTEtFdUZZV1QyM3RIOE1MX1RsaU9LbDJ4ejFnTk9BYXBfeFN6eTdvOHFkNVZieF9veFRXdWxiV2xxQkVnZFhHcGdsa0lSZjJLWmdLeTFZZnZZUlZrZDVNMGhyRS0wM2RXUVBNRUHSAXtBVV95cUxOcjEzQ29od1h0MU5JdUxQMUVuVVg2U19LQmwyeFNqMVFHQk9xdTROdUdnLXZZTzBldmg5b1hvRHIybF9RVnVHa3IycmoyQUdrSURJa2pFaXl0eldQOHp1XzFzTmpkamMwdk5xZktNOUtRSVFENWswVHYwYzg?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "밤 8시에도 주식을 산다고? 야간 주식 시장이 열려요",
-      "summary_3lines": [
-        "원래 낮에만 문을 열던 주식 시장이 저녁 8시까지 더 길게 열릴 예정이에요.",
-        "낮에 일을 하느라 주식을 거래하기 힘든 어른들에게 새로운 투자 기회가 생겨요.",
-        "하지만 밤에는 예상치 못한 일로 주식 가격이 확 바뀔 수 있어 조심해야 해요."
-      ],
-      "why_important": "낮에만 열리던 장난감 가게가 밤늦게까지 문을 열게 되는 것과 같아요. 시간에 쫓기지 않고 거래할 수 있지만, 자는 동안 일어나는 뉴스나 상황에 잘 대비해야 손해를 보지 않아요.",
-      "affected_sectors": "증권사, 금융 플랫폼 — 거래 시간이 늘어나면 주식을 사고파는 수수료 수입이 늘고 앱 이용자가 증가할 수 있어요.",
+      "easy_title": "증시가 살아나는데 내다 파는 개인 투자자들... 4일 동안 7조 원이나 팔았어요",
+      "summary_3lines": "증시가 다시 회복하는 모습을 보이는데도 개인 투자자들이 주식을 엄청나게 팔아치우고 있어요.\n나흘 동안 팔아치운 주식의 금액만 무려 7조 원에 달한다고 해요.\n주식 시장이 어떻게 흘러갈지 불안해하는 사람들이 많아졌다는 뜻이에요.",
+      "why_important": "주식 시장은 많은 사람들이 사고파는 곳인데, 분위기가 좋아지는데도 개인이 주식을 판다는 것은 앞으로의 경제 상황을 두고 걱정하는 사람이 많다는 신호예요. 돈이 어디로 움직이는지 살펴보는 것은 경제 공부의 첫걸음이랍니다.",
+      "affected_sectors": "국내 증권시장 전체 — 개인 투자자들의 매도세가 주가 움직임에 큰 영향을 미치고 있어요.",
       "glossary": [
         {
-          "term": "주식시장",
-          "meaning": "회사 주식을 사거나 팔고 싶어 하는 사람들이 모여 거래하는 시장이에요."
+          "term": "증시 회복",
+          "meaning": "주식 시장 전체의 분위기가 좋아져서 주식 가격이 다시 오르는 현상을 말해요."
         },
         {
-          "term": "증시",
-          "meaning": "'주식시장'을 줄여서 부르는 단어로, 주식의 전체적인 가격 흐름을 뜻하기도 해요."
+          "term": "개인 투자자",
+          "meaning": "전문 회사가 아니라 우리 주변의 일반 사람들이 개인 돈으로 주식에 투자하는 것을 뜻해요. '개미'라고도 불러요."
         }
       ],
-      "original_title": "9월 열리는 ‘오후 8시 주식시장’…늘어나는 기회, 대비할 위험은? - :: 위즈경제 ::",
-      "source": ":: 위즈경제 ::",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsV0hpVHcybXQ0OW9oamtoWkJpX0Fsa3d5OHlkSl9GYjBfWUI2OU91QnRwd2hnbU9NRS1uMkJuZjBYOUxRMm1sQVh3T3ZQQ3ZJOElZaA?oc=5"
+      "original_title": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3h6Z1NCTHhJd2hiMVo5ZHBCN1VwTVVuS052OXdkeEh6ajBZdE9ScC15U2tDUEhLRHgyWnJ2bUdXSFNzRDBmMGVpVGVuTnBYUl9pV2RNWFhoU2RDZGFuTVdMT1VKam00aDNWVktGZW5CRzhqY1h2QXIzZkd4blFEQw?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "미국 사람들의 저금통에 주식이 가득! 주가가 떨어지면 어떻게 될까?",
+      "easy_title": "세계적인 부자 워런 버핏이 한국 주식시장을 칭찬한 이유는?",
       "summary_3lines": [
-        "미국 사람들이 가진 전체 재산 중에서 주식이 차지하는 비율이 역사상 가장 커졌어요.",
-        "주식 가격이 오르면 기분이 좋아져서 맛있는 것을 사 먹거나 물건을 많이 사게 돼요.",
-        "반대로 주식이 많이 떨어지면 지갑을 닫게 되어 세계 경제가 어려워질 수 있어요."
+        "전 세계에서 가장 유명한 투자자인 워런 버핏이 한국 증시가 매력적이라고 이야기했어요.",
+        "한국의 주식 가격이 실제 가치보다 지나치게 낮게 평가되어 있다고 생각하기 때문이에요.",
+        "과거 삼성전자 주식과 관련된 일화를 언급하며 한국 시장에 대한 남다른 애정을 보여주었답니다."
       ],
-      "why_important": "마치 용돈 통장이 통째로 장난감 가격에 연결되어 있는 것과 같아요. 장난감 값이 올라 내 통장이 불어나면 맛있는 장난감을 사지만, 갑자기 값이 폭락하면 용돈이 줄어 아무것도 못 사게 되는 위험이 있어요.",
-      "affected_sectors": "소비재 기업(유통, 가전 등) — 미국 사람들의 소비 주머니 사정에 따라 물건을 파는 대형 유통업체나 가전 회사들의 매출이 영향을 받아요.",
+      "why_important": "세계 최고의 투자자가 한국 주식시장을 좋게 평가했다는 것은, 우리 나라 기업들이 세계적으로 그만큼 잠재력이 크다는 뜻이에요. 외국 투자자들이 한국에 관심을 가지면 우리 나라 경제에도 좋은 영향을 줄 수 있어요.",
+      "affected_sectors": "삼성전자 등 한국 대표 기업들 — 외국인 투자자들의 관심과 투자가 집중될 수 있어요.",
       "glossary": [
         {
-          "term": "가계 금융 자산",
-          "meaning": "일반 가정에서 모아둔 현금, 은행 예금, 주식 등 돈으로 바꿀 수 있는 전체 재산이에요."
+          "term": "워런 버핏",
+          "meaning": "세계에서 가장 투자를 잘하는 사람 중 한 명으로, '투자의 귀재' 또는 '오마하의 현인'이라고 불려요."
         },
         {
-          "term": "소비 위축",
-          "meaning": "지갑 사정이 나빠지거나 불안해서 사람들이 물건을 잘 사지 않고 돈을 아끼는 상태예요."
+          "term": "저평가",
+          "meaning": "어떤 물건이나 회사의 진짜 가치보다 가격이 훨씬 싸게 매겨져 있는 상태를 말해요."
         }
       ],
-      "original_title": "미국 가계 금융 자산 중 주식 '역대 최대'...뉴욕 증시 하락 장기화 시 소비 위축 우려 - YTN",
-      "source": "YTN",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcTNDWW01WjlMXzMyRVJuLTVlS3dNdi1sTGd0dUVuZXFHck9COS1uWnFGeEFhM05KRzFfNnFoX1dnYTNibEd6SHg4NDVEUERTYjRCRktjNjE0Z0ZmTnc?oc=5"
+      "original_title": "삼전 2만원에 샀다 판 버핏…“韓증시 매력적” 남다른 한국사랑, 왜 - 중앙일보",
+      "source": "중앙일보",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tYVlreWNiZGtZWUJWSEN5ZUg2ZXhJMDJmNjF0ZUp1UlNRSzd5cDh0UjlsaWpraEswYkNKQ1pQUUcwYU56NlU0SmJPSXhNMVMwREQ1UWJ3?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "쑥쑥 성장하는 베트남! 부자들의 수가 점점 많아지고 있어요",
+      "easy_title": "주가 반등에 서로 다른 길을 선택한 개인과 외국인 투자자들!",
       "summary_3lines": [
-        "베트남에서 아주 큰 돈을 가진 부자의 수가 1천 명을 넘어섰다고 해요.",
-        "베트남의 공장이 잘 돌아가고 나라 경제가 빠르게 발전하면서 일어난 변화예요.",
-        "앞으로 2031년이 되면 억만장자 수가 훨씬 더 많이 늘어날 것이라는 예상이 나와요."
+        "주식 시장이 다시 반등하자 개인과 외국인 투자자가 전혀 다른 곳에 돈을 걸고 있어요.",
+        "개인 투자자들은 주가가 떨어지면 돈을 버는 상품에 주로 투자했답니다.",
+        "반면 외국인 투자자는 주가가 오를 때 더 큰 이익을 얻는 상품에 베팅했어요."
       ],
-      "why_important": "마치 옆 동네 시장이 점점 커지고 활기차지는 것과 같아요. 주변 나라의 경제가 부유해지면 우리나라 기업들도 베트남에 새 제품을 팔거나 함께 거래할 수 있는 기회가 더 많아져요.",
-      "affected_sectors": "수출 기업, 유통·관광 산업 — 베트남 시장을 대상으로 물건을 팔거나 여행 서비스를 제공하는 기업들의 성장 기회가 커질 수 있어요.",
+      "why_important": "주식 시장이 앞으로 어떻게 될지 바라보는 시선이 사람마다 완전히 다르다는 것을 보여줘요. 내 돈을 지키고 불리기 위해서는 시장의 흐름을 잘 읽고 신중하게 판단해야 한답니다.",
+      "affected_sectors": "증권사 및 금융 상품 시장 — 투자자들의 성향에 따라 다양한 주식형 상품의 인기가 엇갈리고 있어요.",
       "glossary": [
         {
-          "term": "자산가",
-          "meaning": "집, 땅, 주식, 현금 등 가지고 있는 재산이나 돈이 매우 많은 사람을 뜻해요."
+          "term": "곱버스",
+          "meaning": "주식 시장이 하락할(떨어질) 때 두 배로 수익을 얻도록 만든 주식 관련 상품의 별명이에요."
         },
         {
-          "term": "억만장자",
-          "meaning": "재산이 수천억 원이나 수조 원에 이를 정도로 엄청난 부자를 부르는 말이에요."
+          "term": "레버리지",
+          "meaning": "적은 돈으로 더 큰 이익(또는 손해)을 낼 수 있도록 빚을 내거나 배로 투자하는 방식을 말해요."
         }
       ],
-      "original_title": "베트남 초고액 자산가 1,233명…2031년 1,960명 전망, 억만장자 시대 본격화 - 굿모닝베트남미디어",
-      "source": "굿모닝베트남미디어",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5bVJHcnY3SFAxTEJYektDTzE0ZjZocnhCZ1l4V19HYUVqSXBNcDhLTnZqUkU4LU5QMlVMWmlqekdJWlR1RHFZSUpnQ2JRSExwbTYtdXZIa2RlOGtIR3hKYkR0bndqR0t6R1k5SUNvX00?oc=5"
+      "original_title": "증시 반등에 엇갈린 베팅…개인은 ‘곱버스’, 외국인은 레버리지 - 산경투데이",
+      "source": "산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSzBpNGxGRFFxMkx6TDI0dUVNVC04Y05MbTVMR0tpakY3MVZrazM0T2licEdfMXJBMTZSbkRGWHhVTHZ3QVFuN1RrWUxwV01YbkNaOEd3clAzaDBic1ZYZTN5RjNfaWpGT19RR3Q4aEvSAXRBVV95cUxPOERTbDBaTHgtbzBIRm51RFlRd2ktakJ4VlRPaXdQYmxMN0NyOGdlS28yUWlZa2FmcU5hemF2U25JMXBoVnZyWk5VOW5NR2RHN29scFZOV285VTh4VXdVZXVBNmZyTm1hOEYzejRYQTZYY05TRQ?oc=5"
     }
   ]
 }
