@@ -1,24 +1,48 @@
 {
-  "updated_at": "2026년 12월 03일 07:43",
+  "updated_at": "2026년 12월 04일 07:37",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "스마트폰 다음은 안경? AI 안경을 차지하기 위한 빅테크 기업들의 경쟁!",
+      "easy_title": "똑똑해진 AI가 비밀번호를 다 뚫을 수도 있다고? 글로벌 테크 회사들의 비상선언!",
       "summary_3lines": [
-        "우리가 매일 쓰는 스마트폰의 뒤를 이을 차세대 기기로 'AI 안경'이 떠오르고 있어요.",
-        "전 세계의 거대 기술 기업들이 이 AI 안경 시장을 먼저 차지하기 위해 치열한 3파전을 벌이고 있답니다.",
-        "안경을 쓰기만 해도 인공지능이 눈앞에서 필요한 정보를 척척 보여주는 세상이 오고 있어요."
+        "구글과 오픈AI 같은 유명한 인공지능 회사들이 힘을 합쳤어요.",
+        "AI 성능이 너무 빠르게 좋아져서 기존의 컴퓨터 비밀번호나 암호가 뚫릴 수 있대요.",
+        "그래서 더 튼튼하고 안전한 새로운 암호 방식을 빠르게 만들기로 했어요."
       ],
-      "why_important": "마치 영화 속 주인공처럼 안경 하나로 길을 찾고 번역도 하는 세상이 다가오고 있어요. 손에 들고 다니는 스마트폰에서 벗어나 우리 몸에 착용하는 '웨어러블' 기기가 생활의 중심이 되는 큰 변화예요.",
-      "affected_sectors": "메타, 구글, 애플 등 빅테크 기업 — 새로운 하드웨어 시장을 선점하기 위해 대규모 투자를 진행하고 있어요.",
+      "why_important": "우리가 매일 쓰는 스마트폰 비밀번호나 은행 암호가 뚫린다면 소중한 개인정보가 위험해질 수 있어요. 마치 집 도둑이 열쇠를 쉽게 복사하지 못하도록 더 복잡하고 튼튼한 새로운 자물쇠로 교체하려는 것과 같아요.",
+      "affected_sectors": "보안 소프트웨어 및 금융 IT 기업 — 새로운 보안 시스템과 암호 기술을 개발하고 적용해야 해서 관련 시장이 크게 커질 수 있어요.",
       "glossary": [
         {
           "term": "빅테크",
-          "meaning": "인공지능, 인터넷, 스마트폰 등 첨단 기술을 바탕으로 전 세계를 움직이는 거대한 IT 기업들을 말해요."
+          "meaning": "세계에서 가장 크고 영향력이 강한 정보기술(IT) 대기업들을 말해요."
         },
         {
-          "term": "웨어러블",
-          "meaning": "안경, 시계처럼 몸에 착용하고 다니는 전자기기를 뜻해요."
+          "term": "암호체계",
+          "meaning": "중요한 정보나 비밀번호를 다른 사람이 쉽게 알아보지 못하도록 규칙으로 숨기는 방법이에요."
+        }
+      ],
+      "original_title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\" - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OHNrbjNEajR6NjZCWEQtNTBMcGJtOXJzRmVBNFVLek9fay1qX2pibG1VSjc5YzZJS04wcGZIQWMxMEdHWnB3S0oybi12TlM3WTJZQ1RwMnRWZm_SAWBBVV95cUxOU2pZdWM1WUxYdVJMcjUydFdCaGhmR1hyV0pCMnB6TlpCT1BkQUdNMnF6cWFiejdrU3NjckRISm00Q3p0MEY1NmczakRsOVdBTkFuOFFfb2dldXdILThHd2k?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "스마트폰 다음은 '똑똑한 AI 안경'? 테크 회사들의 불꽃 튀는 경쟁!",
+      "summary_3lines": [
+        "손에 들고 다니는 스마트폰 대신 눈에 쓰는 AI 안경이 주목받고 있어요.",
+        "글로벌 IT 대기업 3곳이 서로 멋지고 성능 좋은 AI 안경을 만들려고 경쟁 중이에요.",
+        "안경을 쓰기만 하면 눈앞에 정보가 나타나고 AI와 대화도 할 수 있대요."
+      ],
+      "why_important": "앞으로는 주머니에서 스마트폰을 꺼내지 않고도 안경을 쓴 채로 길을 찾고 외국어를 통역 들을 수 있는 세상이 올 수 있어요. 마치 만화 속 영웅처럼 눈앞 화면으로 미래 기술을 직접 체험하게 되는 셈이에요.",
+      "affected_sectors": "디스플레이 및 광학 부품 제조업체 — AI 안경에 들어가는 작고 가벼운 특수 화면과 렌즈 수요가 크게 늘어날 수 있어요.",
+      "glossary": [
+        {
+          "term": "포스트 스마트폰",
+          "meaning": "스마트폰 다음으로 우리가 가장 많이 쓰게 될 새로운 미래 IT 기기를 뜻해요."
+        },
+        {
+          "term": "3파전",
+          "meaning": "세 개의 강력한 팀이나 기업이 서로 1등을 차지하기 위해 벌이는 치열한 경쟁이에요."
         }
       ],
       "original_title": "'포스트 스마트폰' AI 안경 시장 놓고 빅테크 3파전 - YTN",
@@ -27,119 +51,99 @@
     },
     {
       "category": "AI·테크",
-      "easy_title": "병원 일손 부족 해결사! AI가 서류 정리하고 교대 근무도 도와줘요",
+      "easy_title": "사람 어린이는 금방 배우는데, AI는 왜 말 배우기가 이렇게 힘들까?",
       "summary_3lines": [
-        "영국의 한 헬스테크 기업이 병원 업무를 도와주는 인공지능 시스템을 도입했어요.",
-        "이 AI는 의사와 간호사 대신 복잡한 서류 작업을 자동으로 척척 처리해 준대요.",
-        "의료진이 덜 지치고 환자 치료에만 집중할 수 있도록 돕는 든든한 조력자랍니다."
+        "어린아이는 부모님 말을 들으며 자연스럽게 언어를 금방 배워요.",
+        "하지만 AI는 엄청나게 많은 글과 막대한 전기를 써야 겨우 언어를 이해해요.",
+        "과학자들은 사람처럼 적은 정보와 에너지로도 똑똑해지는 AI를 연구하고 있어요."
       ],
-      "why_important": "사람을 살리는 병원에서 일하는 의사와 간호사들이 너무 바빠서 지치면 큰일 나겠죠? AI가 귀찮고 힘든 서류 업무를 대신해 주면, 의료진이 환자를 더 안전하고 빠르게 돌볼 수 있게 도와주는 고마운 기술이에요.",
-      "affected_sectors": "헬스테크 기업 및 병원 — 의료 서비스의 효율을 높이고 의료진의 피로를 줄여주는 기술 도입이 늘어날 거예요.",
+      "why_important": "지금의 AI는 엄청난 전기를 소비해서 지구 환경에 부담을 줄 수 있어요. 아이의 뇌처럼 효율적으로 생각하고 배우는 기술을 개발하면 환경도 지키고 훨씬 똑똑한 AI를 만들 수 있어요.",
+      "affected_sectors": "AI 연구소 및 데이터센터 기업 — 전기를 적게 먹으면서 효율적으로 작동하는 AI 알고리즘과 반도체 개발이 중요해지고 있어요.",
       "glossary": [
         {
-          "term": "헬스테크",
-          "meaning": "건강(Health)과 기술(Technology)의 합성어로, 의료와 건강 관리에 IT 기술을 더한 산업이에요."
+          "term": "데이터",
+          "meaning": "컴퓨터나 AI가 공부하고 계산하는 데 쓰이는 문자, 숫자, 사진 같은 수많은 정보예요."
         },
         {
-          "term": "번아웃",
-          "meaning": "너무 열심히 일한 나머지 몸과 마음의 에너지가 모두 바닥나서 멍해지는 상태를 뜻해요."
+          "term": "알고리즘",
+          "meaning": "컴퓨터나 AI가 문제를 해결하기 위해 순서대로 따라 하는 규칙이나 명령의 집합이에요."
         }
       ],
-      "original_title": "英 헬스테크 기업, 병원 AI 교대·서류 자동화 도입…의료진 번아웃 막는다 - 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQay1vOEhad0RwMkl2VXBZYmRudEV4TWVuSGNPWFI5dmpHZlpMUndiV0ZuME93cnZXMmJWT1ZTbXdTRzVBSE9IV2ZzdDhqNkMtRGhuanhIelMwOGZQbFN2RlFlX0ppMEhMNlpCU0Y5cm9tMTBaY2NhYXJvdnhmN29tdmNwSE56SGVt?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "미래의 집에는 AI 로봇이 산다! 모듈러 주택에 등장한 ‘레미’",
-      "summary_3lines": [
-        "AI 로봇이 사람이 사는 집에 쏙 들어가 미래의 편리한 주거 생활을 보여주었어요.",
-        "신성델타테크의 AI 로봇 '레미'가 LH가 만든 특별한 미래 주택에 나타났답니다.",
-        "공장에서 미리 지어 조립하는 스마트한 집에 AI 로봇까지 더해져 멋진 일상이 펼쳐져요."
-      ],
-      "why_important": "마치 만화 영화처럼 집 안의 로봇이 내 생활을 도와주는 미래가 점점 현실이 되고 있어요. 집을 짓는 방식도 똑똑해지고, 그 안에서 로봇과 함께 살아가는 새로운 삶의 방식을 미리 엿볼 수 있어요.",
-      "affected_sectors": "신성델타테크 및 로봇·건설 관련 기업 — 스마트 홈과 AI 로봇 기술을 합친 새로운 시장이 커지고 있어요.",
-      "glossary": [
-        {
-          "term": "모듈러 홈",
-          "meaning": "집의 뼈대와 벽 등을 공장에서 레고 블록처럼 미리 만들어 둔 뒤, 현장에 와서 뚝딱 조립해 완성하는 집이에요."
-        },
-        {
-          "term": "AI 로봇",
-          "meaning": "스스로 생각하고 판단하는 인공지능 두뇌를 가지고 사람처럼 움직이거나 일하는 로봇을 말해요."
-        }
-      ],
-      "original_title": "AI 로봇이 바꾸는 주거의 미래…신성델타테크 ‘레미’, LH AI 모듈러 홈서 미래 일상 제시 - 디지틀조선일보",
-      "source": "디지틀조선일보",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTNwUFNnaDl6OG05VjFkNEhCVVFDMjQxeTBlTEtFdUZZV1QyM3RIOE1MX1RsaU9LbDJ4ejFnTk9BYXBfeFN6eTdvOHFkNVZieF9veFRXdWxiV2xxQkVnZFhHcGdsa0lSZjJLWmdLeTFZZnZZUlZrZDVNMGhyRS0wM2RXUVBNRUHSAXtBVV95cUxOcjEzQ29od1h0MU5JdUxQMUVuVVg2U19LQmwyeFNqMVFHQk9xdTROdUdnLXZZTzBldmg5b1hvRHIybF9RVnVHa3IycmoyQUdrSURJa2pFaXl0eldQOHp1XzFzTmpkamMwdk5xZktNOUtRSVFENWswVHYwYzg?oc=5"
+      "original_title": "[글로벌 테크·AI] “아이는 거실에서 1년, AI는 숲을 태워야 겨우”… 인공지능은 왜 아이처럼 언어를 배우지 못할까 - AI넷",
+      "source": "AI넷",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9KWFh2ZGJDZzNCNnZNZUM4WEcyMDhYODk5VDJlWVZRa2g1SGdDTmk4LUVuN25PeWZJSG42UlkzSWQ?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "증시가 살아나는데 내다 파는 개인 투자자들... 4일 동안 7조 원이나 팔았어요",
-      "summary_3lines": "증시가 다시 회복하는 모습을 보이는데도 개인 투자자들이 주식을 엄청나게 팔아치우고 있어요.\n나흘 동안 팔아치운 주식의 금액만 무려 7조 원에 달한다고 해요.\n주식 시장이 어떻게 흘러갈지 불안해하는 사람들이 많아졌다는 뜻이에요.",
-      "why_important": "주식 시장은 많은 사람들이 사고파는 곳인데, 분위기가 좋아지는데도 개인이 주식을 판다는 것은 앞으로의 경제 상황을 두고 걱정하는 사람이 많다는 신호예요. 돈이 어디로 움직이는지 살펴보는 것은 경제 공부의 첫걸음이랍니다.",
-      "affected_sectors": "국내 증권시장 전체 — 개인 투자자들의 매도세가 주가 움직임에 큰 영향을 미치고 있어요.",
+      "easy_title": "일본 돈 값어치가 뚝! 19년 만의 '엔저' 현상과 사람들의 변화",
+      "summary_3lines": [
+        "일본 돈인 '엔화'의 가치가 19년 만에 가장 낮은 수준으로 떨어졌어요.",
+        "일본 돈이 싸지자 많은 한국 사람들이 일본 엔화 통장을 만들거나 여행을 준비하고 있어요.",
+        "반면 일본 주식에 투자하던 사람들은 위험을 줄이려고 주식을 팔고 안전한 예금으로 옮겨가고 있어요."
+      ],
+      "why_important": "다른 나라 돈의 값어치가 바뀌면 우리가 해외여행을 가거나 다른 나라 물건을 살 때 들어가는 돈이 달라져요. 마트에서 과자 가격이 바뀔 때 우리가 장보는 모습이 달라지는 것과 같아요.",
+      "affected_sectors": "여행사 및 항공사 — 일본 돈이 싸져서 일본으로 여행을 떠나는 한국 관광객이 늘어나 수익이 좋아질 수 있어요.",
       "glossary": [
         {
-          "term": "증시 회복",
-          "meaning": "주식 시장 전체의 분위기가 좋아져서 주식 가격이 다시 오르는 현상을 말해요."
+          "term": "엔저",
+          "meaning": "일본의 화폐 단위인 '엔화'의 가치(값어치)가 낮아진 상태를 말해요."
         },
         {
-          "term": "개인 투자자",
-          "meaning": "전문 회사가 아니라 우리 주변의 일반 사람들이 개인 돈으로 주식에 투자하는 것을 뜻해요. '개미'라고도 불러요."
+          "term": "예금",
+          "meaning": "은행에 돈을 안전하게 맡겨두고 이자를 받는 금융 거래예요."
         }
       ],
-      "original_title": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다 - 조선일보",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3h6Z1NCTHhJd2hiMVo5ZHBCN1VwTVVuS052OXdkeEh6ajBZdE9ScC15U2tDUEhLRHgyWnJ2bUdXSFNzRDBmMGVpVGVuTnBYUl9pV2RNWFhoU2RDZGFuTVdMT1VKam00aDNWVktGZW5CRzhqY1h2QXIzZkd4blFEQw?oc=5"
+      "original_title": "19년 만의 '엔저'에 엇갈린 선택…예금 늘고 주식 줄고 - 매일경제TV",
+      "source": "매일경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mR0kzcGlGVU5LaVpJRnNEU0FsaTdMeDBvdjBzUjh5aTZVb05LNWlJZlc3dmlnWlJTM1l2cWotY2tRNWRvYXRjaFJNSjdUZkRQOU9fYUh1UFhnb3RWNUdQLUcyR1M1SnVi?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "세계적인 부자 워런 버핏이 한국 주식시장을 칭찬한 이유는?",
+      "easy_title": "가상화폐 비트코인은 뚝 떨어지고, 반도체 회사 주식은 씽씽 달렸어요!",
       "summary_3lines": [
-        "전 세계에서 가장 유명한 투자자인 워런 버핏이 한국 증시가 매력적이라고 이야기했어요.",
-        "한국의 주식 가격이 실제 가치보다 지나치게 낮게 평가되어 있다고 생각하기 때문이에요.",
-        "과거 삼성전자 주식과 관련된 일화를 언급하며 한국 시장에 대한 남다른 애정을 보여주었답니다."
+        "미국 금융 시장에서 가상화폐인 비트코인 가격이 갑자기 크게 떨어졌어요.",
+        "하지만 AI에 꼭 필요한 반도체를 만드는 회사들의 주식 가격은 오히려 크게 올랐어요.",
+        "사람들이 투자할 때 안전한 곳과 위험한 곳을 나누어 돈을 옮기고 있어요."
       ],
-      "why_important": "세계 최고의 투자자가 한국 주식시장을 좋게 평가했다는 것은, 우리 나라 기업들이 세계적으로 그만큼 잠재력이 크다는 뜻이에요. 외국 투자자들이 한국에 관심을 가지면 우리 나라 경제에도 좋은 영향을 줄 수 있어요.",
-      "affected_sectors": "삼성전자 등 한국 대표 기업들 — 외국인 투자자들의 관심과 투자가 집중될 수 있어요.",
+      "why_important": "세계 경제에서는 한쪽 가격이 떨어지면 다른 쪽이 오르는 시소놀이 같은 일이 자주 일어나요. 돈의 흐름을 잘 알아야 부모님이 투자를 하거나 미래 경제 상황을 준비할 때 도움이 돼요.",
+      "affected_sectors": "반도체 제조 기업(삼성전자, SK하이닉스 등) — AI 부품으로 반도체가 많이 쓰이면서 주식 시장에서 인기가 높아지고 있어요.",
       "glossary": [
         {
-          "term": "워런 버핏",
-          "meaning": "세계에서 가장 투자를 잘하는 사람 중 한 명으로, '투자의 귀재' 또는 '오마하의 현인'이라고 불려요."
+          "term": "비트코인",
+          "meaning": "실물 동전이나 지폐가 아니라 인터넷 컴퓨터 네트워크 안에서 거래되는 가상 화폐예요."
         },
         {
-          "term": "저평가",
-          "meaning": "어떤 물건이나 회사의 진짜 가치보다 가격이 훨씬 싸게 매겨져 있는 상태를 말해요."
+          "term": "주식",
+          "meaning": "회사가 사업할 돈을 모으기 위해 발행하는 증서로, 이 증서를 산 사람은 회사의 주인이 돼요."
         }
       ],
-      "original_title": "삼전 2만원에 샀다 판 버핏…“韓증시 매력적” 남다른 한국사랑, 왜 - 중앙일보",
-      "source": "중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tYVlreWNiZGtZWUJWSEN5ZUg2ZXhJMDJmNjF0ZUp1UlNRSzd5cDh0UjlsaWpraEswYkNKQ1pQUUcwYU56NlU0SmJPSXhNMVMwREQ1UWJ3?oc=5"
+      "original_title": "[뉴욕마켓워치] 비트코인 폭락 속 반도체株 질주…주식·채권 혼조·달러↑ - KB Think",
+      "source": "KB Think",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lY3J2RkZyWlhzTUo5MDI5QVd5QjRXdTJVRHF3YjVkS3poNS1ubERWeHV3VU13dEdWY01Ra2tCa0YtTGdmY054NzkyZG9ZRHh1QlN6S1RybEdxbTVmUV9XeHNfaEhqTFl3UTVkaW5VMUdyQQ?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "주가 반등에 서로 다른 길을 선택한 개인과 외국인 투자자들!",
+      "easy_title": "AI 기술을 잘 쓰면 대한민국 경제도 쑥쑥 자랄 수 있대요!",
       "summary_3lines": [
-        "주식 시장이 다시 반등하자 개인과 외국인 투자자가 전혀 다른 곳에 돈을 걸고 있어요.",
-        "개인 투자자들은 주가가 떨어지면 돈을 버는 상품에 주로 투자했답니다.",
-        "반면 외국인 투자자는 주가가 오를 때 더 큰 이익을 얻는 상품에 베팅했어요."
+        "세계적인 금융 회사 JP모건이 한국 경제에 대한 희망적인 전망을 내놓았어요.",
+        "인공지능(AI) 기술에 투자를 많이 하면 한국 경제가 앞으로도 꾸준히 성장할 수 있대요.",
+        "AI가 사람들의 일을 돕고 새로운 사업을 많이 만들어내기 때문이에요."
       ],
-      "why_important": "주식 시장이 앞으로 어떻게 될지 바라보는 시선이 사람마다 완전히 다르다는 것을 보여줘요. 내 돈을 지키고 불리기 위해서는 시장의 흐름을 잘 읽고 신중하게 판단해야 한답니다.",
-      "affected_sectors": "증권사 및 금융 상품 시장 — 투자자들의 성향에 따라 다양한 주식형 상품의 인기가 엇갈리고 있어요.",
+      "why_important": "나라 경제가 성장하면 새로운 일자리가 많아지고 사람들의 삶도 풍족해져요. 비료를 잘 준 나무가 열매를 많이 맺는 것처럼, AI 기술이 우리나라 미래 경제를 자라나게 만드는 비료 역할을 해주는 셈이에요.",
+      "affected_sectors": "IT 및 반도체·소프트웨어 산업 — AI 기술 개발과 투자 확대로 관련 회사들이 더 크게 성장할 수 있는 계기가 돼요.",
       "glossary": [
         {
-          "term": "곱버스",
-          "meaning": "주식 시장이 하락할(떨어질) 때 두 배로 수익을 얻도록 만든 주식 관련 상품의 별명이에요."
+          "term": "장기성장률",
+          "meaning": "한 나라의 경제가 오랜 기간 동안 지속해서 자라날 수 있는 속도를 말해요."
         },
         {
-          "term": "레버리지",
-          "meaning": "적은 돈으로 더 큰 이익(또는 손해)을 낼 수 있도록 빚을 내거나 배로 투자하는 방식을 말해요."
+          "term": "투자",
+          "meaning": "미래에 더 큰 이익이나 성과를 얻기 위해 돈이나 시간, 정성을 쏟아붓는 것을 말해요."
         }
       ],
-      "original_title": "증시 반등에 엇갈린 베팅…개인은 ‘곱버스’, 외국인은 레버리지 - 산경투데이",
-      "source": "산경투데이",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSzBpNGxGRFFxMkx6TDI0dUVNVC04Y05MbTVMR0tpakY3MVZrazM0T2licEdfMXJBMTZSbkRGWHhVTHZ3QVFuN1RrWUxwV01YbkNaOEd3clAzaDBic1ZYZTN5RjNfaWpGT19RR3Q4aEvSAXRBVV95cUxPOERTbDBaTHgtbzBIRm51RFlRd2ktakJ4VlRPaXdQYmxMN0NyOGdlS28yUWlZa2FmcU5hemF2U25JMXBoVnZyWk5VOW5NR2RHN29scFZOV285VTh4VXdVZXVBNmZyTm1hOEYzejRYQTZYY05TRQ?oc=5"
+      "original_title": "[고침] 경제(JP모건 \"AI투자로 성장혜택…韓 장기성장률 2…) - 매일경제 마켓",
+      "source": "매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kM09nX1JIY2EwZXpLQTRqWFJsOVZZeGZzLWF6NnZXOG1OOW5sVDBUallWakl4QkF0emZ2MTIyRlZXbmZ3S2YtN0JweW9BdWVpeXc?oc=5"
     }
   ]
 }
