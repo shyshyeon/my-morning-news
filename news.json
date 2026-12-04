@@ -1,48 +1,24 @@
 {
-  "updated_at": "2026년 12월 04일 07:37",
+  "updated_at": "2026년 12월 05일 06:50",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "똑똑해진 AI가 비밀번호를 다 뚫을 수도 있다고? 글로벌 테크 회사들의 비상선언!",
+      "easy_title": "스마트폰 대신 안경 쓴다? 빅테크 기업들의 AI 안경 경쟁!",
       "summary_3lines": [
-        "구글과 오픈AI 같은 유명한 인공지능 회사들이 힘을 합쳤어요.",
-        "AI 성능이 너무 빠르게 좋아져서 기존의 컴퓨터 비밀번호나 암호가 뚫릴 수 있대요.",
-        "그래서 더 튼튼하고 안전한 새로운 암호 방식을 빠르게 만들기로 했어요."
+        "손에 들고 다니는 스마트폰 대신 눈에 쓰는 스마트 안경이 새로운 대세로 떠오르고 있어요.",
+        "인공지능(AI)을 탑재해 말만 해도 눈앞에 정보를 띄워주는 기술이에요.",
+        "세계적인 정보기술 기업들이 서로 더 멋진 안경을 만들기 위해 치열하게 경쟁하고 있어요."
       ],
-      "why_important": "우리가 매일 쓰는 스마트폰 비밀번호나 은행 암호가 뚫린다면 소중한 개인정보가 위험해질 수 있어요. 마치 집 도둑이 열쇠를 쉽게 복사하지 못하도록 더 복잡하고 튼튼한 새로운 자물쇠로 교체하려는 것과 같아요.",
-      "affected_sectors": "보안 소프트웨어 및 금융 IT 기업 — 새로운 보안 시스템과 암호 기술을 개발하고 적용해야 해서 관련 시장이 크게 커질 수 있어요.",
+      "why_important": "만화나 영화에서 보던 '말만 하면 눈앞에 지도가 펼쳐지는 안경'이 실제로 우리 생활에 들어오는 중이에요. 안경 하나로 사진도 찍고 번역도 할 수 있어서 스마트폰을 손에 쥐지 않는 새로운 세상이 열릴 수 있어요.",
+      "affected_sectors": "스마트폰 및 디스플레이 제조사 — 작은 화면 부품과 초소형 배터리, 카메라 모듈을 만드는 회사들의 인기가 높아질 수 있어요.",
       "glossary": [
         {
           "term": "빅테크",
-          "meaning": "세계에서 가장 크고 영향력이 강한 정보기술(IT) 대기업들을 말해요."
+          "meaning": "구글, 애플, 메타처럼 전 세계 정보기술(IT) 시장을 이끄는 아주 거대한 기술 기업들을 말해요."
         },
-        {
-          "term": "암호체계",
-          "meaning": "중요한 정보나 비밀번호를 다른 사람이 쉽게 알아보지 못하도록 규칙으로 숨기는 방법이에요."
-        }
-      ],
-      "original_title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OHNrbjNEajR6NjZCWEQtNTBMcGJtOXJzRmVBNFVLek9fay1qX2pibG1VSjc5YzZJS04wcGZIQWMxMEdHWnB3S0oybi12TlM3WTJZQ1RwMnRWZm_SAWBBVV95cUxOU2pZdWM1WUxYdVJMcjUydFdCaGhmR1hyV0pCMnB6TlpCT1BkQUdNMnF6cWFiejdrU3NjckRISm00Q3p0MEY1NmczakRsOVdBTkFuOFFfb2dldXdILThHd2k?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "스마트폰 다음은 '똑똑한 AI 안경'? 테크 회사들의 불꽃 튀는 경쟁!",
-      "summary_3lines": [
-        "손에 들고 다니는 스마트폰 대신 눈에 쓰는 AI 안경이 주목받고 있어요.",
-        "글로벌 IT 대기업 3곳이 서로 멋지고 성능 좋은 AI 안경을 만들려고 경쟁 중이에요.",
-        "안경을 쓰기만 하면 눈앞에 정보가 나타나고 AI와 대화도 할 수 있대요."
-      ],
-      "why_important": "앞으로는 주머니에서 스마트폰을 꺼내지 않고도 안경을 쓴 채로 길을 찾고 외국어를 통역 들을 수 있는 세상이 올 수 있어요. 마치 만화 속 영웅처럼 눈앞 화면으로 미래 기술을 직접 체험하게 되는 셈이에요.",
-      "affected_sectors": "디스플레이 및 광학 부품 제조업체 — AI 안경에 들어가는 작고 가벼운 특수 화면과 렌즈 수요가 크게 늘어날 수 있어요.",
-      "glossary": [
         {
           "term": "포스트 스마트폰",
-          "meaning": "스마트폰 다음으로 우리가 가장 많이 쓰게 될 새로운 미래 IT 기기를 뜻해요."
-        },
-        {
-          "term": "3파전",
-          "meaning": "세 개의 강력한 팀이나 기업이 서로 1등을 차지하기 위해 벌이는 치열한 경쟁이에요."
+          "meaning": "스마트폰 다음으로 사람들이 가장 많이 쓰게 될 차세대 전자기기를 뜻해요."
         }
       ],
       "original_title": "'포스트 스마트폰' AI 안경 시장 놓고 빅테크 3파전 - YTN",
@@ -51,99 +27,123 @@
     },
     {
       "category": "AI·테크",
-      "easy_title": "사람 어린이는 금방 배우는데, AI는 왜 말 배우기가 이렇게 힘들까?",
+      "easy_title": "\"우리의 비밀번호를 지켜라!\" AI 해킹 막는 새 자물쇠 만든다",
       "summary_3lines": [
-        "어린아이는 부모님 말을 들으며 자연스럽게 언어를 금방 배워요.",
-        "하지만 AI는 엄청나게 많은 글과 막대한 전기를 써야 겨우 언어를 이해해요.",
-        "과학자들은 사람처럼 적은 정보와 에너지로도 똑똑해지는 AI를 연구하고 있어요."
+        "AI 기술이 너무 똑똑해져서 기존의 인터넷 암호와 자물쇠를 쉽게 풀어버릴 위험이 커졌어요.",
+        "구글과 오픈AI 같은 유명 기업들이 모여 더 튼튼한 '미래형 암호'로 바꾸자고 한목소리를 냈어요.",
+        "정부도 해커들이 뚫을 수 없는 안전한 보안 지침을 발 빠르게 준비하고 있어요."
       ],
-      "why_important": "지금의 AI는 엄청난 전기를 소비해서 지구 환경에 부담을 줄 수 있어요. 아이의 뇌처럼 효율적으로 생각하고 배우는 기술을 개발하면 환경도 지키고 훨씬 똑똑한 AI를 만들 수 있어요.",
-      "affected_sectors": "AI 연구소 및 데이터센터 기업 — 전기를 적게 먹으면서 효율적으로 작동하는 AI 알고리즘과 반도체 개발이 중요해지고 있어요.",
+      "why_important": "인터넷 세상에서는 비밀번호가 우리 집 현관문 열쇠와 같아요. 만약 AI가 이 열쇠를 쉽게 복사해 버리면 개인정보나 은행 돈이 위험해지기 때문에, 아무리 똑똑한 컴퓨터도 못 푸는 새로운 암호 기술이 꼭 필요해요.",
+      "affected_sectors": "정보보안 기업 — 해킹을 막고 안전한 새로운 암호 시스템(양자내성암호)을 개발하는 보안 소프트웨어 회사들이 주목받아요.",
       "glossary": [
         {
-          "term": "데이터",
-          "meaning": "컴퓨터나 AI가 공부하고 계산하는 데 쓰이는 문자, 숫자, 사진 같은 수많은 정보예요."
+          "term": "암호체계",
+          "meaning": "비밀번호나 중요한 개인정보를 다른 사람이 함부로 보지 못하게 특수한 기호나 코드로 감추는 규칙이에요."
         },
         {
-          "term": "알고리즘",
-          "meaning": "컴퓨터나 AI가 문제를 해결하기 위해 순서대로 따라 하는 규칙이나 명령의 집합이에요."
+          "term": "양자내성암호(PQC)",
+          "meaning": "미래의 초강력 슈퍼컴퓨터나 똑똑한 AI도 쉽게 풀어낼 수 없도록 만든 아주 강력하고 복잡한 수학 자물쇠예요."
         }
       ],
-      "original_title": "[글로벌 테크·AI] “아이는 거실에서 1년, AI는 숲을 태워야 겨우”… 인공지능은 왜 아이처럼 언어를 배우지 못할까 - AI넷",
-      "source": "AI넷",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9KWFh2ZGJDZzNCNnZNZUM4WEcyMDhYODk5VDJlWVZRa2g1SGdDTmk4LUVuN25PeWZJSG42UlkzSWQ?oc=5"
+      "original_title": "AI發 암호 위협에 빅테크 경고…정부 \"PQC전환 가이드라인 준비\"(종합) - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Jd3RIeTJ3R19VNTVrWDR2MW9XSzBCTGZYd0h4X2x2RGRXY09aXzlfNGtBYzB0ckNrLTlRNTRnc2dheGpMSnlxRDhPTGdFR21LVmxnZDNaSll2eGPSAWBBVV95cUxPTFVXanZFV2NIczdOUnQ5cFRXWGlTRUh4UUhHV1RmZXR5Z1c0ZEtTU2gxZEhkdVZXeWY2SUVIRmFfU2NEQ0pQdTdSQlZwem9YbjF0SmdLWlpVZkJiNjRISjQ?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "영국 국왕 찰스 3세, \"AI는 착하고 안전하게 만들어야 해요!\"",
+      "summary_3lines": [
+        "영국의 찰스 3세 국왕이 전 세계 거대 기술 기업 대표들을 불러 모았어요.",
+        "AI 기술이 눈부시게 발전하는 만큼, 위험하지 않게 조심해서 개발해야 한다고 당부했어요.",
+        "기술의 발전도 중요하지만 사람들에게 피해를 주지 않는 '책임감'이 강조되고 있어요."
+      ],
+      "why_important": "AI는 자동차처럼 아주 편리하지만, 브레이크나 신호등 규칙이 없으면 큰 사고를 낼 수 있어요. 세계 지도자들이 모여 안전 규칙을 만들자고 나선 것은 기술이 올바른 방향으로 사람을 돕게 만들기 위해서예요.",
+      "affected_sectors": "AI 소프트웨어 개발사 — 인공지능을 만들 때 거짓 정보를 줄이고 안전장치를 검증하는 윤리 기준 준수 비용이 늘어날 수 있어요.",
+      "glossary": [
+        {
+          "term": "책임 있는 AI",
+          "meaning": "사람을 속이거나 차별하지 않고, 사회에 해를 끼치지 않도록 안전하고 정직하게 만드는 인공지능 기술을 말해요."
+        },
+        {
+          "term": "가이드라인",
+          "meaning": "어떤 일을 할 때 지켜야 할 안내 지침이나 올바른 행동 규칙을 의미해요."
+        }
+      ],
+      "original_title": "찰스 3세, 빅테크 불러모아 '책임 있는 AI 개발' 강조 - 연합뉴스 한민족센터",
+      "source": "연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQ2Y4TDRpeTdRYW9kMlZGdTFIZ2FYMTZ2WkJNc1hBbkUyQ0Q0NkRSYzdrNUZvRkoyc0VtdUVHbDZCVWpBUHZqd0t3XzA5Q0pmdTJ2dEZFemsyNk5SRDF3WXdvbGdaUldiSjM0M0s3TGpVQXNJ?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "일본 돈 값어치가 뚝! 19년 만의 '엔저' 현상과 사람들의 변화",
+      "easy_title": "코스피 7일 연속 쑥쑥! 사람들의 불안한 마음도 줄었어요",
       "summary_3lines": [
-        "일본 돈인 '엔화'의 가치가 19년 만에 가장 낮은 수준으로 떨어졌어요.",
-        "일본 돈이 싸지자 많은 한국 사람들이 일본 엔화 통장을 만들거나 여행을 준비하고 있어요.",
-        "반면 일본 주식에 투자하던 사람들은 위험을 줄이려고 주식을 팔고 안전한 예금으로 옮겨가고 있어요."
+        "우리나라 대표 주식시장인 코스피 지수가 7일 동안 계속해서 올랐어요.",
+        "시장의 두려움을 나타내는 '공포지수'가 떨어지면서 투자자들의 마음이 편안해졌어요.",
+        "떨어질까 봐 불안해하던 시장 분위기가 차츰 안정을 찾아가고 있어요."
       ],
-      "why_important": "다른 나라 돈의 값어치가 바뀌면 우리가 해외여행을 가거나 다른 나라 물건을 살 때 들어가는 돈이 달라져요. 마트에서 과자 가격이 바뀔 때 우리가 장보는 모습이 달라지는 것과 같아요.",
-      "affected_sectors": "여행사 및 항공사 — 일본 돈이 싸져서 일본으로 여행을 떠나는 한국 관광객이 늘어나 수익이 좋아질 수 있어요.",
+      "why_important": "주식시장은 나라 경제의 건강 상태를 보여주는 체온계와 같아요. 계속해서 주가가 오르고 불안감이 낮아진다는 것은 기업들이 장사를 잘하고 경제가 다시 건강해질 거라는 희망찬 신호예요.",
+      "affected_sectors": "국내 대형 기업 및 제조업 — 경제 전반에 안도감이 돌면서 전자, 자동차, 화학 등 한국을 대표하는 수출 기업들의 주가가 힘을 얻을 수 있어요.",
       "glossary": [
         {
-          "term": "엔저",
-          "meaning": "일본의 화폐 단위인 '엔화'의 가치(값어치)가 낮아진 상태를 말해요."
+          "term": "코스피(KOSPI)",
+          "meaning": "우리나라를 대표하는 대기업들의 주식 가격을 한데 묶어서 전체적으로 오르는지 내리는지 보여주는 점수예요."
         },
         {
-          "term": "예금",
-          "meaning": "은행에 돈을 안전하게 맡겨두고 이자를 받는 금융 거래예요."
+          "term": "공포지수",
+          "meaning": "주식시장에 참여한 사람들이 앞으로 주가가 떨어질까 봐 얼마나 두려워하는지를 숫자로 나타낸 지표예요."
         }
       ],
-      "original_title": "19년 만의 '엔저'에 엇갈린 선택…예금 늘고 주식 줄고 - 매일경제TV",
-      "source": "매일경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mR0kzcGlGVU5LaVpJRnNEU0FsaTdMeDBvdjBzUjh5aTZVb05LNWlJZlc3dmlnWlJTM1l2cWotY2tRNWRvYXRjaFJNSjdUZkRQOU9fYUh1UFhnb3RWNUdQLUcyR1M1SnVi?oc=5"
+      "original_title": "코스피 7거래일 연속 상승…'공포지수' 하락에 증시 안정 기대 - 산경투데이",
+      "source": "산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13aVBaa3dhdFR2RHg5SEI5MUQ4RU5tbnhsOHU2bHRwczNQQ1lELW9fa3NydTJmY0VRN1ZqSW1LdDhUczdNdVFMNHl6WFc5bWV4MElXdVdRZFhqWjZTQXFwZ3pVMVNLN3BfclZKSGtadXbSAXRBVV95cUxQYUZ1a1REMkltQ28yU1UyZU5NbEEtMEp5cHFnYkJ5RVJlbThSNFFMVFJZWXRNMERGZHRxWE55QzZINWttNjRBbHV2SXROSU1jVTJJSjRYZWNncDJrOXlUTkZwUVpMM3lXRFhWajRpclVlb25XdA?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "가상화폐 비트코인은 뚝 떨어지고, 반도체 회사 주식은 씽씽 달렸어요!",
+      "easy_title": "주식 거래 줄어들자… 증권사들이 번 돈이 60%나 뚝 떨어졌어요",
       "summary_3lines": [
-        "미국 금융 시장에서 가상화폐인 비트코인 가격이 갑자기 크게 떨어졌어요.",
-        "하지만 AI에 꼭 필요한 반도체를 만드는 회사들의 주식 가격은 오히려 크게 올랐어요.",
-        "사람들이 투자할 때 안전한 곳과 위험한 곳을 나누어 돈을 옮기고 있어요."
+        "주식을 사고팔 수 있게 도와주는 증권사들의 3분기 이익이 절반 넘게 줄어들었어요.",
+        "얼마 전 주식시장이 흔들리자 사람들이 겁을 먹고 주식 거래를 줄였기 때문이에요.",
+        "주식 거래가 줄면 증권사가 받는 수수료 용돈도 함께 줄어들게 돼요."
       ],
-      "why_important": "세계 경제에서는 한쪽 가격이 떨어지면 다른 쪽이 오르는 시소놀이 같은 일이 자주 일어나요. 돈의 흐름을 잘 알아야 부모님이 투자를 하거나 미래 경제 상황을 준비할 때 도움이 돼요.",
-      "affected_sectors": "반도체 제조 기업(삼성전자, SK하이닉스 등) — AI 부품으로 반도체가 많이 쓰이면서 주식 시장에서 인기가 높아지고 있어요.",
+      "why_important": "증권사는 장이 열리는 시장의 상인과 같아요. 물건(주식)을 사고파는 손님이 많아야 시장이 북적이고 돈을 버는데, 손님이 뜸해지면 금융 회사들도 허리띠를 졸라매야 한다는 것을 보여줘요.",
+      "affected_sectors": "금융 및 증권사 — 거래 수수료 수입과 투자 수익이 줄어들어 증권사들의 실적 관리에 비상이 걸렸어요.",
       "glossary": [
         {
-          "term": "비트코인",
-          "meaning": "실물 동전이나 지폐가 아니라 인터넷 컴퓨터 네트워크 안에서 거래되는 가상 화폐예요."
+          "term": "순이익",
+          "meaning": "물건을 팔아 번 돈에서 재료비나 월세 등 쓴 돈을 모두 빼고 진짜 내 손에 남은 순수한 이익이에요."
         },
         {
-          "term": "주식",
-          "meaning": "회사가 사업할 돈을 모으기 위해 발행하는 증서로, 이 증서를 산 사람은 회사의 주인이 돼요."
+          "term": "거래 위축",
+          "meaning": "시장에서 물건을 사고파는 활동이 예전보다 눈에 띄게 줄어들어 조용해진 상태를 말해요."
         }
       ],
-      "original_title": "[뉴욕마켓워치] 비트코인 폭락 속 반도체株 질주…주식·채권 혼조·달러↑ - KB Think",
-      "source": "KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lY3J2RkZyWlhzTUo5MDI5QVd5QjRXdTJVRHF3YjVkS3poNS1ubERWeHV3VU13dEdWY01Ra2tCa0YtTGdmY054NzkyZG9ZRHh1QlN6S1RybEdxbTVmUV9XeHNfaEhqTFl3UTVkaW5VMUdyQQ?oc=5"
+      "original_title": "증권사 3분기 순익 60% 급감…증시 하락·거래 위축 직격탄 - 인더스트리뉴스",
+      "source": "인더스트리뉴스",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GdHp4M0dMa3B3V05Bc241YnY5NWtCbEJreTVWN3JpcENQSkEybW9qYkFGaGNUUWNUU2ZDTFNhbWZkQ19vNlZuNk9pZmd3U1JueGx1RXUxQ0lWaklZa1lxX3pwVTFFVGNWOXFIRnpRNTdQQQ?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "AI 기술을 잘 쓰면 대한민국 경제도 쑥쑥 자랄 수 있대요!",
+      "easy_title": "낮에도 미국 주식 가격이 한눈에 쏙! 주식 정보 서비스 확대",
       "summary_3lines": [
-        "세계적인 금융 회사 JP모건이 한국 경제에 대한 희망적인 전망을 내놓았어요.",
-        "인공지능(AI) 기술에 투자를 많이 하면 한국 경제가 앞으로도 꾸준히 성장할 수 있대요.",
-        "AI가 사람들의 일을 돕고 새로운 사업을 많이 만들어내기 때문이에요."
+        "우리나라 증권사가 미국 주식을 사는 사람들을 위해 시세 서비스를 크게 넓혔어요.",
+        "밤에 잠을 자지 않고 낮 시간대에도 미국 주식의 사고파는 가격 정보를 자세히 볼 수 있어요.",
+        "이제 지구 반대편의 주식도 마치 동네 마트 물건값처럼 편하게 확인할 수 있어요."
       ],
-      "why_important": "나라 경제가 성장하면 새로운 일자리가 많아지고 사람들의 삶도 풍족해져요. 비료를 잘 준 나무가 열매를 많이 맺는 것처럼, AI 기술이 우리나라 미래 경제를 자라나게 만드는 비료 역할을 해주는 셈이에요.",
-      "affected_sectors": "IT 및 반도체·소프트웨어 산업 — AI 기술 개발과 투자 확대로 관련 회사들이 더 크게 성장할 수 있는 계기가 돼요.",
+      "why_important": "예전에는 미국 주식을 사려면 시차가 달라 밤을 새우며 답답하게 지켜봐야 했어요. 이제는 정보가 실시간으로 투명하게 제공되면서 누구나 쉽게 해외 기업에 투자할 수 있는 글로벌 금융 환경이 만들어지고 있어요.",
+      "affected_sectors": "증권 앱 및 핀테크 플랫폼 — 해외 주식을 다루는 증권사들이 더 많은 고객을 모으기 위해 서비스 경쟁을 펼치게 돼요.",
       "glossary": [
         {
-          "term": "장기성장률",
-          "meaning": "한 나라의 경제가 오랜 기간 동안 지속해서 자라날 수 있는 속도를 말해요."
+          "term": "시세",
+          "meaning": "그때그때 시장에서 물건이나 주식이 실제로 사고팔리는 가격을 말해요."
         },
         {
-          "term": "투자",
-          "meaning": "미래에 더 큰 이익이나 성과를 얻기 위해 돈이나 시간, 정성을 쏟아붓는 것을 말해요."
+          "term": "호가",
+          "meaning": "\"이 가격에 살래요!\" 또는 \"이 가격에 팔래요!\" 하고 손님들이 부르는 가격표 목록이에요."
         }
       ],
-      "original_title": "[고침] 경제(JP모건 \"AI투자로 성장혜택…韓 장기성장률 2…) - 매일경제 마켓",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kM09nX1JIY2EwZXpLQTRqWFJsOVZZeGZzLWF6NnZXOG1OOW5sVDBUallWakl4QkF0emZ2MTIyRlZXbmZ3S2YtN0JweW9BdWVpeXc?oc=5"
+      "original_title": "한국투자증권, 美주식 시세 서비스 전면 확대…주간거래도 최대 200호가 제공 - 알파경제",
+      "source": "알파경제",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sT3hTWXYxUEV6VlJOUjVsbE5NVEFlTFRwVG5hNWU0ZmNPc2pjTlItbEExSk1sZUlGRDJhU1Fxa0dZMnppMmxjVk1hcHV0Z2NuYlV3eS1kRncxY3VTbmFnRnExRnRJbUVsempFZ2xR?oc=5"
     }
   ]
 }
