@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026년 12월 06일 06:43",
+  "updated_at": "2026년 12월 07일 06:59",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "영국 국왕 찰스 3세, \"인공지능 똑똑하게, 안전하게 만들자!\"",
+      "easy_title": "영국 왕이 빅테크 회사를 불러 모았어요! \"AI, 안전하게 만들자!\"",
       "summary_3lines": [
-        "영국의 왕 찰스 3세가 세계적인 IT 기업 대표들을 궁전으로 초대했어요.",
-        "인공지능(AI) 기술이 너무 빨라지면서 생길 수 있는 위험을 막자고 이야기했어요.",
-        "사람들에게 해를 끼치지 않고 착하게 작동하는 인공지능을 만들자고 강조했답니다."
+        "영국 찰스 3세 왕이 유명한 인공지능(AI) 기술 기업 대표들을 한자리에 모았어요.",
+        "AI가 점점 똑똑해지는 만큼 사람에게 피해를 주지 않도록 안전하게 개발하자고 강조했어요.",
+        "사람들에게 도움을 주면서도 나쁜 곳에 쓰이지 않게 전 세계가 함께 규칙을 만들기로 했어요."
       ],
-      "why_important": "인공지능은 마법의 지팡이처럼 신기하지만, 잘못 휘두르면 사람들을 다치게 할 수도 있어요. 세계적인 지도자들이 모여 안전 규칙을 정하는 것은 자동차에 안전벨트를 달아 사고를 예방하는 것과 같아요.",
-      "affected_sectors": "구글, 마이크로소프트, 오픈AI — 전 세계에 인공지능 서비스를 만드는 빅테크 기업들이 안전 규칙을 지키는 새로운 인공지능 개발에 더 힘써야 해요.",
+      "why_important": "AI는 우리 삶을 아주 편리하게 해주지만, 거짓 정보를 만들어내거나 나쁜 일에 악용될 위험도 있어요. 학교에서 안전 규칙을 정해 다 같이 지키는 것처럼, 인공지능도 모두가 안심하고 쓸 수 있는 안전장치가 꼭 필요하답니다.",
+      "affected_sectors": "빅테크 기업(구글, 마이크로소프트, 메타 등) — AI 제품을 출시하기 전에 기술 안전 검사와 윤리적 평가 기준을 더 강화해야 해요.",
       "glossary": [
         {
           "term": "빅테크",
-          "meaning": "구글이나 애플처럼 전 세계 정보기술(IT) 시장을 이끄는 아주 거대한 기술 기업들을 뜻해요."
+          "meaning": "전 세계 정보기술(IT) 시장을 이끌어가는 엄청나게 큰 대표 IT 기업들을 뜻해요."
         },
         {
           "term": "책임 있는 AI",
-          "meaning": "거짓말을 하거나 사람을 차별하지 않고, 안전하고 바른 법과 규칙을 잘 지키도록 만든 인공지능을 말해요."
+          "meaning": "사람에게 해를 주지 않고 올바르고 공정하게 작동하도록 윤리적으로 만드는 인공지능 기술이에요."
         }
       ],
       "original_title": "찰스 3세, 빅테크 불러모아 '책임 있는 AI 개발' 강조 - 연합뉴스 한민족센터",
@@ -27,123 +27,123 @@
     },
     {
       "category": "AI·테크",
-      "easy_title": "빅테크 8개 회사, \"비밀번호 자물쇠를 새것으로 바꿔야 해요!\"",
+      "easy_title": "SK하이닉스, 미국 큰 회사들과 손잡고 'AI 전용 초고속 반도체' 만들어요!",
       "summary_3lines": [
-        "구글과 오픈AI 등 유명한 8개 IT 기업들이 힘을 모아 경고 성명을 냈어요.",
-        "인공지능과 슈퍼컴퓨터가 너무 똑똑해져서 기존 비밀번호 체계를 쉽게 풀어버릴 수 있대요.",
-        "인터넷의 개인정보와 은행 돈을 지키기 위해 더 튼튼한 '새 자물쇠(암호)'로 바꾸자고 했어요."
+        "한국 반도체 회사 SK하이닉스가 미국의 대표 IT 기업들과 기술 힘을 합치기로 했어요.",
+        "AI가 빠르게 생각하려면 데이터를 순식간에 전달하는 특수 메모리 반도체가 필수예요.",
+        "세계 최고 수준의 기술들을 합쳐 더 똑똑하고 빠른 AI 반도체를 함께 개발할 예정이에요."
       ],
-      "why_important": "우리가 집 문을 잠그는 열쇠가 있는데, 도둑이 만능 열쇠를 손에 쥐게 된다면 큰일이겠죠? 컴퓨터 세계의 만능 열쇠를 막기 위해 전 세계 인터넷의 문 자물쇠를 완전히 새롭게 업그레이드하려는 중요한 작업이에요.",
-      "affected_sectors": "사이버 보안 기업, 클라우드 IT 기업 — 더 단단한 새 암호 체계(양자내성암호)를 컴퓨터 프로그램에 적용하는 보안 기술 수요가 크게 늘어날 수 있어요.",
-      "glossary": [
-        {
-          "term": "암호체계",
-          "meaning": "비밀 메시지나 은행 비밀번호처럼 남들이 쉽게 훔쳐볼 수 없도록 복잡한 수학 규칙으로 꽁꽁 묶어두는 기술이에요."
-        },
-        {
-          "term": "양자내성암호",
-          "meaning": "엄청나게 빠른 미래형 슈퍼컴퓨터나 똑똑한 AI도 쉽게 풀어낼 수 없도록 만든 최첨단 자물쇠 기술이에요."
-        }
-      ],
-      "original_title": "오픈AI·구글 등 빅테크 8곳 \"AI위협에 암호체계 전면 개편해야\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41OHNrbjNEajR6NjZCWEQtNTBMcGJtOXJzRmVBNFVLek9fay1qX2pibG1VSjc5YzZJS04wcGZIQWMxMEdHWnB3S0oybi12TlM3WTJZQ1RwMnRWZm_SAWBBVV95cUxOU2pZdWM1WUxYdVJMcjUydFdCaGhmR1hyV0pCMnB6TlpCT1BkQUdNMnF6cWFiejdrU3NjckRISm00Q3p0MEY1NmczakRsOVdBTkFuOFFfb2dldXdILThHd2k?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "SK하이닉스, 빅테크 전용 특별팀 만들어 AI 반도체 1등 굳히기!",
-      "summary_3lines": [
-        "우리나라 대표 반도체 기업인 SK하이닉스가 특별 전담 부서를 새롭게 만들었어요.",
-        "구글이나 마이크로소프트 같은 글로벌 대기업들의 목소리를 더 빠르게 듣기 위해서예요.",
-        "인공지능의 뇌 역할을 돕는 최첨단 메모리 반도체를 더 많이 팔아 1등 자리를 지키겠다는 계획이에요."
-      ],
-      "why_important": "손님이 좋아하는 맞춤형 장난감을 만들어주는 가게가 단골을 많이 얻는 것과 같아요. 우리나라 반도체 회사가 세계적인 IT 기업들이 딱 원하는 부품을 미리 척척 만들어주면 우리나라 경제에도 큰 힘이 된답니다.",
-      "affected_sectors": "SK하이닉스, 국내 반도체 장비 회사 — 인공지능 메모리 반도체(HBM) 판매가 늘어나면서 함께 부품을 만드는 국내 협력회사들의 일감도 많아질 수 있어요.",
+      "why_important": "AI가 인간처럼 깊게 생각하고 빠르게 대답하려면 컴퓨터의 뇌에 해당하는 메모리 반도체가 아주 성능이 좋아야 해요. 우리나라 기업이 이 분야에서 세계 최고 기술을 유지하면 우리나라 경제 전체가 더욱 튼튼해져요.",
+      "affected_sectors": "SK하이닉스, 삼성전자 — AI 서비스용 초고속 메모리(HBM) 주문이 늘어나 반도체 수출이 크게 증가할 수 있어요.",
       "glossary": [
         {
           "term": "메모리 반도체",
-          "meaning": "스마트폰이나 컴퓨터 안에서 사진, 영상, 공부한 내용을 잊지 않고 기억해 두는 작고 네모난 저장 부품이에요."
+          "meaning": "컴퓨터나 스마트폰에서 데이터와 정보들을 기억하고 저장해 두는 핵심 부품이에요."
         },
         {
-          "term": "전담조직",
-          "meaning": "어떤 특정한 손님이나 중요한 일 하나만을 위해 특별히 모여 일하는 전문 팀이에요."
+          "term": "공동개발",
+          "meaning": "여러 회사나 연구팀이 기술과 아이디어를 서로 모아서 하나의 뛰어난 새 제품을 함께 만드는 것이에요."
         }
       ],
-      "original_title": "SK하이닉스, 빅테크 전담조직 신설…AI 메모리 주도권 강화 - 글로벌경제신문",
-      "source": "글로벌경제신문",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LcndPbmNoeG1ycTF4Mi1SRE13b0Q3dFhsbkJMa1F4azhMb1VKWTh3aDBRRUVpRk9xZXJ4bXVoNkpuWHB0NjdTMEJ5QW1ZNE9TTDlxcGhFelNBUHFsMnR6U000Q1o1OU5vYUV6btIBcEFVX3lxTE81NDNFSkRDRThiOWxyWk4ySm5WeTZmTGljaGFQWkVWcEh3b3oxcG44VEY4MFJxMzRNdnFqdmg0VUYxTTdudDVKdVpaNDBDazQ5ZEw0NWNFMmdyb1pJYUljVy00VnNONDd2cXFhdkpKb00?oc=5"
+      "original_title": "SK하이닉스, 美 빅테크와 AI 메모리 공동개발 강화 - 매일일보",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrLVZUdUtBZGFENlVaZXFKNHVCaTRZM0ItNU5fSks1a1JqQ2Jxem9kSG41MnNWdjFTMGYwWmRnQWhxMi1ZbUhuUXlHa0dEYUZSNm5LVG14QlRHa3d5YVhMRmp4c0g?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "교실로 들어온 AI 선생님! 나에게 꼭 맞는 맞춤형 공부를 해요",
+      "summary_3lines": [
+        "요즘 학교와 교육 현장에서 인공지능을 활용한 '에듀테크' 공부법이 크게 퍼지고 있어요.",
+        "AI가 학생마다 잘하는 과목과 부족한 문제 타입을 분석해서 딱 맞는 문제와 설명을 추천해 줘요.",
+        "모두가 똑같은 책으로 배우는 대신, 각자의 눈높이에 맞춰 더 쉽고 재미있게 공부할 수 있어요."
+      ],
+      "why_important": "친구들마다 잘하는 운동이 다 다른 것처럼 공부 속도와 좋아하는 방식도 다 달라요. AI 선생님이 생기면 나만을 위한 개인 과외 선생님처럼 부족한 부분을 쏙쏙 짚어주어 공부에 자신감이 생기게 도와줘요.",
+      "affected_sectors": "에듀테크 기업, 교육 출판사 — AI 학습용 소프트웨어나 디지털 교과서를 만드는 회사들의 사업이 더욱 성장할 수 있어요.",
+      "glossary": [
+        {
+          "term": "에듀테크",
+          "meaning": "교육(Education)과 기술(Technology)을 합친 말로, IT 기술을 활용해 더 효과적으로 공부하도록 돕는 교육 시스템이에요."
+        },
+        {
+          "term": "맞춤형 학습",
+          "meaning": "모두에게 똑같은 내용만 가르치지 않고, 학생 개개인의 실력과 속도에 맞춰 공부 내용을 다르게 조정해 주는 방식이에요."
+        }
+      ],
+      "original_title": "AI 시대, 에듀테크 교육 - 시티뉴스",
+      "source": "시티뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uVjZjQm1jWlFPZ29Od3NWWUUtS0RuOHVUMGJNQ3Y5RThaNHJUVE1uU3ZBVk5zdkxsWGhqSHBFWHVmSGVV?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "한국 낮 시간에도 미국 주식을 산다! 하루 23시간 열리는 미국 시장",
+      "easy_title": "이제 밤새지 않아도 돼요! 낮에도 미국 주식을 사고팔 수 있어요",
       "summary_3lines": [
-        "미국 주식시장이 하루 24시간 중 무려 23시간 동안 문을 열기로 결정했어요.",
-        "이제 한국의 투자자들은 밤잠을 줄이지 않고도 대낮에 애플이나 테슬라 주식을 거래할 수 있어요.",
-        "7일부터 바뀌는 이 규칙 덕분에 미국 주식 거래가 24시간 편의점처럼 편리해졌어요."
+        "미국 주식 시장이 하루 중 무려 23시간 동안 열리도록 거래 시간이 길어져요.",
+        "이전에는 시차 때문에 밤이나 새벽에만 미국 주식을 거래할 수 있어 많은 사람들이 잠을 설치곤 했어요.",
+        "이제는 한국 시간으로 환한 낮에도 편리하게 미국 유명 회사 주식을 사고팔 수 있게 됐어요."
       ],
-      "why_important": "예전에는 미국과 한국의 낮밤이 반대여서 미국 회사 주식을 사려면 새벽에 졸린 눈을 비비고 일어나야 했어요. 하지만 이제는 동네 24시간 편의점에 가듯 언제든 전 세계 기업 주식을 사고팔 수 있는 세상이 온 거예요.",
-      "affected_sectors": "국내 증권사(키움증권, 미래에셋증권 등) — 낮에도 미국 주식을 거래하는 사람들이 늘어나면서 증권사들의 수수료 수입이 늘어날 수 있어요.",
+      "why_important": "24시간 열려 있는 편의점처럼 시장이 계속 열려 있으면 내가 원하는 시간에 언제든지 거래할 수 있어요. 미국 회사에 투자하는 우리나라 투자자들이 건강을 해치지 않고도 편리하게 자산을 관리할 수 있게 된답니다.",
+      "affected_sectors": "증권사, 해외 투자자 — 주식을 사고파는 증권사 모바일 앱 이용률이 올라가고 증권사의 거래 수수료 수익도 늘어날 수 있어요.",
       "glossary": [
         {
-          "term": "주식",
-          "meaning": "회사를 만들 때 보탠 돈에 대한 '주인 증명서'예요. 회사가 돈을 잘 벌면 이 증명서의 가치도 쑥쑥 올라가요."
+          "term": "서학개미",
+          "meaning": "미국이나 유럽 같은 외국의 주식 시장에 직접 돈을 투자하는 우리나라 개인 투자자들을 친근하게 부르는 말이에요."
         },
         {
-          "term": "나스닥",
-          "meaning": "애플, 구글, 마이크로소프트처럼 주로 컴퓨터와 첨단 기술을 다루는 유명 기업들의 주식이 모여 거래되는 미국의 시장이에요."
+          "term": "증시(주식 시장)",
+          "meaning": "회사들이 발행한 주식(회사 지분 조각)을 사람들이 사고파는 거래 장소를 뜻해요."
         }
       ],
-      "original_title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
+      "original_title": "“서학개미 밤새울 필요 없네”…美증시, 내일부터 23시간 열린다 - 동아일보",
+      "source": "동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoOFJpYzdTVzhLU2pnRUc2SkhtQ2dfcDlKdlNsUHFBVmFmZjg2TFEyNWQxRlBwYWI4NzdNREJXd1VlcWl6a1FvcC1UUTZ5dGtCdlVlREhNNVhreWlFSlRLUVdxbGh1czRpRGZBbHE3eG9XT0lBYmfSAWZBVV95cUxNT3VhUWw2a0dMdlVwYXMxVm9sVUExR2NsZVNLMVgzaTNUYWZibWRmR3Fva0dZQnFkcXc1QTVZbGJwNEdSNkMwbHV6NnlRUjM0cTdEOXJ0TVRGNjNZYUYyN29zRndRbGc?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "\"거짓말로 돈을 벌었다고?\" 유명 금융회사, 사기 의혹에 주가 뚝!",
+      "easy_title": "가상화폐 비트코인 가격 뚝! 세계 경제에 위험 신호일까요?",
       "summary_3lines": [
-        "미국 주식시장에 상장된 '프리덤 홀딩'이라는 회사가 사기 혐의로 재판에 넘겨졌어요.",
-        "회사 돈과 주식을 투명하게 관리하지 않고 속였다는 의심을 받고 있어요.",
-        "이 소식이 알려지자 실망한 투자자들이 주식을 내다 팔면서 주식 가격이 하루 만에 25%나 뚝 떨어졌어요."
+        "대표적인 디지털 가상화폐인 비트코인의 가격이 갑자기 큰 폭으로 떨어졌어요.",
+        "가상화폐 가격이 빠르게 폭락하면 여기에 많은 돈을 투자했던 사람들이나 기업들이 피해를 입게 돼요.",
+        "전문가들은 이 위험이 일반 주식 시장이나 세계 경제 전체로 퍼질까 봐 주의 깊게 살펴보고 있어요."
       ],
-      "why_important": "친구들 사이에 한 번 거짓말을 하면 아무도 그 친구의 말을 믿어주지 않는 것처럼, 경제 시장에서도 '정직함과 신뢰'가 가장 중요해요. 회사가 정직하지 못하면 하루아침에 큰돈을 잃고 망할 수도 있다는 교훈을 보여줍니다.",
-      "affected_sectors": "해외 핀테크 및 증권 산업 — 금융 회사에 대한 규칙과 조사가 엄격해지고, 투자자들이 안전하고 투명한 대형 금융사로 돈을 옮길 수 있어요.",
+      "why_important": "도미노 블록 하나가 쓰러지면 옆에 있는 블록들까지 연달아 넘어지는 것과 같아요. 가상화폐 시장에서 시작된 불안함이 은행이나 일반 기업 등 세계 경제 전반으로 퍼지면 우리 부모님의 경제 활동에도 영향을 줄 수 있답니다.",
+      "affected_sectors": "가상자산 거래소, 금융 회사 — 가상화폐 관련 기업의 거래 수익이 줄어들고 투자자들의 투자 심리가 차갑게 식을 수 있어요.",
       "glossary": [
         {
-          "term": "급락",
-          "meaning": "물건 가격이나 주식 가격이 미끄럼틀을 타듯 갑자기 매우 빠른 속도로 뚝 떨어지는 것을 말해요."
+          "term": "가상화폐(가상자산)",
+          "meaning": "진짜 동전이나 지폐 형태는 없지만 컴퓨터 네트워크 안에서 돈처럼 가치를 갖고 거래되는 디지털 암호화폐예요."
         },
         {
-          "term": "제소",
-          "meaning": "어떤 사람이 잘못을 저질렀으니 법에 따라 벌을 주거나 해결해 달라고 법원에 재판을 신청하는 일이에요."
+          "term": "거품 붕괴",
+          "meaning": "실제 가치보다 가격이 너무 높게 올랐던 상품이나 주식의 가격이 갑자기 원래 수준으로 뚝 떨어지는 현상을 비유한 말이에요."
         }
       ],
-      "original_title": "美 프리덤 홀딩, 사기 혐의 제소에 25% 급락…40억달러 주식 논란 - 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWJWTWRHWGtUZ2VCSWFJS2NvS0JXenZLR2psY20wM2hreFVpOXNsUUlsMDk5MVJZeXRhVTFBbGQ3OE5sSnh2VVJNS2FLTHJhWWRZSkZSUmUxdkhuOWpESzFzTlNzNjBJTkJpajZOUzdlOUhiQnRqNGFqSUotb3hhRDduREY?oc=5"
+      "original_title": "비트코인 폭락, 글로벌 증시 거품 붕괴의 전조인가…가상자산發 전염 위험 경계 - ESG경제",
+      "source": "ESG경제",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sN0NFNTVDakJIbnlUZWk3SzJESldOUXNaSk5OdTNNQTRQZFJpdnJBczJXUHZ5ZXUwTlZidjRLejhmU05DMGRDRVJKZTNCMUoyZDNoNnpQTWVDM200eGRKa3lzeERiXzFBckhBTw?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "한국투자증권, 미국 주식 가격표를 훨씬 더 자세하게 보여준대요!",
+      "easy_title": "주식 시장이 조용해지자, 돈을 대신 굴려주는 회사들의 이익이 뚝 줄었어요",
       "summary_3lines": [
-        "한국투자증권이 미국 주식을 사는 사람들을 위해 시세 서비스를 크게 넓혔어요.",
-        "주식을 사고팔려는 사람들이 부르는 가격표(호가)를 최대 200개까지 훤히 볼 수 있게 해줬어요.",
-        "낮에 거래할 때도 사람들이 어떤 가격에 주문을 걸었는지 실시간으로 투명하게 확인할 수 있어요."
+        "최근 전 세계 주식 가격이 전반적으로 떨어지면서 주식 시장의 분위기가 가라앉았어요.",
+        "사람들의 돈을 모아 대신 주식에 투자해 주는 '자산운용사'들의 수익이 크게 줄어들었어요.",
+        "지난번보다 회사가 벌어들인 순이익이 15분의 1 수준으로 급격히 낮아졌다고 해요."
       ],
-      "why_important": "시장에서 물건을 살 때 판매자가 부르는 가격이 하나만 보이는 것보다, 주변의 여러 가게 가격표를 한눈에 다 볼 수 있다면 바가지를 쓰지 않고 가장 좋은 가격에 물건을 살 수 있는 것과 같아요.",
-      "affected_sectors": "한국투자증권 등 금융투자업계 — 미국 주식에 관심이 많은 투자 고객을 더 많이 모을 수 있는 좋은 기회가 돼요.",
+      "why_important": "저금통에 돈을 모았는데 시장 상황이 안 좋으면 이자가 적게 붙는 것과 비슷해요. 전문가들이 모인 자산운용사의 이익이 크게 줄었다는 것은 지금 전체적인 시장 경제가 그만큼 침체되어 있다는 뜻이에요.",
+      "affected_sectors": "자산운용사, 펀드 판매 은행 및 증권사 — 고객들의 투자금이 줄어들고 수수료 이익이 감소해 회사의 영업 실적이 낮아져요.",
       "glossary": [
         {
-          "term": "시세",
-          "meaning": "어떤 물건이나 주식이 시장에서 지금 이 순간에 얼마에 거래되고 있는지를 나타내는 현재 가격이에요."
+          "term": "자산운용사",
+          "meaning": "많은 사람이나 기관에서 돈을 모아 주식, 채권, 부동산 등에 대신 투자해 주고 수익을 나눠주는 금융 전문 회사예요."
         },
         {
-          "term": "호가",
-          "meaning": "\"이 주식을 얼마에 살게요!\" 또는 \"얼마에 팔게요!\"라고 투자자들이 부르는 희망 가격이에요."
+          "term": "순이익",
+          "meaning": "회사가 번 전체 돈(매출)에서 재료비, 직원 월급, 세금 등 모든 비용을 다 빼고 진짜로 손에 쥔 알짜배기 이익을 말해요."
         }
       ],
-      "original_title": "한국투자증권, 美 주식 시세 서비스 전면 확대 - 한국경제",
-      "source": "한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VVG1rSWtGVm1ZdGwwNkdVZ0hTYXEtOU1TenJkTTlHTVVFWjk5NHRCYi1WaWQ3NWFaWlVRS0VyVGlOUnFxRFRSdDNCcHpSa0VkQWR0Q0gwTjEzUQ?oc=5"
+      "original_title": "주식 약세에…자산운용사 순익 전분기 대비 15분의 1로 급감 - 한겨레",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zUlBwQ2NIeURVYlVObmkzLW54Q3RHLWZnLWV6N1N5X2twVTAwalRvcXpObllHNlUtYUlfZEYxV3dQQjlNY1lFTzdIdFIyNWpSRkhCLXcxcGtpVkpxMjBmLTh0V0h3Q1E?oc=5"
     }
   ]
 }
