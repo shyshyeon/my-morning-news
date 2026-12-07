@@ -1,149 +1,149 @@
 {
-  "updated_at": "2026년 12월 07일 06:59",
+  "updated_at": "2026년 12월 08일 06:54",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "영국 왕이 빅테크 회사를 불러 모았어요! \"AI, 안전하게 만들자!\"",
+      "easy_title": "AI 메모리 반도체, 이제 더 많은 거대 IT 기업들이 사간대요!",
       "summary_3lines": [
-        "영국 찰스 3세 왕이 유명한 인공지능(AI) 기술 기업 대표들을 한자리에 모았어요.",
-        "AI가 점점 똑똑해지는 만큼 사람에게 피해를 주지 않도록 안전하게 개발하자고 강조했어요.",
-        "사람들에게 도움을 주면서도 나쁜 곳에 쓰이지 않게 전 세계가 함께 규칙을 만들기로 했어요."
+        "인공지능을 만드는 데 꼭 필요한 특수 메모리 반도체(HBM)의 손님이 더 많아졌어요.",
+        "기존에는 '엔비디아'라는 회사에 주로 팔았지만, 이제는 구글이나 마이크로소프트 같은 거대 IT 기업들도 직접 사기 시작했어요.",
+        "덕분에 우리나라 대표 반도체 기업인 삼성전자와 SK하이닉스에게 새로운 기회가 열리고 있어요."
       ],
-      "why_important": "AI는 우리 삶을 아주 편리하게 해주지만, 거짓 정보를 만들어내거나 나쁜 일에 악용될 위험도 있어요. 학교에서 안전 규칙을 정해 다 같이 지키는 것처럼, 인공지능도 모두가 안심하고 쓸 수 있는 안전장치가 꼭 필요하답니다.",
-      "affected_sectors": "빅테크 기업(구글, 마이크로소프트, 메타 등) — AI 제품을 출시하기 전에 기술 안전 검사와 윤리적 평가 기준을 더 강화해야 해요.",
+      "why_important": "AI 기술이 발전하려면 아주 똑똑하고 빠른 반도체 부품이 필수적이에요. 우리나라 기업들이 만든 반도체를 전 세계 거대 기업들이 서로 사려고 하면서 우리나라 경제도 함께 힘을 얻을 수 있어요.",
+      "affected_sectors": "삼성전자, SK하이닉스 — 거대 IT 기업들의 반도체 주문이 늘어나면 매출과 실적이 크게 올라갈 수 있어요.",
       "glossary": [
+        {
+          "term": "HBM",
+          "meaning": "데이터를 한꺼번에 아주 빠르게 보내주는 슈퍼 프리미엄 메모리 반도체예요."
+        },
         {
           "term": "빅테크",
-          "meaning": "전 세계 정보기술(IT) 시장을 이끌어가는 엄청나게 큰 대표 IT 기업들을 뜻해요."
-        },
-        {
-          "term": "책임 있는 AI",
-          "meaning": "사람에게 해를 주지 않고 올바르고 공정하게 작동하도록 윤리적으로 만드는 인공지능 기술이에요."
+          "meaning": "구글, 마이크로소프트처럼 세상에 엄청나게 큰 영향을 미치는 대표 거대 IT 기업들을 말해요."
         }
       ],
-      "original_title": "찰스 3세, 빅테크 불러모아 '책임 있는 AI 개발' 강조 - 연합뉴스 한민족센터",
-      "source": "연합뉴스 한민족센터",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UQ2Y4TDRpeTdRYW9kMlZGdTFIZ2FYMTZ2WkJNc1hBbkUyQ0Q0NkRSYzdrNUZvRkoyc0VtdUVHbDZCVWpBUHZqd0t3XzA5Q0pmdTJ2dEZFemsyNk5SRDF3WXdvbGdaUldiSjM0M0s3TGpVQXNJ?oc=5"
+      "original_title": "HBM 큰손 '엔비디아'서 '빅테크'로…삼전닉스에 새 기회 - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtS2pQVlJ6WVR4VWtURHFYbGtvc3l2NWdNc2dIeUxaR3l1bTNpalVqMFhYLWpxelBsQ3daMkUzWUVVbjNBRC0zelptMS1wVkh3d1hNaGQ2bERXYTZIcVlNVExaUDFaSVJNczBjSdIBckFVX3lxTE81eG1qQmFVNy1GWnc1dV9pSXZDZ3Bramp2R3g5TDBmR1NFR0VoekRqM3JHVm95VktyZ1huREJlM3FsSVcycWxoSW5McGhMS1FYUnNaZzMwaS1jX1g3d3o1YVZxWTE2VU5UbUFIVDJ1SnJ6QQ?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "SK하이닉스, 미국 큰 회사들과 손잡고 'AI 전용 초고속 반도체' 만들어요!",
+      "easy_title": "스마트폰 용돈 모으기, 이제 AI 로봇이 대신해 줘요!",
       "summary_3lines": [
-        "한국 반도체 회사 SK하이닉스가 미국의 대표 IT 기업들과 기술 힘을 합치기로 했어요.",
-        "AI가 빠르게 생각하려면 데이터를 순식간에 전달하는 특수 메모리 반도체가 필수예요.",
-        "세계 최고 수준의 기술들을 합쳐 더 똑똑하고 빠른 AI 반도체를 함께 개발할 예정이에요."
+        "스마트폰 앱에서 매일 출석 도장을 찍어 포인트나 용돈을 모으는 걸 '앱테크'라고 불러요.",
+        "최근에는 사람이 일일이 누르지 않아도 AI가 알아서 포인트를 모아주는 '봇테크' 기술이 등장했어요.",
+        "AI 덕분에 시간과 노력을 들이지 않고도 똑똑하게 소소한 이득을 챙길 수 있게 된 거예요."
       ],
-      "why_important": "AI가 인간처럼 깊게 생각하고 빠르게 대답하려면 컴퓨터의 뇌에 해당하는 메모리 반도체가 아주 성능이 좋아야 해요. 우리나라 기업이 이 분야에서 세계 최고 기술을 유지하면 우리나라 경제 전체가 더욱 튼튼해져요.",
-      "affected_sectors": "SK하이닉스, 삼성전자 — AI 서비스용 초고속 메모리(HBM) 주문이 늘어나 반도체 수출이 크게 증가할 수 있어요.",
+      "why_important": "AI가 내 심부름꾼처럼 일상 속 번거로운 일들을 알아서 처리해 주는 시대가 오고 있어요. 앞으로는 우리가 귀찮아하던 생활 속 작은 일들을 AI가 더 많이 맡아 하게 될 거예요.",
+      "affected_sectors": "모바일 앱 및 소프트웨어 개발사 — AI 로봇 기술을 활용해 사용자가 더 편리하게 쓸 수 있는 앱 서비스를 빠르게 늘릴 수 있어요.",
       "glossary": [
         {
-          "term": "메모리 반도체",
-          "meaning": "컴퓨터나 스마트폰에서 데이터와 정보들을 기억하고 저장해 두는 핵심 부품이에요."
+          "term": "앱테크",
+          "meaning": "스마트폰 애플리케이션(앱)을 이용해 퀴즈를 풀거나 걷기 등을 해서 용돈이나 포인트를 버는 일이에요."
         },
         {
-          "term": "공동개발",
-          "meaning": "여러 회사나 연구팀이 기술과 아이디어를 서로 모아서 하나의 뛰어난 새 제품을 함께 만드는 것이에요."
+          "term": "봇테크",
+          "meaning": "자동으로 움직이는 프로그램(봇)과 AI를 활용해 알아서 포인트나 혜택을 챙기는 기술이에요."
         }
       ],
-      "original_title": "SK하이닉스, 美 빅테크와 AI 메모리 공동개발 강화 - 매일일보",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrLVZUdUtBZGFENlVaZXFKNHVCaTRZM0ItNU5fSks1a1JqQ2Jxem9kSG41MnNWdjFTMGYwWmRnQWhxMi1ZbUhuUXlHa0dEYUZSNm5LVG14QlRHa3d5YVhMRmp4c0g?oc=5"
+      "original_title": "출석 도장 찍던 ‘앱테크’는 옛말… 이젠 AI가 대신 모으는 ‘봇테크’ - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXJYSVo0WWxzWktkUGhvd1prR1RCcFFLWlVuVmFpZE5BemZSVXlSa2JTWEFnTVE2VFBUSVZrQkRjQzI0azhWY0ZaQUdFX3FtVFBVeTlxQzg0WlJ1OXhIMlBkdkpIa1hNazQ5QkNGZmdRaHpaUUp0b01uX21qbHZteFN4RQ?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "교실로 들어온 AI 선생님! 나에게 꼭 맞는 맞춤형 공부를 해요",
+      "easy_title": "AI 기술, 무섭게 발전하지 않도록 전 세계 나라들이 모여 조사해요!",
       "summary_3lines": [
-        "요즘 학교와 교육 현장에서 인공지능을 활용한 '에듀테크' 공부법이 크게 퍼지고 있어요.",
-        "AI가 학생마다 잘하는 과목과 부족한 문제 타입을 분석해서 딱 맞는 문제와 설명을 추천해 줘요.",
-        "모두가 똑같은 책으로 배우는 대신, 각자의 눈높이에 맞춰 더 쉽고 재미있게 공부할 수 있어요."
+        "AI 기술이 너무 빠르게 발전하면서 가짜 뉴스나 사생활 침해 같은 위험도 커지고 있어요.",
+        "그래서 전 세계 여러 나라의 국회의원들이 모여 거대 IT 기업들을 불러 청문회를 열었어요.",
+        "기업들이 돈만 벌려고 하지 않고 인류에게 안전하고 올바른 AI를 만들어야 한다고 강조했어요."
       ],
-      "why_important": "친구들마다 잘하는 운동이 다 다른 것처럼 공부 속도와 좋아하는 방식도 다 달라요. AI 선생님이 생기면 나만을 위한 개인 과외 선생님처럼 부족한 부분을 쏙쏙 짚어주어 공부에 자신감이 생기게 도와줘요.",
-      "affected_sectors": "에듀테크 기업, 교육 출판사 — AI 학습용 소프트웨어나 디지털 교과서를 만드는 회사들의 사업이 더욱 성장할 수 있어요.",
+      "why_important": "강력한 AI 기술을 가진 기업들이 멋대로 기술을 사용하면 나쁜 일에 악용될 수 있어요. 학급 규칙을 정해서 모두가 안전하게 지내는 것처럼, 전 세계가 규칙을 만들어 안전한 AI를 이용할 수 있게 도와줘요.",
+      "affected_sectors": "글로벌 IT 빅테크 기업(구글, 메타 등) — 안전 규칙을 지키기 위해 AI를 개발할 때 보안과 윤리에 더 많은 주의와 비용을 기울여야 해요.",
       "glossary": [
         {
-          "term": "에듀테크",
-          "meaning": "교육(Education)과 기술(Technology)을 합친 말로, IT 기술을 활용해 더 효과적으로 공부하도록 돕는 교육 시스템이에요."
+          "term": "청문회",
+          "meaning": "중요한 문제나 사건에 대해 잘 아는 사람이나 담당자를 불러 질문하고 진실을 확인하는 공식 모임이에요."
         },
         {
-          "term": "맞춤형 학습",
-          "meaning": "모두에게 똑같은 내용만 가르치지 않고, 학생 개개인의 실력과 속도에 맞춰 공부 내용을 다르게 조정해 주는 방식이에요."
+          "term": "빅테크",
+          "meaning": "세계적으로 영향력이 매우 큰 대형 정보기술(IT) 기업을 뜻해요."
         }
       ],
-      "original_title": "AI 시대, 에듀테크 교육 - 시티뉴스",
-      "source": "시티뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9uVjZjQm1jWlFPZ29Od3NWWUUtS0RuOHVUMGJNQ3Y5RThaNHJUVE1uU3ZBVk5zdkxsWGhqSHBFWHVmSGVV?oc=5"
+      "original_title": "“인류의 미래, 빅테크에만 맡길 수 없다”…AI 국제 공동청문회 개최 - 한겨레",
+      "source": "한겨레",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtY1puQjZNdFdoUmtOTmVJcXQzT1lHcHFCQWZNS241WTQyRkkwTC1KM3dWVXlRRUY1aEFMd0FBYTlzU3ZPOS0wcXMzdlpBT1g1OEtZMXE5aFpPcFotX3FVYlJoRllkbnVuUllVTnhTeTZ6R0Y2?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "이제 밤새지 않아도 돼요! 낮에도 미국 주식을 사고팔 수 있어요",
+      "easy_title": "이제 낮에도 미국 주식을 언제든지 사거나 팔 수 있어요!",
       "summary_3lines": [
-        "미국 주식 시장이 하루 중 무려 23시간 동안 열리도록 거래 시간이 길어져요.",
-        "이전에는 시차 때문에 밤이나 새벽에만 미국 주식을 거래할 수 있어 많은 사람들이 잠을 설치곤 했어요.",
-        "이제는 한국 시간으로 환한 낮에도 편리하게 미국 유명 회사 주식을 사고팔 수 있게 됐어요."
+        "원래 미국 주식 시장은 우리나라 시간으로 밤이나 새벽에만 문을 열었어요.",
+        "하지만 이제 하루 23시간 동안 거래할 수 있게 되어, 우리나라 낮 시간에도 미국 주식을 거래할 수 있어요.",
+        "미국 주식에 투자하는 한국 투자자들이 밤잠을 설치지 않고도 편하게 투자할 수 있게 된 거예요."
       ],
-      "why_important": "24시간 열려 있는 편의점처럼 시장이 계속 열려 있으면 내가 원하는 시간에 언제든지 거래할 수 있어요. 미국 회사에 투자하는 우리나라 투자자들이 건강을 해치지 않고도 편리하게 자산을 관리할 수 있게 된답니다.",
-      "affected_sectors": "증권사, 해외 투자자 — 주식을 사고파는 증권사 모바일 앱 이용률이 올라가고 증권사의 거래 수수료 수익도 늘어날 수 있어요.",
+      "why_important": "지구 반대편의 주식 시장이 24시간 가까이 항상 열려 있게 되면서 전 세계 돈의 흐름이 더욱 빠르고 자유로워졌어요. 언제든 주식 가격 변화에 대응할 수 있지만, 그만큼 주가 변동에 더 신경 써야 해요.",
+      "affected_sectors": "증권사 및 해외 투자 관련 앱 — 한낮에도 미국 주식 거래량이 늘어나면서 증권사들의 수수료 수입이 늘어날 수 있어요.",
       "glossary": [
         {
-          "term": "서학개미",
-          "meaning": "미국이나 유럽 같은 외국의 주식 시장에 직접 돈을 투자하는 우리나라 개인 투자자들을 친근하게 부르는 말이에요."
+          "term": "주식",
+          "meaning": "회사를 만드는데 필요한 돈을 보태준 대가로 받는 증서로, 회사가 잘되면 가치가 올라가요."
         },
         {
-          "term": "증시(주식 시장)",
-          "meaning": "회사들이 발행한 주식(회사 지분 조각)을 사람들이 사고파는 거래 장소를 뜻해요."
+          "term": "증시",
+          "meaning": "'주식 시장'의 줄임말로, 주식을 사고파는 장소를 말해요."
         }
       ],
-      "original_title": "“서학개미 밤새울 필요 없네”…美증시, 내일부터 23시간 열린다 - 동아일보",
-      "source": "동아일보",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoOFJpYzdTVzhLU2pnRUc2SkhtQ2dfcDlKdlNsUHFBVmFmZjg2TFEyNWQxRlBwYWI4NzdNREJXd1VlcWl6a1FvcC1UUTZ5dGtCdlVlREhNNVhreWlFSlRLUVdxbGh1czRpRGZBbHE3eG9XT0lBYmfSAWZBVV95cUxNT3VhUWw2a0dMdlVwYXMxVm9sVUExR2NsZVNLMVgzaTNUYWZibWRmR3Fva0dZQnFkcXc1QTVZbGJwNEdSNkMwbHV6NnlRUjM0cTdEOXJ0TVRGNjNZYUYyN29zRndRbGc?oc=5"
+      "original_title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
+      "source": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxPczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "가상화폐 비트코인 가격 뚝! 세계 경제에 위험 신호일까요?",
+      "easy_title": "주식 시장이 시무룩해지자 자산운용 회사들의 벌이가 크게 줄었어요",
       "summary_3lines": [
-        "대표적인 디지털 가상화폐인 비트코인의 가격이 갑자기 큰 폭으로 떨어졌어요.",
-        "가상화폐 가격이 빠르게 폭락하면 여기에 많은 돈을 투자했던 사람들이나 기업들이 피해를 입게 돼요.",
-        "전문가들은 이 위험이 일반 주식 시장이나 세계 경제 전체로 퍼질까 봐 주의 깊게 살펴보고 있어요."
+        "많은 사람들의 돈을 모아 대신 투자해 주는 자산운용사라는 회사들이 있어요.",
+        "최근 주식 시장의 기운이 없어지고 거래가 줄어들면서 자산운용사들이 버는 돈이 크게 줄어들었어요.",
+        "작년에는 엄청나게 돈을 많이 벌었지만, 최근에는 수익이 예전의 15분의 1 수준으로 줄어들었대요."
       ],
-      "why_important": "도미노 블록 하나가 쓰러지면 옆에 있는 블록들까지 연달아 넘어지는 것과 같아요. 가상화폐 시장에서 시작된 불안함이 은행이나 일반 기업 등 세계 경제 전반으로 퍼지면 우리 부모님의 경제 활동에도 영향을 줄 수 있답니다.",
-      "affected_sectors": "가상자산 거래소, 금융 회사 — 가상화폐 관련 기업의 거래 수익이 줄어들고 투자자들의 투자 심리가 차갑게 식을 수 있어요.",
-      "glossary": [
-        {
-          "term": "가상화폐(가상자산)",
-          "meaning": "진짜 동전이나 지폐 형태는 없지만 컴퓨터 네트워크 안에서 돈처럼 가치를 갖고 거래되는 디지털 암호화폐예요."
-        },
-        {
-          "term": "거품 붕괴",
-          "meaning": "실제 가치보다 가격이 너무 높게 올랐던 상품이나 주식의 가격이 갑자기 원래 수준으로 뚝 떨어지는 현상을 비유한 말이에요."
-        }
-      ],
-      "original_title": "비트코인 폭락, 글로벌 증시 거품 붕괴의 전조인가…가상자산發 전염 위험 경계 - ESG경제",
-      "source": "ESG경제",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sN0NFNTVDakJIbnlUZWk3SzJESldOUXNaSk5OdTNNQTRQZFJpdnJBczJXUHZ5ZXUwTlZidjRLejhmU05DMGRDRVJKZTNCMUoyZDNoNnpQTWVDM200eGRKa3lzeERiXzFBckhBTw?oc=5"
-    },
-    {
-      "category": "경제·증시",
-      "easy_title": "주식 시장이 조용해지자, 돈을 대신 굴려주는 회사들의 이익이 뚝 줄었어요",
-      "summary_3lines": [
-        "최근 전 세계 주식 가격이 전반적으로 떨어지면서 주식 시장의 분위기가 가라앉았어요.",
-        "사람들의 돈을 모아 대신 주식에 투자해 주는 '자산운용사'들의 수익이 크게 줄어들었어요.",
-        "지난번보다 회사가 벌어들인 순이익이 15분의 1 수준으로 급격히 낮아졌다고 해요."
-      ],
-      "why_important": "저금통에 돈을 모았는데 시장 상황이 안 좋으면 이자가 적게 붙는 것과 비슷해요. 전문가들이 모인 자산운용사의 이익이 크게 줄었다는 것은 지금 전체적인 시장 경제가 그만큼 침체되어 있다는 뜻이에요.",
-      "affected_sectors": "자산운용사, 펀드 판매 은행 및 증권사 — 고객들의 투자금이 줄어들고 수수료 이익이 감소해 회사의 영업 실적이 낮아져요.",
+      "why_important": "주식 시장의 분위기가 좋고 나쁨에 따라 관련 금융 회사들의 성적도 천차만별로 달라져요. 시장이 침체되면 투자자들도 신중해지고 금융 산업 전체의 기운이 약해질 수 있어요.",
+      "affected_sectors": "자산운용사 및 금융투자업계 — 투자 상품을 새로 내놓아도 손님이 줄어 실적이 나빠질 수 있어요.",
       "glossary": [
         {
           "term": "자산운용사",
-          "meaning": "많은 사람이나 기관에서 돈을 모아 주식, 채권, 부동산 등에 대신 투자해 주고 수익을 나눠주는 금융 전문 회사예요."
+          "meaning": "여러 사람이나 기업의 돈을 모아서 주식이나 채권 등에 대신 투자해 주는 전문가 회사예요."
         },
         {
           "term": "순이익",
-          "meaning": "회사가 번 전체 돈(매출)에서 재료비, 직원 월급, 세금 등 모든 비용을 다 빼고 진짜로 손에 쥔 알짜배기 이익을 말해요."
+          "meaning": "벌어들인 전체 돈에서 들어간 비용을 모두 빼고 진짜로 남은 순수한 이익을 뜻해요."
         }
       ],
-      "original_title": "주식 약세에…자산운용사 순익 전분기 대비 15분의 1로 급감 - 한겨레",
+      "original_title": "주식 약세에…자산운용사 순익 역대 최대 찍고 ‘15분의 1’로 뚝 - 한겨레",
       "source": "한겨레",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zUlBwQ2NIeURVYlVObmkzLW54Q3RHLWZnLWV6N1N5X2twVTAwalRvcXpObllHNlUtYUlfZEYxV3dQQjlNY1lFTzdIdFIyNWpSRkhCLXcxcGtpVkpxMjBmLTh0V0h3Q1E?oc=5"
+    },
+    {
+      "category": "경제·증시",
+      "easy_title": "인기 폭발하던 AI 주식들의 가격이 조금 떨어졌어요",
+      "summary_3lines": [
+        "그동안 너무 빠르게 가격이 올랐던 미국 AI 관련 기업들의 주식이 갑자기 떨어졌어요.",
+        "투자자들이 비싸진 AI 주식을 팔아 현금을 챙기려 하면서 대표적인 주식 시장 지수들이 일제히 내렸어요.",
+        "전문가들은 AI 기술에 대한 기대감과 가격 부담 사이에서 주가가 요동치고 있다고 분석했어요."
+      ],
+      "why_important": "주식 가격은 매일 오르기만 할 수 없고 오르락내리락해요. 아무리 인기가 많은 기술이라도 주가가 너무 많이 오르면 잠깐 쉬어가거나 조정받는 시기가 찾아온다는 점을 배울 수 있어요.",
+      "affected_sectors": "글로벌 IT 기업 및 증권 시장 — AI 관련 대표 기업들의 주가가 떨어지면 전체 주식 시장 투자 심리가 차가워질 수 있어요.",
+      "glossary": [
+        {
+          "term": "매도세",
+          "meaning": "주식을 팔려는 사람이 사려는 사람보다 더 많은 흐름이나 분위기를 뜻해요."
+        },
+        {
+          "term": "나스닥",
+          "meaning": "미국의 대표적인 주식 시장으로, 주로 첨단 기술이나 IT 기업들의 주식이 거래돼요."
+        }
+      ],
+      "original_title": "[N2 모닝 경제 브리핑-12월 8일] 美 증시, AI주 매도세에 3대 지수 동반 하락…나스닥 1.49%↓ - 뉴스투데이",
+      "source": "뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3N4a1hJTThIMHN4b2M1aFc5VTNKS2hfaVlPN2pfSHZzcHNucG1Uci1BUmlGVWFkSVlLeXV1LUR4QmtzY003TDBDcTJqeVNQelJrd2ZhejBqYW5jMVE?oc=5"
     }
   ]
 }
