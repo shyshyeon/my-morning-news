@@ -1,72 +1,76 @@
 {
-  "updated_at": "2026년 12월 09일 06:53",
+  "updated_at": "2026년 12월 10일 07:04",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "AI 두뇌에 필요한 '초고속 메모리', 한국 기업들이 다 만들어요!",
+      "easy_title": "유럽이 나섰다! 큰 공룡 IT 기업들의 '골목상권 독점' 막기",
       "summary_3lines": [
-        "구글, 애플 같은 세계적인 대기업들이 인공지능(AI)을 돌리기 위해 고성능 메모리 반도체를 대량으로 주문하고 있어요.",
-        "특히 데이터를 빠르게 처리하는 특수 반도체인 'HBM'의 인기가 하늘을 찌르고 있어요.",
-        "이 반도체를 전 세계에서 가장 잘 만드는 우리나라의 삼성전자와 SK하이닉스가 큰 기대를 받고 있어요."
+        "유럽연합(EU)이 아마존과 마이크로소프트 같은 거대 IT 기업들의 클라우드 서비스 독점을 막기로 했어요.",
+        "소수의 거대 기업이 컴퓨터 저장 공간과 AI 서버 시장을 다 차지해 다른 작은 기업들이 크기 어려웠기 때문이에요.",
+        "앞으로는 더 다양한 회사들이 인공지능(AI) 인프라 시장에서 공정하게 경쟁할 수 있는 길이 열릴 것으로 보여요."
       ],
-      "why_important": "AI가 똑똑해질수록 사람의 뇌처럼 엄청난 기억을 순식간에 떠올려야 해요. 우리나라 기업들이 그 핵심 부품을 전 세계에 공급하고 있어서, 한국 IT 산업이 더 튼튼해지는 중요한 계기가 돼요.",
-      "affected_sectors": "삼성전자, SK하이닉스 — AI 두뇌 역할을 돕는 최신 고성능 메모리(HBM) 주문이 크게 늘어나 매출이 늘어날 수 있어요.",
+      "why_important": "마치 동네에 아주 큰 대형마트 하나만 있어서 작은 문방구나 슈퍼가 문을 닫아야 했던 것과 비슷해요. 거대 기업들이 컴퓨터 서버 시장을 독차지하지 못하게 막으면, 새롭고 재미있는 AI 아이디어를 가진 작은 벤처기업들도 마음껏 활약할 수 있답니다.",
+      "affected_sectors": "아마존, 마이크로소프트, 중소 클라우드 기업 — 대형 IT 공룡 기업들은 더 조심스럽게 사업해야 하고, 작은 클라우드 기업들은 성장할 기회를 얻게 돼요.",
       "glossary": [
         {
           "term": "빅테크",
-          "meaning": "구글, 마이크로소프트, 애플처럼 전 세계 IT 시장을 이끄는 거대한 IT 기업들을 말해요."
+          "meaning": "전 세계 사람들의 생활에 엄청난 영향력을 가진 아주 크고 힘이 센 정보기술(IT) 대기업들을 말해요."
         },
         {
-          "term": "HBM",
-          "meaning": "반도체를 아파트처럼 위로 높게 쌓아서, 데이터를 엄청나게 빠른 속도로 주고받게 만든 초고속 메모리예요."
+          "term": "클라우드",
+          "meaning": "내 컴퓨터나 스마트폰이 아니라, 인터넷에 연결된 거대한 컴퓨터 창고에 사진이나 프로그램을 보관해 두고 언제든 꺼내 쓰는 기술이에요."
+        },
+        {
+          "term": "독점",
+          "meaning": "물건이나 서비스를 파는 곳이 한두 군데밖에 없어서 손님들이 선택할 수 없는 상태를 뜻해요."
         }
       ],
-      "original_title": "빅테크도 'HBM 큰손'… 삼전닉스 미소 - 머니투데이",
-      "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaURkNjliV3VMeXFTNzU5MWdsWG44akdHVlFSaE02VjBCbTVCcVBXTmh2Rmc5bkFsbTZUeGg1Y3hmajNhNGlMRnFoME9DWTV0UjFvOEtGWmJRSTNzRmxTVHB2YUpkb0NsQUVIdtIBckFVX3lxTE4tSERudlQ2bjVfekJvOTBsNnZjQ0c4ZzI5dWtrckFyblFMSEVKemsyUkcxdWN6UVFzS1VzUzVLcmdZREJOZDV3dlZBTmJjZGhTRHN6RFlrY0dicDJXb1hRcjdIYjBGRF9QVEQ0STNZeTQ4Zw?oc=5"
+      "original_title": "EU, 아마존·MS 클라우드에 빅테크 독점 규제 적용…AI 인프라 시장 경쟁구조 바뀌나 - 인공지능신문",
+      "source": "인공지능신문",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BWmozTmE5cFRPOVVSX1VxNTJneGtyd1lKQ2lZN2VabHBCSjdHVW1mQTBsVVhoNXdWOTQwVHcxTmlYQnRraG9mNHNEbk5iYzhWTU1rZkFPUmh1SFlTVWJ2eEFVeGZlUGM?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "가상 세계에서 먼저 공부하고 현실로 나온 똑똑한 배달 로봇!",
+      "easy_title": "초고속 AI 두뇌 'HBM', 이제 더 많은 대기업이 줄 서서 사요!",
       "summary_3lines": [
-        "컴퓨터 속 가상 창고에서 먼저 움직임을 연습한 AI 로봇 기술이 개발되고 있어요.",
-        "실제 창고에서 로봇이 부딪히거나 넘어지지 않도록 가상 공간에서 수만 번 훈련을 시킨 거래요.",
-        "이 기술이 완성되면 여러 대의 로봇이 서로 부딪치지 않고 택배 상자를 척척 옮기게 돼요."
+        "AI 두뇌에 꼭 필요한 초고속 메모리 반도체(HBM)를 사려는 큰손 손님이 엔비디아 한 곳에서 구글·메타 등 여러 빅테크 기업으로 늘어났어요.",
+        "이들 기업이 스스로 똑똑한 AI 칩을 직접 만들기로 하면서 고성능 메모리가 더 많이 필요해졌기 때문이에요.",
+        "우리나라 대표 반도체 기업인 삼성전자와 SK하이닉스에게 반도체를 팔 수 있는 아주 큰 새 기회가 열렸어요."
       ],
-      "why_important": "게임 속 세상 같은 가상 현실에서 로봇을 미리 훈련시키면 다치거나 망가질 걱정 없이 순식간에 똑똑한 로봇을 만들 수 있어요. 앞으로 사람이 하기 힘든 위험하고 무거운 일들을 로봇이 안전하게 대신해 줄 거예요.",
-      "affected_sectors": "로봇 및 물류 자동화 기업 — 창고에서 짐을 나르는 무인 배송 로봇 시장이 더욱 빠르게 성장할 수 있어요.",
+      "why_important": "맛있는 빵을 만드는 제과점이 예전에는 한 유명 식당에만 빵을 납품했는데, 이제는 여러 유명 식당들이 서로 빵을 달라고 줄을 서는 것과 같아요. 우리나라 반도체 기업들이 세계 곳곳의 거대 IT 기업들에게 반도체를 더 많이 팔아 경제에 큰 힘이 될 수 있어요.",
+      "affected_sectors": "삼성전자, SK하이닉스 — AI 반도체에 들어가는 특수 메모리를 사겠다는 고객이 다양해져 매출과 이익이 늘어날 수 있어요.",
       "glossary": [
         {
-          "term": "가상공간(디지털 트윈)",
-          "meaning": "컴퓨터 안에 현실 세상과 똑같은 환경을 쌍둥이처럼 만들어 놓은 가짜 세상을 말해요."
+          "term": "HBM(고대역폭 메모리)",
+          "meaning": "데이터가 지나가는 길을 아주 넓게 뚫어서, 엄청난 양의 정보를 눈 깜짝할 사이에 처리할 수 있도록 층층이 쌓아 올린 최신 메모리 반도체예요."
         },
         {
-          "term": "국책과제",
-          "meaning": "나라의 미래 기술 발전을 위해 정부가 돈을 지원하며 기업이나 연구소에 맡기는 중요한 연구 프로젝트예요."
+          "term": "엔비디아",
+          "meaning": "인공지능(AI)이 생각하고 계산하는 데 가장 널리 쓰이는 그래픽 처리 두뇌를 제일 잘 만드는 미국 회사예요."
         }
       ],
-      "original_title": "가상공간서 학습한 AI로 물류로봇 제어…모빌테크, 국책과제 수행 - 지디넷코리아",
-      "source": "지디넷코리아",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zYjY0bUFtZko2YWJjNjZ0cTBBT2I1RnkyZFk4a2RVOTdNaG41dlhoajE3djlFT0hIZFBkbllHQ0gzWVVzWlNXblZxYThEOXV3WWtrdWxB?oc=5"
+      "original_title": "HBM 큰손 '엔비디아'서 '빅테크'로…삼전닉스에 새 기회 - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtS2pQVlJ6WVR4VWtURHFYbGtvc3l2NWdNc2dIeUxaR3l1bTNpalVqMFhYLWpxelBsQ3daMkUzWUVVbjNBRC0zelptMS1wVkh3d1hNaGQ2bERXYTZIcVlNVExaUDFaSVJNczBjSdIBckFVX3lxTE81eG1qQmFVNy1GWnc1dV9pSXZDZ3Bramp2R3g5TDBmR1NFR0VoekRqM3JHVm95VktyZ1huREJlM3FsSVcycWxoSW5McGhMS1FYUnNaZzMwaS1jX1g3d3o1YVZxWTE2VU5UbUFIVDJ1SnJ6QQ?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "매일 누르던 출석 도장, 이제 AI 비서가 대신 눌러서 포인트 모아줘요!",
+      "easy_title": "손으로 출석 체크 끝! AI 로봇이 용돈 벌어주는 '봇테크' 시대",
       "summary_3lines": [
-        "스마트폰 앱에서 매일 출석 도장을 찍고 퀴즈를 풀어 포인트를 모으던 재테크가 진화했어요.",
-        "이제는 사람이 직접 누르지 않아도 AI 프로그램(로봇)이 알아서 포인트를 대신 챙겨주는 시대가 왔어요.",
-        "귀찮은 일은 로봇에게 맡기고 혜택만 챙기려는 사람들이 늘어나면서 새로운 유행이 되고 있어요."
+        "스마트폰 앱에서 매일 출석 도장을 찍고 퀴즈를 풀어 포인트를 모으던 '앱테크'가 진화하고 있어요.",
+        "이제는 인공지능(AI) 자동화 비서가 알아서 혜택을 챙겨주고 돈을 불려주는 '봇테크' 서비스가 인기를 끌고 있어요.",
+        "사람이 하루 종일 신경 쓰지 않아도 AI가 똑똑하게 생활 속 작은 금융 혜택들을 대신 모아줘요."
       ],
-      "why_important": "AI가 거창한 연구실에만 있는 것이 아니라, 우리 가족이 편의점 쿠폰을 모으고 간식비를 아끼는 매일의 일상 속 깊숙이 들어오고 있다는 것을 보여줘요.",
-      "affected_sectors": "앱 서비스 및 핀테크 기업 — 무단으로 혜택을 챙겨가는 봇 프로그램을 막거나, 반대로 AI를 활용한 새로운 마케팅 서비스를 개발해야 해요.",
+      "why_important": "매일 돼지저금통에 100원짜리 동전을 직접 주워 넣던 일을, 아주 부지런하고 똑똑한 로봇 비서가 알아서 척척 대신해 주는 것과 같아요. 우리가 공부하거나 잠을 자는 동안에도 AI가 우리 생활을 더 편리하고 풍족하게 돕는 시대로 가고 있어요.",
+      "affected_sectors": "핀테크 기업, 금융 앱 개발사 — 사용자가 손쉽게 포인트를 모으고 투자할 수 있도록 돕는 똑똑한 금융 소프트웨어 서비스가 크게 주목받아요.",
       "glossary": [
         {
           "term": "앱테크",
-          "meaning": "스마트폰 앱(App)과 재테크의 합성어로, 광고 보기나 걷기 미션을 통해 작은 포인트를 모으는 방법이에요."
+          "meaning": "스마트폰 앱(App)과 재테크의 합성어로, 광고 보기나 걷기 미션 등을 통해 스마트폰으로 소소하게 포인트를 모으는 방법이에요."
         },
         {
           "term": "봇(Bot)",
-          "meaning": "미리 정해둔 규칙에 따라 사람이 하던 작업을 컴퓨터가 저절로 대신 해주는 자동 프로그램을 말해요."
+          "meaning": "로봇(Robot)의 줄임말로, 사람이 하던 반복적인 컴퓨터 작업을 스스로 알아서 대신해 주는 똑똑한 소프트웨어 프로그램이에요."
         }
       ],
       "original_title": "출석 도장 찍던 ‘앱테크’는 옛말… 이젠 AI가 대신 모으는 ‘봇테크’ - 조선일보",
@@ -75,46 +79,46 @@
     },
     {
       "category": "경제·증시",
-      "easy_title": "한국 낮 시간에도 미국 주식을 살 수 있는 23시간 시장이 열렸어요!",
+      "easy_title": "졸린 눈 비비지 마세요! 한국 낮에도 열리는 미국 주식 시장",
       "summary_3lines": [
-        "미국 주식시장이 하루 24시간 중 무려 23시간 동안 문을 열어두기로 규칙을 바꿨어요.",
-        "덕분에 한국 투자자들은 시차 때문에 밤잠을 설치지 않고, 점심시간이나 낮에도 미국 주식을 사고팔 수 있어요.",
-        "전 세계 어디서든 언제든지 미국 회사의 주식을 거래할 수 있는 편리한 환경이 마련되었어요."
+        "미국 주식 시장이 하루 중 23시간 동안 거래할 수 있는 시스템을 도입했어요.",
+        "덕분에 한국 투자자들은 시차 때문에 밤늦게 자지 않고도 낮 시간에 편하게 미국 주식을 사고팔 수 있게 되었어요.",
+        "낮 거래가 시작되자마자 한국 사람들의 미국 주식 거래량이 3배 넘게 껑충 뛰었어요."
       ],
-      "why_important": "마치 동네 24시간 편의점처럼 세계 최대 금융 시장의 문이 하루 종일 열려 있는 셈이에요. 전 세계 돈의 흐름이 쉬지 않고 빠르게 돌아가면서 글로벌 경제가 더 촘촘하게 연결되고 있어요.",
-      "affected_sectors": "증권사 및 해외 주식 거래 플랫폼 — 낮 시간대 미국 주식 거래 수수료 수익이 늘어나고 전산 시스템 관리가 더 중요해져요.",
+      "why_important": "지구 반대편에 있는 놀이공원이 밤에만 열리다가, 이제는 하루 종일 문을 열어 언제든 탈 수 있게 된 것과 같아요. 세계에서 가장 큰 시장인 미국 증시와 우리나라가 24시간 가까이 직접 연결되면서 사람들의 투자 방식이 완전히 바뀌고 있어요.",
+      "affected_sectors": "증권사 — 낮에도 미국 주식을 거래하려는 손님이 크게 늘어나면서 거래 수수료를 받는 증권사들의 일과 수익이 늘어나요.",
       "glossary": [
         {
-          "term": "증시(주식시장)",
-          "meaning": "회사의 지분(주식)을 사고파는 시장으로, 대표적으로 미국의 뉴욕증권거래소가 있어요."
+          "term": "서학개미",
+          "meaning": "바다를 건너 미국이나 해외 주식 시장에 직접 투자하는 우리나라 개인 투자자들을 친근하게 부르는 별명이에요."
         },
         {
-          "term": "시차",
-          "meaning": "지구가 자전하면서 생기는 나라 간의 시간 차이로, 한국과 미국은 밤과 낮이 정반대예요."
+          "term": "거래량",
+          "meaning": "정해진 시간 동안 시장에서 주식을 사고판 총 수량이나 금액을 말해요."
         }
       ],
-      "original_title": "미국 증시 하루 23시간 거래 시작…한국에서도 한낮에 거래 가능해진다 - BBC",
-      "source": "BBC",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JN3FaQnlBSGVFR21LNXJ1NGxRZU9NUWUyeXZSQVFPeGFCVkFjUzR2ZV9aM19qcG9TWTRndFZOYzJ6RFZIZ2g1RlRuYzlVM1JSQlFjX0R4NXJnOWVxcGfSAWNBVV95cUxQczl5VXFpaWxGLWZJNldfNXFlVUpSN0hHMFJDa1ZzN3N3eFQ4R0RCZ0hDeVd3dVE2OUhyNnFWSVphaWlpdGtYVG5JODVyUXRrT2pWYzZtc3BUQ1REUldVcHpsMlU?oc=5"
+      "original_title": "美 증시 23시간 열리자 서학개미 낮 거래량 382%↑ - 경제타임스",
+      "source": "경제타임스",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUC1sLWkzZUhRc1RFNDRnb2JuZy1peW1vbE1NUDN2QW9nZ0NtVGN4Z3FRYTB4RHFTZ2t6M3lBdVotcDVQNHdjUmdWRGpDdUJzcDh5LTVBOF8?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "주식 가격이 뚝 떨어질 때를 대비한 금융계의 '비상 구급상자' 이야기",
+      "easy_title": "주가 뚝 떨어질 때 구하러 온다! 든든한 '증시 소방관' 펀드",
       "summary_3lines": [
-        "사람들이 두려움에 빠져 주식을 한꺼번에 팔면 주식시장 가격이 폭락할 수 있어요.",
-        "이럴 때 은행이나 증권사 같은 금융회사들이 돈을 모아 주식을 사들이는 '안전망'을 가동해요.",
-        "이 비상 자금은 시장이 패닉에 빠지지 않도록 마음을 안정시켜 주는 든든한 방패 역할을 해요."
+        "주식 시장의 주가가 갑자기 크게 떨어져 사람들이 겁을 먹을 때를 대비해 금융기관들이 돈을 모아두는 펀드가 있어요.",
+        "이 기금은 시장이 크게 흔들릴 때 주식을 사들여 가격이 너무 곤두박질치지 않도록 받쳐주는 역할을 해요.",
+        "사람들의 불안한 마음을 달래주고 주식 시장이 다시 안정을 되찾을 수 있도록 돕는 고마운 안전판이에요."
       ],
-      "why_important": "자전거를 탈 때 안전모와 무릎 보호대를 차는 것처럼, 국가 경제도 위기가 왔을 때 충격을 줄여줄 비상 안전망이 꼭 필요해요. 이런 장치가 있어야 사람들의 소중한 돈과 일자리가 흔들리지 않아요.",
-      "affected_sectors": "은행, 증권사 및 국내 상장기업 전반 — 갑작스러운 주가 급락을 막아 투자자들의 불안을 줄이고 금융 시장을 안정시켜요.",
+      "why_important": "불이 났을 때 달려와 불을 끄는 소방관처럼, 주식 시장에 큰 위기가 찾아왔을 때 출동하는 '금융 소방차' 역할을 해요. 주식 시장이 무너지면 일반 시민들의 경제도 힘들어지기 때문에, 이런 든든한 안전장치가 있어야 나라 경제가 튼튼하게 버틸 수 있어요.",
+      "affected_sectors": "금융권(은행, 증권사), 주식 시장 전체 — 공포에 질려 주식을 마구 팔아치우는 혼란을 막아주어 전체 주식 시장의 안정에 도움을 줘요.",
       "glossary": [
         {
-          "term": "증시안정기금",
-          "meaning": "주가가 너무 심하게 떨어져 나라 경제가 흔들릴 때, 주가를 지키기 위해 금융기관들이 모아둔 비상 자금이에요."
+          "term": "펀드",
+          "meaning": "여러 사람이 모은 돈을 전문가에게 맡겨서 주식이나 부동산 등에 대신 투자하게 한 뒤 이익을 나누는 투자 주머니예요."
         },
         {
           "term": "급락",
-          "meaning": "물건의 가격이나 주식의 값이 순식간에 아주 큰 폭으로 뚝 떨어지는 것을 말해요."
+          "meaning": "주식이나 물건의 가격이 아주 짧은 시간 동안 큰 폭으로 갑자기 뚝 떨어지는 것을 말해요."
         }
       ],
       "original_title": "[신문은 선생님] [생활 속 경제] 주식시장 급락할 때 쓰려 금융기관이 모은 돈… 주가 하락 공포 잠재운대요 - 조선일보",
@@ -123,27 +127,27 @@
     },
     {
       "category": "경제·증시",
-      "easy_title": "\"주식 올라갈 것 같아!\" 주식 살 준비를 마친 돈이 92조 원이나 쌓였어요",
+      "easy_title": "주식은 올랐는데 손해라고? 달러 환율이 떨어져 생긴 일!",
       "summary_3lines": [
-        "주식을 사기 위해 증권사 계좌에 임시로 넣어둔 대기 자금이 92조 원을 넘어섰어요.",
-        "앞으로 주가가 오를 것으로 기대하고 좋은 기회가 오면 바로 주식을 사려고 기다리는 돈이에요.",
-        "시장에 투자할 수 있는 돈이 많아졌다는 것은 투자자들의 기대감이 다시 커지고 있다는 뜻이에요."
+        "미국 주식을 열심히 산 한국 투자자들이 원화와 달러의 가치 차이(환율) 때문에 예상치 못한 손해를 보고 있어요.",
+        "미국 주식 가격 자체는 올랐더라도, 달러의 가치가 떨어지면 한국 돈으로 바꿨을 때 돈이 줄어들기 때문이에요.",
+        "해외 주식을 살 때는 주식 가격뿐만 아니라 나라 사이의 돈 가치인 '환율'도 함께 꼼꼼히 따져봐야 해요."
       ],
-      "why_important": "장난감을 사려고 주머니에 동전을 두둑이 챙겨둔 아이들이 많아진 것과 같아요. 시장에 언제든 투입될 수 있는 돈이 많다는 것은 경제 활동이 다시 활기를 띨 수 있는 좋은 신호예요.",
-      "affected_sectors": "증권사 및 주요 주식 종목 — 주식을 사려는 대기 자금이 유입되면 주식 시장 전체의 거래가 활발해질 수 있어요.",
+      "why_important": "미국 놀이공원에서 10달러짜리 인형을 샀는데, 한국 돈으로 바꿀 때 1달러의 가치가 1,400원에서 1,200원으로 떨어지면 내 자산 가치도 함께 줄어드는 마법 같은 일이에요. 외국과 거래할 때는 물건값뿐 아니라 돈과 돈 사이의 교환 비율도 내 지갑에 큰 영향을 준다는 것을 보여줘요.",
+      "affected_sectors": "해외 주식 투자자, 수출입 기업 — 환율이 떨어지면 해외 자산을 가진 사람들은 손실을 볼 수 있지만, 외국에서 원자재를 수입하는 기업들은 물건을 더 싸게 사올 수 있어요.",
       "glossary": [
         {
-          "term": "투자자 예탁금",
-          "meaning": "투자자들이 주식을 사기 위해 증권사 계좌에 미리 맡겨둔 현금으로, 언제든 주식을 살 수 있는 대기 자금이에요."
+          "term": "환율",
+          "meaning": "우리나라 원화와 미국의 달러처럼, 서로 다른 두 나라의 돈을 바꿀 때 적용하는 교환 비율(돈의 가격)이에요."
         },
         {
-          "term": "반등",
-          "meaning": "떨어지던 가격이나 수치가 바닥을 치고 다시 위로 올라가는 것을 뜻해요."
+          "term": "순매수",
+          "meaning": "주식을 판 금액보다 주식을 사들인 금액이 더 많은 상태를 말해요."
         }
       ],
-      "original_title": "반등 기대에 다시 쌓이는 ‘실탄’…예탁금 92조원 넘어 - 시사저널",
-      "source": "시사저널",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtVFQ2c0dFNUtZRVk5eDRrcVJPaHdhQ2U0WEk0UGE2Y3hBVlZRTzNBNXBuZXlheFZhczVtaEFrQm8zZlh6WlVWX0VHdGhnTVNlcERSVkF5enFTVy1oNU9KSks0X3BJamFRQ2lZeWdhd9IBc0FVX3lxTFA5cGdJNkxEU3NNcGlSTUVuRkpEVnE2VzdVMHNhZUp2aVM4ZTh1ci1GRVpYMTVrWjhfYjFobF84cVV1Nlc4Y1BnWlpSVkZwMzVhV3A0d0Y4QUM1cEstakJoQkpYdHBNYWZIZllyOXFyS1l5Znc?oc=5"
+      "original_title": "역대급 순매수 서학개미 환율 하락에 손실 현실화 - 매일일보",
+      "source": "매일일보",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTc0pZX3pTSGRpWWp2MnNtbmhWSkxieXRjS3g4aElFNjVkRlFMWFBSZnJmZFFqSl9rSS1BOEp5bWVnY3Jkd3ROTFVyRjJnNGtvLWJFT2l2WXJNalNxclZzRjRmRUE?oc=5"
     }
   ]
 }
