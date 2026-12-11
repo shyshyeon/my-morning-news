@@ -1,149 +1,149 @@
 {
-  "updated_at": "2026년 12월 11일 07:14",
+  "updated_at": "2026년 12월 12일 07:00",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "AI 두뇌에 필요한 '초고속 메모리', 세계 대기업들이 서로 사겠다고 줄을 섰어요!",
+      "easy_title": "나만의 똑똑한 AI 비서 만들기! 글로벌 IT 기업들의 대결",
       "summary_3lines": [
-        "구글, 마이크로소프트 같은 거대 IT 기업들이 인공지능(AI)을 똑똑하게 만들기 위해 특수 메모리 반도체를 엄청나게 사고 있어요.",
-        "이 특수 반도체를 'HBM'이라고 부르는데, 우리나라의 삼성전자와 SK하이닉스가 세계에서 제일 잘 만들어요.",
-        "빅테크 기업들의 주문이 쏟아지면서 우리나라 반도체 회사들이 크게 기뻐하고 있어요."
+        "네이버, 카카오, 해외 큰 IT 기업들이 저마다 똑똑한 'AI 비서'를 선보이고 있어요.",
+        "AI 비서는 숙제 도와주기, 일정 정리, 맛집 추천까지 스스로 알아서 해줘요.",
+        "앞으로는 누구나 핸드폰 속에 나만의 개인 비서를 한 명씩 두게 될 거예요."
       ],
-      "why_important": "AI가 사람처럼 빠르게 생각하려면 방대한 정보를 순식간에 기억하고 전달하는 고성능 메모리가 필수예요. 마치 빠른 스포츠카에 최고급 터보 엔진이 필요한 것처럼, 우리나라 반도체가 미래 AI 세상의 핵심 부품 역할을 톡톡히 하고 있다는 뜻이에요.",
-      "affected_sectors": "삼성전자, SK하이닉스 — 빅테크 기업들이 AI 학습에 필요한 고성능 메모리(HBM)를 대량으로 사들이면서 매출과 실적이 크게 늘어날 수 있어요.",
+      "why_important": "예전에는 똑똑한 사람이나 큰 회사의 사장님만 개인 비서를 둘 수 있었어요. 하지만 이제는 AI 덕분에 초등학생부터 할머니까지 누구나 나만의 비서를 가질 수 있는 세상이 오고 있답니다.",
+      "affected_sectors": "네이버, 카카오, 구글 — 사용자가 더 쉽게 쓸 수 있는 AI 비서 앱을 개발하여 많은 사람들을 손님으로 모으려고 해요.",
       "glossary": [
         {
-          "term": "빅테크(Big Tech)",
-          "meaning": "구글, 애플, 마이크로소프트처럼 인터넷과 IT 시장을 이끄는 세계적인 거대 기술 기업들을 말해요."
+          "term": "빅테크",
+          "meaning": "세계에서 가장 크고 영향력이 뛰어난 정보기술(IT) 기업들을 말해요."
         },
         {
-          "term": "HBM(고대역폭 메모리)",
-          "meaning": "데이터가 다니는 길을 수천 개로 넓혀서 일반 메모리보다 정보를 수십 배 빠르게 주고받는 첨단 반도체예요."
+          "term": "AI 비서",
+          "meaning": "사람이 시키는 일을 알아서 이해하고 도와주는 똑똑한 인공지능 프로그램이에요."
+        }
+      ],
+      "original_title": "‘AI 비서’ 춘추전국 시대…빅테크·네이버·카카오 ‘총출동’ - 글로벌경제신문",
+      "source": "글로벌경제신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4waTdzcnc1NEJNVkozODNiUTR5Vlo5V09adlVCUDVWQzd5Q29Kd09sWGd2bEZTS3EtN3pxUWRRZHgwUnM3OFBKRnJaNFJGVkg0UGpBQVZsdTFleEMtd2NXbzc0Y1hzT2NsNC1naNIBcEFVX3lxTE5LX0hjUl84a1AtY0FvTjE5dmZ1N0lkdHRPVHVJNHVycnlvR195Z1FfZmlWRk1uaFFDbm5XNzNRU3hjYXFOZDRDSjA3cFlFNllwLXNZU0lDdDh1YmxqNG1oQ0J6MXVDT3cxRFZtUERtRUg?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "AI가 커질수록 싱글벙글! 한국의 초고속 반도체 인기 폭발",
+      "summary_3lines": [
+        "글로벌 빅테크 기업들이 AI를 발전시키기 위해 엄청나게 많은 부품을 사고 있어요.",
+        "특히 데이터를 아주 빠르게 처리하는 'HBM'이라는 특별한 메모리 반도체가 큰 인기예요.",
+        "이 반도체를 세계에서 제일 잘 만드는 한국 기업들이 큰돈을 벌 기회를 맞았어요."
+      ],
+      "why_important": "AI라는 최첨단 자동차가 잘 달리려면 엄청나게 빠른 고성능 엔진이 필요해요. 한국 기업들이 바로 그 핵심 엔진인 HBM 반도체를 세계에서 제일 잘 만들기 때문에 대한민국 경제에도 큰 도움이 돼요.",
+      "affected_sectors": "삼성전자, SK하이닉스 — 빅테크 기업들이 HBM 반도체를 엄청나게 많이 사 가면서 매출과 이익이 늘어나고 있어요.",
+      "glossary": [
+        {
+          "term": "HBM",
+          "meaning": "반도체를 여러 층으로 높게 쌓아서 데이터를 순식간에 아주 많이 전달할 수 있게 만든 초고속 메모리예요."
+        },
+        {
+          "term": "메모리 반도체",
+          "meaning": "컴퓨터나 스마트폰이 사진, 글자, 계산 결과를 기억하고 저장하도록 돕는 반도체 부품이에요."
         }
       ],
       "original_title": "빅테크도 'HBM 큰손'… 삼전닉스 미소 - 머니투데이",
       "source": "머니투데이",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaURkNjliV3VMeXFTNzU5MWdsWG44akdHVlFSaE02VjBCbTVCcVBXTmh2Rmc5bkFsbTZUeGg1Y3hmajNhNGlMRnFoME9DWTV0UjFvOEtGWmJRSTNzRmxTVHB2YUpkb0NsQUVIdtIBckFVX3lxTE4tSERudlQ2bjVfekJvOTBsNnZjQ0c4ZzI5dWtrckFyblFMSEVKemsyUkcxdWN6UVFzS1VzUzVLcmdZREJOZDV3dlZBTmJjZGhTRHN6RFlrY0dicDJXb1hRcjdIYjBGRF9QVEQ0STNZeTQ4Zw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaURkNjliV3VMeXFTNzU5MWdsWG44akdHVlFSaE02VjBCbTVCcVBXTmh2Rmc5bkFsbTZUeGg1Y3hmajNhNGlMRnFoME9DWTV0UjFvOEtGWmJRSTNzRmxTVHB2YUpkb0NsQUVIdtIBckFVX3lxTE4tSERudlQ2bjVfekJvOTBsNnZjQ0g8Z2I5dWtrckFyblFMSEVKemsyUkcxdWN6UVFzS1VzUzVLcmdZREJOZDV3dlZBTmJjZGhTRHN6RFlrY0dicDJXb1hRcjdIYjBGRF9QVEQ0STNZeTQ4Zw?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "유럽연합, \"골목대장 그만!\" 거대 IT 기업 클라우드 독점에 옐로카드 꺼냈어요",
+      "easy_title": "용돈 관리부터 투자까지! 내 돈을 지켜주는 똑똑한 AI 금융",
       "summary_3lines": [
-        "유럽연합(EU)이 인터넷 가상 창고인 '클라우드' 시장을 쥐고 있는 아마존과 마이크로소프트를 규제하기로 했어요.",
-        "두 회사가 시장을 독차지해서 다른 작은 기업들이 성장하지 못하고 AI 서비스 비용도 비싸진다고 보았기 때문이에요.",
-        "규제가 시작되면 다른 회사들도 기회를 얻어 AI 인프라 시장에서 더 자유로운 경쟁이 펼쳐질 수 있어요."
+        "인공지능(AI)이 사람들의 돈을 관리하고 지켜주는 금융 서비스 기술이 발전하고 있어요.",
+        "AI는 내가 돈을 어디에 썼는지 분석하고, 나쁜 사기꾼이 내 돈을 뺏어가지 못하게 감시해요.",
+        "'코리아 핀테크 위크' 행사에서 이런 신기한 AI 돈 관리 기술들이 많이 공개되었어요."
       ],
-      "why_important": "한두 개 거대 기업이 시장을 독차지하면 가격을 마음대로 올려 사용자들이 피해를 볼 수 있어요. 마치 동네 문구점 한 곳만 열려 있으면 학용품을 비싸게 사야 하지만, 여러 가게가 생기면 더 좋은 물건을 싸게 살 수 있는 것과 같아요.",
-      "affected_sectors": "아마존(AWS), 마이크로소프트(Azure) — 독점 규제로 인해 유럽에서 사업 운영 방식을 바꾸거나 벌금을 낼 위험이 생길 수 있어요.",
+      "why_important": "마치 돼지저금통에 똑똑한 돋보기와 파수꾼을 붙여놓은 것과 같아요. 돈을 더 현명하게 모으고 보이스피싱 같은 나쁜 사기 피해를 막아주어 우리의 소중한 재산을 안전하게 지킬 수 있어요.",
+      "affected_sectors": "은행, 카드사, 핀테크 기업 — AI 기술을 활용해 고객들에게 더 편리하고 안전한 금융 서비스를 제공하고 있어요.",
       "glossary": [
         {
-          "term": "클라우드(Cloud)",
-          "meaning": "사진이나 프로그램, 데이터를 내 컴퓨터가 아니라 인터넷에 연결된 거대한 컴퓨터 창고에 보관하고 빌려 쓰는 서비스예요."
+          "term": "핀테크",
+          "meaning": "금융(돈 관리)과 기술(IT)을 합친 말로, 스마트폰으로 간편하게 돈을 보내거나 관리하는 기술이에요."
         },
         {
-          "term": "독점",
-          "meaning": "한두 개 회사가 어떤 물건이나 서비스를 거의 다 차지해서 다른 경쟁자가 발을 붙이지 못하게 하는 상태예요."
+          "term": "보이스피싱",
+          "meaning": "전화나 문자로 사람들을 속여서 소중한 돈을 훔쳐가는 범죄를 말해요."
         }
       ],
-      "original_title": "EU, 아마존·MS 클라우드에 빅테크 독점 규제 적용…AI 인프라 시장 경쟁구조 바뀌나 - 인공지능신문",
-      "source": "인공지능신문",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BWmozTmE5cFRPOVVSX1VxNTJneGtyd1lKQ2lZN2VabHBCSjdHVW1mQTBsVVhoNXdWOTQwVHcxTmlYQnRraG9mNHNEbk5iYzhWTU1rZkFPUmh1SFlTVWJ2eEFVeGZlUGM?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "\"너한테 딱 맞는 간식 찾아줄게!\" 쇼핑몰과 AI가 손을 잡았어요",
-      "summary_3lines": [
-        "대형 마트와 인터넷 쇼핑몰들이 세계적인 AI 기술 기업들과 손잡고 쇼핑 방식을 바꾸고 있어요.",
-        "AI가 손님의 취향과 이전 구매 기록을 분석해서 꼭 필요한 물건을 척척 추천해 주게 만들려는 거예요.",
-        "물건을 고르는 시간도 줄어들고 배송도 훨씬 빨라져서 쇼핑이 마법처럼 편리해질 전망이에요."
-      ],
-      "why_important": "이제 쇼핑몰은 단순히 물건을 파는 곳을 넘어 나보다 내 취향을 더 잘 아는 '개인 비서'가 되어가고 있어요. 복잡한 검색 없이도 내가 원하는 옷이나 학용품을 단번에 찾아주므로 사람들의 생활 습관이 획기적으로 바뀔 수 있어요.",
-      "affected_sectors": "온라인 쇼핑몰, 이커머스 및 유통 기업 — AI 기술을 도입해 손님을 더 많이 모으고 물류 배송 비용을 크게 줄일 수 있어요.",
-      "glossary": [
-        {
-          "term": "AI 커머스",
-          "meaning": "인공지능이 손님이 좋아할 만한 상품을 콕 집어 추천해 주고 주문과 배송까지 똑똑하게 도와주는 쇼핑 방식이에요."
-        },
-        {
-          "term": "유통",
-          "meaning": "공장에서 만들어진 물건이 가게나 택배를 거쳐 우리 집 식탁이나 방까지 전해지는 모든 과정을 뜻해요."
-        }
-      ],
-      "original_title": "유통가, AI 커머스 선점 경쟁…글로벌 빅테크와 잇단 동맹 - 매일일보",
-      "source": "매일일보",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VY3JteEdnREhjRXh1RlY0M0w0OGlaZWFaMTJaUkc0Z243ZklQMDcwTWJlXzJibER2STFWdTI5WTFQYzVDcFZtbXA4MkpVd3o2ZU1rUmNZTFhMb01mcXZKd2JZU0M?oc=5"
+      "original_title": "AI가 내 돈까지 관리한다고? '코리아 핀테크 위크 2026'에서 확인 - 대한민국 정책브리핑",
+      "source": "대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNnBhb3hieVJMa1Rja0syaFB6UXpuYTZmSnRxS0tCems4RUtZMzBSb3hIeENYX0NvdWtCYmtMRWNTLVdaQ2pCbVJSR3BBeklTc0lseHNmOEFjSC1fQUpJOVY3WjRhdFYyenc?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "\"한국 기업 실력은 뛰어난데 주가가 낮아요\" 우리나라 주식시장의 저평가 이야기",
+      "easy_title": "저녁 먹고도 주식을 산다고? 밤 8시까지 열리는 주식시장!",
       "summary_3lines": [
-        "대통령이 방송에 나와 우리나라 주식시장이 실제 실력보다 아직 낮은 평가를 받고 있다고 말했어요.",
-        "한국 기업들이 돈도 잘 벌고 훌륭한 기술을 가졌는데도 다른 나라 주식에 비해 가격표가 싸게 붙어 있다는 뜻이에요.",
-        "정부는 기업들이 주주들에게 친절해지고 시장 규칙을 공정하게 만들어 주식 가치를 올리겠다고 다짐했어요."
+        "원래 낮에만 문을 열던 한국 주식시장이 9월부터 밤 8시까지 문을 열어요.",
+        "낮에 일하느라 바쁜 직장인들도 퇴근 후 저녁에 느긋하게 주식을 사고팔 수 있게 돼요.",
+        "하지만 밤늦게 거래할 때는 가격 변화에 더 주의해야 한다는 지적도 있어요."
       ],
-      "why_important": "주식시장은 한 나라 기업들이 미래를 위해 돈을 모으는 거대한 운동장이에요. 우리 기업들이 제대로 된 가치를 인정받아야 세계적인 투자자들의 돈이 들어오고, 그 돈으로 새로운 기술을 개발해 나라 경제가 튼튼해질 수 있어요.",
-      "affected_sectors": "국내 상장 기업, 증권업계 — 주식시장이 활성화되고 신뢰를 얻으면 투자자들이 늘어나 기업 가치와 증권사 거래량이 함께 올라가요.",
+      "why_important": "낮에만 문을 열던 문방구가 밤 8시까지 영업시간을 늘리는 것과 비슷해요. 사람들이 편한 시간에 주식 거래를 할 수 있어서 거래가 더 활발해지지만, 늦은 시간일수록 가격이 갑자기 변할 수 있어 조심해야 해요.",
+      "affected_sectors": "증권사 — 사람들이 주식을 사고파는 시간이 늘어나면서 거래 수수료를 더 많이 벌 수 있게 돼요.",
       "glossary": [
         {
-          "term": "저평가",
-          "meaning": "실제 가치나 실력은 100점인데 시험 점수를 60점밖에 못 받은 것처럼, 물건이나 주식 가격이 원래 실력보다 낮게 매겨진 상태예요."
+          "term": "주식시장",
+          "meaning": "회사들의 주식(회사의 작은 조각)을 사고파는 시장을 말해요."
         },
         {
-          "term": "주식(Stock)",
-          "meaning": "회사를 세우고 키우는 데 필요한 돈을 보태고 그 대가로 '이 회사의 주인 중 한 명'이라는 권리를 갖는 증서예요."
+          "term": "증권사",
+          "meaning": "사람들이 주식을 쉽게 사고팔 수 있도록 중간에서 도와주는 금융 회사예요."
         }
       ],
-      "original_title": "李 ‘대통령의 Y’ 방송서 “주식시장 여전히 저평가” - 에너지경제신문",
+      "original_title": "9월 열리는 ‘오후 8시 주식시장’…늘어나는 기회, 대비할 위험은? - :: 위즈경제 ::",
+      "source": ":: 위즈경제 ::",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsV0hpVHcybXQ0OW9oamtoWkJpX0Fsa3d5OHlkSl9GYjBfWUI2OU91QnRwd2hnbU9NRS1uMkJuZjBYOUxRMm1sQVh3T3ZQQ3ZJOElZaA?oc=5"
+    },
+    {
+      "category": "경제·증시",
+      "easy_title": "외국인 손님들이 한국 주식을 팔고 떠나요! 무슨 일일까요?",
+      "summary_3lines": [
+        "외국 투자자들이 올해 한국 주식을 엄청나게 많이 팔고 돈을 빼갔어요.",
+        "유럽이나 미국의 경제 상황, 그리고 세계 정세가 불안해지면서 나타난 현상이에요.",
+        "외국인들의 돈이 빠져나가면서 한국 주식가격과 경제에 큰 영향을 주고 있어요."
+      ],
+      "why_important": "놀이공원에 외국인 관광객이 대거 줄어들면 매점이 썰렁해지는 것과 같아요. 외국인 투자자들이 한국 회사의 주식을 안 사주면 주식 가격이 떨어지고 한국 돈의 가치도 약해질 수 있어요.",
+      "affected_sectors": "한국 주요 대기업, 금융시장 — 외국인 투자자들이 주식을 팔면 한국 주식 가격 전체가 하락하고 경제 불안감이 높아질 수 있어요.",
+      "glossary": [
+        {
+          "term": "순유출",
+          "meaning": "들어온 돈보다 밖으로 빠져나간 돈이 훨씬 더 많다는 뜻이에요."
+        },
+        {
+          "term": "엑소더스",
+          "meaning": "많은 사람이나 돈이 한꺼번에 어떤 장소에서 빠져나가는 대탈출 현상을 말해요."
+        }
+      ],
+      "original_title": "“237조원 들고 韓증시 떠났다”...금융위기 때보다 거센 ‘外人 엑소더스’ - 에너지경제신문",
       "source": "에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RLXNTRUlXRUhRMGpYWlotZjB6cU9LcmF6UzdMZFJuS1h4UVNlbEUzU2dqdjA2clhMckU4TUJIWERsV1JzSmx3dUJUUi1qTU1sWkNuVFVjWHA0eDA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sRkl4b0J0MXdSSUVWdkZCclVwaTlWMzMxaUttci1CLWpKWHV6NVR4YlNtZ3FnaWhIYVJJZmtZLUJBOFVwZFJ4d1gzM1JPWmJ1Tm1Gc09feERHOW8?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "중국 주식시장을 지키는 비밀 영웅? '국가대표팀' 펀드의 비밀이 밝혀졌어요",
+      "easy_title": "주식 가격이 뚝 떨어질 때 구해주는 ‘비상금 구조대’!",
       "summary_3lines": [
-        "중국 정부와 관련된 공공 기관들이 주가가 폭락하지 않도록 거액의 돈을 모아 주식을 사들이고 있었어요.",
-        "사람들은 이 기관들을 위기 때마다 등장해 주가를 받쳐주는 '국가대표팀'이라고 불러요.",
-        "조사 결과 이들이 사들인 주식 규모가 중국 전체 주식 시장의 5%나 될 정도로 엄청나게 크다는 사실이 드러났어요."
+        "주식 가격이 너무 많이 떨어지면 사람들이 불안해해서 주식을 다 팔아버려요.",
+        "이때 은행과 금융기관들이 모아둔 돈으로 주식을 사서 주가가 더 떨어지지 않게 막아줘요.",
+        "이러한 구원투수 역할을 하는 돈을 '증시안정펀드'라고 부른답니다."
       ],
-      "why_important": "주식 가격이 너무 가파르게 떨어지면 많은 사람이 돈을 잃고 나라 전체 경제가 불안해질 수 있어요. 놀이터 시소 아래에 푹신한 안전 매트를 깔아두어 아이들이 다치지 않게 보호하는 것처럼, 나라가 주식시장을 떠받치는 안전장치 역할을 한 셈이에요.",
-      "affected_sectors": "중국 증시 관련 펀드, 해외 투자 금융사 — 국가대표팀의 주식 매수 덕분에 중국 주식 가격이 급격히 떨어지는 충격을 줄일 수 있어요.",
+      "why_important": "비가 너무 많이 와서 둑이 터지려고 할 때 모래주머니를 쌓아 물을 막는 것과 같아요. 주식시장이 갑자기 무너지는 것을 막아서 평범한 사람들이 큰 손해를 보지 않도록 보호해 주는 비상장치랍니다.",
+      "affected_sectors": "은행, 증권사, 주식 투자자 — 시장이 위험할 때 금융기관이 모은 비상금을 사용해 주식시장을 다시 안정시켜요.",
       "glossary": [
         {
-          "term": "증안펀드(증권시장안정펀드)",
-          "meaning": "주가가 너무 많이 떨어져서 시장이 혼란해질 때, 주식을 사들여 가격을 안정시키려고 모아둔 특별한 돈주머니예요."
+          "term": "증시",
+          "meaning": "'주식시장'을 줄여 부르는 말로, 회사 주권이 거래되는 장소예요."
         },
         {
-          "term": "시가총액(시총)",
-          "meaning": "어떤 회사나 시장 전체에 있는 모든 주식의 가격을 다 더한 금액으로, 덩치가 얼마나 큰지 보여주는 숫자예요."
+          "term": "증시안정펀드",
+          "meaning": "주식 가격이 너무 폭락하지 않도록 여러 금융기관이 모아둔 비상금 형태의 기금이에요."
         }
       ],
-      "original_title": "중국판 증안펀드 ‘국가대표팀’ 존재 드러나…중국 증시 시총 5% 비중 - 한겨레",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14VUhaVWxRUlZDcG5odUdpN0FTWWJwNXQ5NHpDLXl3WG96N2FUZzNXUnM4c250TXlVa281NFV1UDh3ZWVhazJrTGFWZWQ3REJZNkVQVVFkT042MnJZdHBpVjRVdHhuNzg?oc=5"
-    },
-    {
-      "category": "경제·증시",
-      "easy_title": "잠 안 자도 괜찮아요! 우리나라 대낮에도 미국 주식을 살 수 있게 됐어요",
-      "summary_3lines": [
-        "미국 뉴욕 주식시장이 밤에도 거래할 수 있는 서비스를 시작하면서 한국 낮 시간에도 미국 주식을 사고팔 수 있게 됐어요.",
-        "예전에는 미국과 시차가 나서 한국 투자자들이 밤을 새우거나 새벽에 졸린 눈을 비비며 거래해야 했어요.",
-        "이제는 24시간 언제든 편한 시간에 세계 1등 기업들의 주식을 거래할 수 있는 세상이 열렸어요."
-      ],
-      "why_important": "지구 반대편에 있는 미국 시장의 문이 하루 종일 열리면서 국경의 벽이 완전히 허물어졌어요. 24시간 언제든 열려 있는 편의점처럼, 전 세계 사람들이 시간에 얽매이지 않고 자유롭게 투자할 수 있는 글로벌 금융 환경이 만들어진 거예요.",
-      "affected_sectors": "국내외 증권사, 해외 주식 투자자 — 낮 시간대 거래가 가능해지면서 미국 주식을 사고파는 사람들과 증권사 수수료 수익이 늘어날 수 있어요.",
-      "glossary": [
-        {
-          "term": "뉴욕증시",
-          "meaning": "미국 뉴욕에 있는 세계에서 가장 크고 유명한 주식시장으로, 애플이나 테슬라 같은 글로벌 기업들이 모여 있어요."
-        },
-        {
-          "term": "야간거래(주간거래)",
-          "meaning": "원래 정해진 주식시장 개장 시간 외에 밤이나 새벽 등 다른 시간대에도 주식을 거래할 수 있게 만든 제도예요."
-        }
-      ],
-      "original_title": "뉴욕증시 야간거래 개막, 한국 낮에도 미국 주식 산다 - 데일리바이트",
-      "source": "데일리바이트",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcnpYWmdTTHFST0h3RzE2T0Q5NG9WU0toZUd4TU83emhnTHZOdUZmVXBCNFdwRTdPN3lFNFFFQVhUc29fUi1CLXNCTUF6LXB2SXFUeUpwQ040TmY0bjVJQzEzMWtuRHFyUzhZUzl3R05GaERQa1NQa0dFT1ROakJEQ25aUEl5RTZqMy1XYzZ3Sy1xMTl5bWFLUkRNZEJncFRST2Q4aVQyZ0VCZndaTW5GaHBsZw?oc=5"
+      "original_title": "[신문은 선생님] [생활 속 경제] 주식시장 급락할 때 쓰려 금융기관이 모은 돈… 주가 하락 공포 잠재운대요 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43M2N0NE9jeHJWZml4RGs3YWFqS0RUM1UtZk9tYVNmWFNNZ2dDTDM0aVh3aTUzbVFRWE9NNFh4dU4zUTdxTHdWSjVYSmsxTmVtcDNWeWlyY05BaFBJVzNMajVlUnBqSGRSblRLLUdHdVZQWVZBQmhCOUdtdVAyWFU?oc=5"
     }
   ]
 }
