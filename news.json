@@ -1,149 +1,149 @@
 {
-  "updated_at": "2026년 12월 23일 06:30",
+  "updated_at": "2026년 12월 24일 06:31",
   "articles": [
     {
       "category": "AI·테크",
-      "easy_title": "엔비디아가 멈칫한 틈을 타 인텔의 인공지능 두뇌를 산 중국 회사들!",
+      "easy_title": "AI가 엉터리로 쓴 가짜 과학 글을 훌륭한 과학자들이 진짜인 줄 알고 참고했대요!",
       "summary_3lines": [
-        "미국의 수출 규칙 때문에 중국 회사들이 엔비디아의 최고급 인공지능 반도체를 사기 어려워졌어요.",
-        "그러자 중국의 커다란 IT 기업들이 또 다른 유명 반도체 회사인 인텔의 인공지능 칩을 200만 개나 사기로 약속했어요.",
-        "인공지능 두뇌를 만들기 위한 세계적인 반도체 회사들의 경쟁이 한층 더 치열해지고 있어요."
+        "인공지능(AI)이 만든 거짓 과학 논문들이 진짜 과학 연구에 참고 자료로 사용된 사례가 많아졌어요.",
+        "AI가 그럴듯한 거짓말을 진짜처럼 꾸며내는 바람에 과학자들이 속은 거예요.",
+        "과학 연구의 정확성이 떨어질 수 있어 올바른 정보를 가려내는 기술이 중요해지고 있어요."
       ],
-      "why_important": "인공지능 기술이 발전하려면 아주 똑똑한 반도체 두뇌가 꼭 필요한데, 나라 사이의 갈등으로 누가 이 두뇌를 파느냐가 계속 바뀌고 있어요. 마치 학교 앞 인기 문구점이 잠시 문을 닫자 옆 문구점으로 학생들이 몰리는 것처럼, 반도체 세상에서도 새로운 기회가 생겨나고 있는 거랍니다.",
-      "affected_sectors": "인텔, 엔비디아, 글로벌 반도체 기업 — 인텔은 새로운 대형 고객을 얻어 기뻐하고, 엔비디아는 수출 규제 속에서 새로운 대책을 찾아야 해요.",
+      "why_important": "AI가 숙제를 대신해 줄 때 틀린 정보를 맞는 것처럼 말할 수 있어요. 맛있는 요리에 나쁜 재료가 섞이면 전체 음식을 망치는 것처럼, 잘못된 AI 정보가 퍼지면 우리 삶의 중요한 결정에도 문제를 일으킬 수 있답니다.",
+      "affected_sectors": "AI 보안 및 데이터 검증 기업 — AI가 거짓말을 하지 못하게 감시하고 진짜 정보를 가려내는 기술 서비스가 중요해집니다.",
       "glossary": [
         {
-          "term": "AI칩 (인공지능 반도체)",
-          "meaning": "인공지능이 복잡한 계산을 엄청나게 빠른 속도로 처리할 수 있도록 돕는 컴퓨터의 '특별한 두뇌'예요."
+          "term": "논문",
+          "meaning": "과학자나 학자들이 새로운 연구나 발견을 정리해서 작성한 정식 글이에요."
         },
+        {
+          "term": "인용",
+          "meaning": "다른 사람이 쓴 글이나 생각을 자신의 글을 작성할 때 참고하여 가져오는 거예요."
+        }
+      ],
+      "original_title": "[사이테크+] \"AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼\" - 연합뉴스",
+      "source": "연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHM254SzZDSllGR1luQ0FZVkR5ck44bHpKcFJod0RoUXpHR0VaQzBSZ3BrMUk0XzlyRlRWVE44U3dYWWRBZ3JGOU9Ubkh5YXNhNXpaZEFtVU1wbmPSAWBBVV95cUxPbE9hT3BoRWw0eGhQQllRcjUzN3VJUG1GUi1nZHc3aDUzOVRJcTBKVThoTTNsZklUdjNxYnRZTkFCd1ljcFRFTmN3TVNmdDVCMmlGcml4Ukc1djl3alM3Q0w?oc=5"
+    },
+    {
+      "category": "AI·테크",
+      "easy_title": "삼성전자가 미국의 실리콘밸리에서 똑똑한 AI 반도체 칩 실력을 자랑하고 있어요!",
+      "summary_3lines": [
+        "삼성전자가 미국 실리콘밸리에서 AI 전용 반도체 칩의 성능을 직접 증명하는 일을 강화하고 있어요.",
+        "글로벌 대형 IT 기업(빅테크)들에게 삼성의 AI 칩이 얼마나 뛰어난지 보여주기 위해서예요.",
+        "경쟁에서 이겨서 더 많은 AI 칩 주문을 받아내려는 큰 목표를 가지고 있답니다."
+      ],
+      "why_important": "인공지능이 더 똑똑해지려면 전용 반도체 뇌가 필수적이에요. 한국의 대표 기업이 세계 시장에서 기술을 인정받고 승리하면, 우리나라 경제가 더 튼튼해지고 새로운 일자리도 많이 생기게 돼요.",
+      "affected_sectors": "삼성전자 및 반도체 부품 기업 — 구글, 마이크로소프트 같은 거대 기업들의 반도체 주문을 받으면 매출과 기술력이 함께 늘어납니다.",
+      "glossary": [
         {
           "term": "빅테크",
-          "meaning": "인터넷이나 컴퓨터 기술로 전 세계에서 엄청난 돈을 벌고 큰 영향력을 가진 거대한 IT 기업들을 말해요."
+          "meaning": "구글, 마이크로소프트처럼 세계 정보기술(IT) 시장을 이끄는 거대한 기업들을 말해요."
+        },
+        {
+          "term": "실증",
+          "meaning": "말의 설명으로만 끝내지 않고 실제로 작동시켜서 진짜 효과가 있는지 눈으로 증명하는 거예요."
         }
       ],
-      "original_title": "엔비디아 발 묶인 사이…中빅테크, 인텔 AI칩 200만개 구매 약정 - 이데일리",
+      "original_title": "[단독]삼성, 실리콘밸리서 AI칩 모델 실증 강화…빅테크 수주 승부수 - 이데일리",
       "source": "이데일리",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3NKeU9DY1lFNnZfQmRPNWNGRldHLUxoUmY3bEZaY1dhRU9KUWRTTnFxUzJfM18tQ0plaGkwZlNjTERPOF92bHBEWmZjVE5uNE1qcS1DNXQteFJBbkFCb3BmOGhkNHBQRkFTU3B3YkZiZ0FRdW1FMEFzU1NDVEIyWQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa21oRllkOWxFdnZkQlVDTDk3S3hUQllDT3d3MzR0UThTMWc4RURjYnhKWUJOMlZBRXZTQ2xKU0hXUlBpMUtBdk1CYmg5NW90dG5Hci01QVpUOWpxV05HTUtyUVdqNGpFVkpweUc2MmpsaDc3eC13VzZPREgwbXdubw?oc=5"
     },
     {
       "category": "AI·테크",
-      "easy_title": "\"기차표 끊어줘!\" 똑똑한 비서가 된 네이버와 카카오의 인공지능",
+      "easy_title": "서울의 39배나 되는 어마어마한 땅을 AI가 정밀 지도 제작으로 완성해요!",
       "summary_3lines": [
-        "네이버와 카카오 같은 우리나라 대표 인터넷 기업들이 일상생활을 돕는 'AI 개인비서'를 선보이고 있어요.",
-        "이제는 복잡하게 앱을 누르지 않고 말 한마디만 해도 기차표를 예매하거나 약속 일정을 잡을 수 있어요.",
-        "외국의 거대한 IT 기업들과 맞서서 우리나라 사람들에게 딱 맞는 편리한 서비스를 만들기 위해 경쟁하고 있어요."
+        "우리나라의 기술 기업이 인도네시아에서 서울 넓이의 39배에 달하는 지역의 지도를 만드는 일을 맡았어요.",
+        "인공지능(AI) 기술을 사용해서 넓은 땅을 빠르고 정확하게 3차원 지도 데이터로 그려내는 거예요.",
+        "사람이 일일이 그리기 힘든 거대한 도시를 AI가 순식간에 정밀하게 만들어 주는 셈이에요."
       ],
-      "why_important": "그동안 인공지능이 질문에 대답만 해주는 백과사전 같았다면, 이제는 직접 심부름까지 척척 해주는 진짜 로봇 집사처럼 변하고 있어요. 이 기술이 더 발전하면 우리가 컴퓨터나 스마트폰에서 힘들어하던 복잡한 일들을 말 한마디로 모두 해결할 수 있게 돼요.",
-      "affected_sectors": "네이버, 카카오 — 우리 국민이 매일 쓰는 메신저와 포털 앱에 AI 비서를 더해 사람들을 더 오래 머무르게 할 수 있어요.",
+      "why_important": "종이 지도를 넘어 자율주행 차나 로봇이 스스로 다닐 수 있는 입체 지도를 AI가 만드는 시대가 되었어요. 힘든 일을 AI가 대신 해줘서 스마트 도시를 만드는 시간이 훨씬 빨라지게 됩니다.",
+      "affected_sectors": "모빌리티 및 공간정보 IT 기업 — AI 기반 3D 지도 제작 기술을 인정받아 해외 수출 길을 크게 넓힐 수 있어요.",
       "glossary": [
         {
-          "term": "AI 비서",
-          "meaning": "주인의 말을 알아듣고 일정 관리, 표 예매, 메시지 보내기 등 다양한 심부름을 대신해 주는 똑똑한 프로그램이에요."
+          "term": "수주",
+          "meaning": "다른 사람이나 나라에서 신청한 일을 맡아서 계약을 따내는 것을 말해요."
         },
         {
-          "term": "플랫폼",
-          "meaning": "기차역 승강장처럼 수많은 사람이 모여서 정보를 나누거나 물건을 사고팔 수 있도록 만든 인터넷 서비스 공간이에요."
+          "term": "모빌리티",
+          "meaning": "자동차, 드론, 로봇 등 사람이나 물건을 이동시켜 주는 모든 기술과 이동 수단을 뜻해요."
         }
       ],
-      "original_title": "“주말 기차표 예매해줘”···네이버·카카오, 빅테크와 AI 비서 맞대결 - 시사저널e",
-      "source": "시사저널e",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IR2h2X3pUM2l6aW9ZZzJleFIwa0Q4T1NsWEtMcWROMVJLTlA0WWFFNnp0TkFUc1lxWjhvcjR4SmxHSUlnS2ZacktmSW1sNGZMVHNtUF9xbVdscVJsQ1dXN1N5NVJGMFV4cFpnRnJWX0RoQdIBdkFVX3lxTE1hTU9sc3lCWEhZX09rMThHclJLSTc4anhSVHN3QjRvcXNWMDRfdE5tMDVFc1JabDRNUjJOTE1MNWJPSkdiTXp1RWd3dDFJNDJYYmJxOXJZOU1kVTZSMF9fN2FwNm9fTTh4dmV5S25ZS2JicUxrb1E?oc=5"
-    },
-    {
-      "category": "AI·테크",
-      "easy_title": "어려운 수학 난제도 척척! 과학계 최고의 혁신으로 뽑힌 인공지능",
-      "summary_3lines": [
-        "세계에서 가장 유명한 과학 잡지 '사이언스'가 올해 가장 놀라운 기술로 '수학 문제를 푸는 인공지능'을 뽑았어요.",
-        "인공지능이 인간 천재 수학자들도 수십 년 동안 풀지 못했던 어려운 수학 이론과 공식들을 증명해 내고 있어요.",
-        "글을 쓰고 그림을 그리는 것을 넘어, 깊은 논리적 생각을 요구하는 과학 연구까지 인공지능이 돕기 시작했어요."
-      ],
-      "why_important": "수학은 우주선 만들기, 비밀 암호 만들기, 약 만들기 같은 모든 현대 과학의 튼튼한 기초가 돼요. 사람이 풀기 힘든 수학 문제를 돕는 슈퍼 계산 파트너가 생겼기 때문에 앞으로 새로운 과학 발견 속도가 눈부시게 빨라질 거예요.",
-      "affected_sectors": "소프트웨어 및 기초 과학 연구소, 빅테크 기업 — 인공지능의 논리적 추론 능력을 키워 신약 개발과 공학 설계 분야로 활용 범위를 넓힐 수 있어요.",
-      "glossary": [
-        {
-          "term": "혁신",
-          "meaning": "오래된 방법이나 생각을 완전히 새롭게 바꾸어 세상에 큰 발전과 놀라움을 주는 것을 뜻해요."
-        },
-        {
-          "term": "증명",
-          "meaning": "어떤 수학적 질문이나 법칙이 참인지 거짓인지 빈틈없는 논리로 확실하게 밝혀내는 과정이에요."
-        }
-      ],
-      "original_title": "[사이테크+] 사이언스誌 \"'올해의 혁신'은 수학 바꾸는 인공지능\" - 연합뉴스",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SUVRjXzJKSDdGT2dmVmRabmw0aERTdTJqVW5hbFJsVXJicU53QTJxN3hDMmVmNEViT3cyclBzTEZGTEY3VFJ3OHdxcWRNME9UWmIya1RkeDdSMlHSAWBBVV95cUxPRlN1dk1OOWVSdWk1bkxINm9iU0Rmb1Z2NnBKcWV3ZjJ1VHlmbVhkUUpabUdKLWdMN1hfU2VsYlBNT2VRYlJtSGFYOWh2bFFwdzBtVXdlMERKZGM0MlYxN0I?oc=5"
+      "original_title": "서울 39배 면적 AI로 지도 그린다…모빌테크, 인도네시아 사업 수주 - 머니투데이",
+      "source": "머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsTnUydkdSR21hY2ExTm1Fei1NMkZpZjY1eGJjMy1Mb0pFRlZNLUZxYlhqaDcyX3FRV3hoRm5KS3NBZXNJWkJXVUJFN0ZQODZkZzA5cUxrMlZvbk9PbmVRUjJBUGVTTFFrd0HSAW9BVV95cUxLMkpWU09SYWVuQjVoS2d6YTE0RWQwUmh4YzZyajEwVGk1RnZOT3hhWTN4RjNST0ZpdU9DalI4NGRPVldfSHlXbksxYjBmMFA0bHRwb0tyWE81Q0YyTnhUM1B2aDVycDdibGpJbEtGWDQ?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "연말이면 주식 시장에도 찾아오는 산타클로스의 선물, '산타 랠리'!",
+      "easy_title": "삼성전자 주식을 사서 용돈 같은 '배당금'을 받고 싶다면 날짜를 확인해요!",
       "summary_3lines": [
-        "크리스마스를 전후한 연말에는 주식 시장에서 여러 회사의 주가가 기분 좋게 오르는 현상이 자주 나타나요.",
-        "연말에 어른들이 회사에서 보너스를 받아 주식에 투자하거나, 새해에 경제가 좋아질 거라는 기대감이 커지기 때문이에요.",
-        "마치 산타할아버지가 주주들에게 선물을 주는 것 같다고 해서 '산타 랠리'라는 재미있는 이름이 붙었답니다."
+        "삼성전자 회사의 주식을 가진 주주들에게 회사가 번 돈의 일부를 떼어 주는 '배당금'을 줘요.",
+        "이번에 배당금을 받으려면 정해진 날짜인 12월 28일까지 주식을 갖고 있어야 해요.",
+        "회사가 일을 잘해서 돈을 많이 벌면 주식을 가진 사람들에게 선물을 나눠주는 것과 같아요."
       ],
-      "why_important": "경제는 단순히 숫자만으로 돌아가는 것이 아니라, 사람들의 기분이나 계절의 분위기에도 큰 영향을 받는다는 것을 보여줘요. 우리가 명절이나 생일에 들뜨는 것처럼, 투자자들의 따뜻한 기대감이 모여 경제 시장에 활력을 불어넣는 것이지요.",
-      "affected_sectors": "증권사 및 주요 상장 기업 — 연말에 주식 거래가 활발해지면 증권사는 수수료를 벌고, 기업들은 주가가 올라 가치가 높아져요.",
+      "why_important": "주식은 단순히 사서 가격이 오르는 것만 기다리는 게 아니라, 회사의 주인으로서 이익을 함께 나누는 것이랍니다. 마치 과수원 나무를 사두면 해마다 달콤한 과일을 나누어 받는 것과 비슷한 원리예요.",
+      "affected_sectors": "삼성전자 및 증권사 — 배당을 받으려는 많은 사람들이 주식을 사면서 주식 거래량이 늘어날 수 있어요.",
+      "glossary": [
+        {
+          "term": "배당금",
+          "meaning": "회사가 돈을 많이 벌었을 때, 주식을 가진 사람들에게 감사 표시로 나누어 주는 돈이에요."
+        },
+        {
+          "term": "주주",
+          "meaning": "주식을 사서 그 회사의 지분을 조금이라도 가지고 있는 회사의 주인 중 한 사람이에요."
+        }
+      ],
+      "original_title": "삼성전자 배당 받으려면 28일까지 사야 - 조선일보",
+      "source": "조선일보",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEk2eGdzQTZpdEk4M1l6OEZGYU80YmFaYkdySzVqbXA5c3htLXF3bm02MXE4eFRMem0tdHc3UlBWNFhXTjRoV2NqR3VZM0g1MFdpR18zbHFuVHI4aml5bkVHcUtudXBscFhkTVNsUHViRjdnTHlkN0d4V3B1QXgxRTlOeGgzb0ljdEhJ?oc=5"
+    },
+    {
+      "category": "경제·증시",
+      "easy_title": "크리스마스 시즌이 되면 주식 시장에 찾아오는 '산타 선물'이 있대요!",
+      "summary_3lines": [
+        "연말 크리스마스 즈음이 되면 주식 가격이 전체적으로 자주 오르는 현상이 있어요.",
+        "이걸 산타할아버지가 선물을 주는 것 같다고 해서 '산타 랠리'라고 불러요.",
+        "연말에 사람들이 소비도 많이 하고 새해에 대한 기대감이 높아져서 주식 시장이 따뜻해지는 거예요."
+      ],
+      "why_important": "사람들의 기분과 기대감이 경제에 얼마나 큰 영향을 미치는지 보여주는 좋은 예시예요. 크리스마스 축제 분위기 속에서 사람들의 소비가 늘어나면 경제 전체가 활발해진답니다.",
+      "affected_sectors": "유통·쇼핑 및 금융 산업 — 연말 선물 구매가 늘어나면서 백화점, 마트, 주식 시장 관련 기업들이 활력을 얻습니다.",
       "glossary": [
         {
           "term": "산타 랠리",
-          "meaning": "크리스마스 무렵부터 새해 초까지 주식 가격이 전반적으로 쭉쭉 상승하는 기분 좋은 현상이에요."
+          "meaning": "크리스마스 전후 연말에 새해 기대감으로 주식 가격이 오르는 기분 좋은 현상을 말해요."
         },
         {
-          "term": "상여금 (보너스)",
-          "meaning": "회사에서 열심히 일한 직원들에게 평소 주던 월급 외에 고마움의 뜻으로 특별히 더 얹어주는 돈이에요."
+          "term": "증시",
+          "meaning": "주식들이 사고 팔리는 '주식 시장'을 줄여서 부르는 말이에요."
         }
       ],
-      "original_title": "[신문은 선생님] [생활 속 경제] 산타가 선물 주듯 연말에 주가 오르는 현상… 연말 상여금 유입도 원인으로 꼽혀요 - 조선일보",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PZ2Y4YjdMWmNEbUEzRElZOGZyX2dBdHcxWWVhQXJRMWFCOWdDOHF1YXdudlFiYXVuU2NZX2Q2Zl9scndWX2hMYVEteXFtMS1NbWtRZ0Z4c2w1YnAtM2xOcDFMdHIzQjI2bVZoVWVvUzZrRmVzUVNrWjhYeEE3SEU?oc=5"
+      "original_title": "[손바닥 경제] 주식시장에도 산타 선물이 - 부산일보",
+      "source": "부산일보",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WWVNTM1pQcnlyUC1fM0EzbTd1S0xMbkJEbUpCRXhOUlBTSzNIMzNPenRmcUN0Z1FxQVJQVTJsTFhBX0N2V09GNjRmR3FnR2RLNUx1YUFaWEJ4aGNrVTAwQjNmem94REJydVVOMFk0UTZ2Zmdm?oc=5"
     },
     {
       "category": "경제·증시",
-      "easy_title": "\"주식을 오래 갖고 있으면 세금을 깎아줄게요!\" 정부의 새로운 약속",
+      "easy_title": "기름 값이 떨어지면 우리나라 경제와 주식 시장이 왜 신이 날까요?",
       "summary_3lines": [
-        "정부가 우리나라 주식을 사고팔지 않고 오랫동안 갖고 있는 사람들에게 세금을 깎아주는 혜택을 준비하고 있어요.",
-        "주식을 샀다 팔았다 자주 반복하면 시장이 불안해지는데, 오래 투자하면 기업이 안심하고 성장할 수 있기 때문이에요.",
-        "우리나라 돈인 원화가 외국에서도 널리 쓰일 수 있도록 여러 금융 제도를 발전시키려는 계획도 함께 담겼어요."
+        "중동 지역의 정치가 안정되면서 세계 석유 가격(유가)이 아래로 떨어지고 있어요.",
+        "석유를 외국에서 사 와야 하는 우리나라 기업들은 공장을 돌리는 비용을 줄일 수 있게 되었어요.",
+        "물건 만드는 값이 줄어들면 기업 이익이 늘어나서 우리나라 주식 시장도 다시 힘을 얻을 것으로 기대돼요."
       ],
-      "why_important": "씨앗을 심고 나무가 열매를 맺을 때까지 기다려야 하듯, 좋은 회사에 오래 투자해야 경제 전체가 튼튼해져요. 정부가 세금을 깎아주며 착한 장기 투자를 응원하면 우리 기업들이 연구와 도전을 더 마음껏 펼칠 수 있는 든든한 밑천이 생기게 된답니다.",
-      "affected_sectors": "국내 상장 기업, 자산운용사 — 주식을 오래 보유하려는 투자자가 늘어나 기업 주가가 안정되고 투자 펀드 시장도 튼튼해질 수 있어요.",
+      "why_important": "한국은 기름이 나오지 않아 외국에서 석유를 많이 사 와요. 기름 값이 비싸면 과자나 장난감 만드는 공장도 힘들지만, 기름 값이 내려가면 물가도 안정되고 경제 가계부에도 숨통이 틔게 된답니다.",
+      "affected_sectors": "항공, 운송 및 제조업 기업 — 기름을 많이 쓰는 비행기나 택배 회사, 공장들이 비용을 덜 쓰게 되어 이익이 늘어납니다.",
       "glossary": [
         {
-          "term": "장기투자",
-          "meaning": "주식을 짧은 시간에 사고파는 대신, 회사의 성장을 믿고 몇 년 동안 꾸준히 가지고 있는 투자 방법이에요."
+          "term": "유가",
+          "meaning": "석유(기름)의 가격을 줄여서 부르는 말이에요."
         },
         {
-          "term": "세제 인센티브",
-          "meaning": "좋은 행동을 장려하기 위해 나라에 내야 하는 세금을 줄여주거나 깎아주는 혜택이에요."
+          "term": "촉매제",
+          "meaning": "어떤 일이 더 빠르게 또는 잘 일어나도록 반응을 도와주는 계기나 도구를 비유하는 말이에요."
         }
       ],
-      "original_title": "[2027 경제] 국내주식 장기투자 세제 인센티브…원화 국제화 본격 추진 - 연합인포맥스",
-      "source": "연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnVnBOX0RWRHd4U0NfMDhwZFJ4MGEwbHVBX25rMi02OHQtVm9aUy1XOHRDVThXR2FZRWdIejQ3QlhUVkNPVDlKX3VmOVEzMjI0YV9pMVh1NXpCam5KREw5cVZvWTdEVnNKOVJ5d0o2Sm4?oc=5"
-    },
-    {
-      "category": "경제·증시",
-      "easy_title": "주식을 팔았는데 통장에 돈이 안 들어온다? 연말에 꼭 알아야 할 '이틀의 비밀'!",
-      "summary_3lines": [
-        "주식은 버튼을 눌러 팔았다고 해서 그 순간 바로 현금으로 바꿀 수 있는 게 아니에요.",
-        "주식 시장의 규칙 때문에 진짜 돈이 통장에 들어오려면 영업일 기준으로 이틀을 더 기다려야 해요.",
-        "그래서 연말 마지막 날에 현금이 필요한 어른들은 적어도 12월 28일까지는 주식을 팔아두어야 돈을 찾을 수 있어요."
-      ],
-      "why_important": "은행 계좌 이체처럼 즉시 일어나는 일도 있지만, 주식 거래는 안전한 확인 과정을 거쳐 실제로 돈과 주식을 맞바꾸는 데 시간이 걸려요. 시장이 돌아가는 시간표와 규칙을 잘 알아두어야 중요한 순간에 돈이 부족해 곤란해지는 일을 막을 수 있답니다.",
-      "affected_sectors": "증권사, 시중 은행 — 연말 결제와 자금 정리가 몰리는 시기라 금융 회사들의 전산 시스템과 입출금 관리가 매우 분주해져요.",
-      "glossary": [
-        {
-          "term": "현금화",
-          "meaning": "주식이나 부동산 같은 재산을 물건을 살 수 있는 실제 통장 잔고나 지폐 돈으로 바꾸는 일이에요."
-        },
-        {
-          "term": "결제일 (D+2)",
-          "meaning": "주식을 산 사람과 판 사람이 서류 확인을 마치고 진짜 돈과 주식을 최종 교환하는 날로, 보통 주식을 거래한 뒤 주말을 빼고 이틀 뒤에 이루어져요."
-        }
-      ],
-      "original_title": "주식 팔았는데 현금화가 안된다?…“연말 '28일' 꼭 확인하세요” - 전자신문",
-      "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XWTFPRzZaR2xOQ2hqNTV1d0ZGbWE0aEVEdGlDLVZOSnRDS2JrQ29JSThxZloyN1pabmtOX0dnUEpnX01NWlZYcGlqaVh1Zw?oc=5"
+      "original_title": "네타냐후 퇴진이 불러온 ‘유가 하락’ … 내년 한국 증시 대반격 촉매제 - 매일경제",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QSzhINWJEWE80U180WUZSOEJpQnpqUkYyb2lYa2ZxM0xSQ2pud1FtWjFlNDJWVTF4dkZmcHJGekhpRzlrczZCS0JxeFBmQ1FPckE?oc=5"
     }
   ]
 }
